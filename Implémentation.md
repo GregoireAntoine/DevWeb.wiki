@@ -1,0 +1,40 @@
+# Qualité du code
+
+[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+
+# Bilan global de la réalisation
+
+## Historique des fonctionnalités
+Au vu de la difficulté d'organiser des sprint hebdomadaire comme la méthode Agile le demande, nos sprint ont été plus longs et donc nous n'avons pas sut en faire autant que l'on voulait.
+
+Premièrement nous avons réalisé le mvp qui consistait à un simple module de commande sans connexion, l'utilisateur devait ajouter son nom dans la commande.
+
+Ensuite pour le sprint suivant, nous avons ensuite mis en place les modules de connexions afin que l'utilasteur soit authentifier lors sa commande.
+
+Après cela, nous avons mit en place un system d'affichage des bests-sellers.
+
+Enfin pour le dernier sprint nous avons finaliser la page home reprennant les éléments descriptif du site et de la boulangerie.
+
+Et pour finir, nous nous sommes occupé de la mise en page du site.
+
+## Historique de conception
+
+L'évolution du projet c'est fait comme prévu à une exception près. En effet à la base du projet nous avions décidez de réaliser l'ensemble du projet(backend et frontend) en django qui est un framework réputé car il permet de faire ces deux partie et s'occupe lui même des routes ce qui était un gain de temps considérable. Mais après discussion avec le professeur à la fin de la réalisation du projet, nous nous sommes rendu compte que nous ne pouvions pas utiliser django pour le front-end et nous avons donc du refaire toute la partie front-end avec un nouveau langage qui se trouve être Angular. 
+
+Nous avons aussi rencontré quelques soucis quand à la partie du login. En effet désireux de faire les choses le plus professionnellement possible nous voulions mettre en place un système de token qui nous permettait de récupérer les informations de l'utilisateur lors de son utilisation du site web pour sa commande. Mais la récupération de ce token a été un vrai challenge.
+
+[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
+
+## Bugs résiduels / dette technique
+
+[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+
+# Bilan des implémentations individuelles d'US
+
+## Bilan Grégoire ANTOINE
+
+[Lien vers la description de l'US implémentée]
+
+[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+
+
