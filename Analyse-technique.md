@@ -74,7 +74,7 @@ Nous avons choisi Postegresql Pour plusieurs raison mais une nous parait plus im
 
 ### 2. Diagrammes
 
-
+[Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 
