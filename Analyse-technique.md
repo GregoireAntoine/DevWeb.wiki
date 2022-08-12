@@ -1,7 +1,7 @@
 # Architecture 
 
 
-![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/schema app web.PNG)
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/schema%20app%20web.PNG)
 [Explication textuelle du schéma]
 
 # Backend
