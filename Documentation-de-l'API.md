@@ -23,4 +23,8 @@ En commençant par un résumé des ressources, avec un lien vers la section corr
 * la ressource envoyé est un tableaux avec les informations principales d'une order.
 * POST api/order : envoye un tableau avec : date_order, date_takeaway,total_quantity et total_price
 * Aucuns paramètres disponibles pour préciser la requête.
+* cURL : `curl --location --request POST 'http://127.0.0.1:8000/api/order?date_order=12/10/2022&date_takeaway=12/10/2022&total_quantity=12&total_price=12' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: Basic Z3JlZ29pcmU6YW50b2luZTIx' \
+--data-raw '{"date_order":"2022-08-29", "date_takeaway":"2022-10-25","total_quantity":10,"total_price":12}'`
 * Requête : [Requête API order 3](https://github.com/GregoireAntoine/DevWeb/wiki/Reponse-API)
