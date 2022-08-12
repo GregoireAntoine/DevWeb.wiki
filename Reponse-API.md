@@ -230,3 +230,5 @@
 ]`
 
 3. `{"date_order":"2022-08-29", "date_takeaway":"2022-10-25","total_quantity":10,"total_price":12}`
+
+4. `{"product_id": 2,"price": 20.0,"quantity": 2.0}`
