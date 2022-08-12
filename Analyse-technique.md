@@ -65,7 +65,7 @@ Lorsqu'une requête est envoyé en backend, elle est dirigé sur le chemin d'une
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
+[Lien vers la liste des endpoints documentés](https://github.com/GregoireAntoine/DevWeb/wiki/Documentation-de-l'API)
 
 # Base de données : Postegresql
 
