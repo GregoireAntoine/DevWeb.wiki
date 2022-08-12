@@ -28,3 +28,15 @@ En commençant par un résumé des ressources, avec un lien vers la section corr
 --header 'Authorization: Basic Z3JlZ29pcmU6YW50b2luZTIx' \
 --data-raw '{"date_order":"2022-08-29", "date_takeaway":"2022-10-25","total_quantity":10,"total_price":12}'`
 * Requête : [Requête API order 3](https://github.com/GregoireAntoine/DevWeb/wiki/Reponse-API)
+
+## API orderline
+En commençant par un résumé des ressources, avec un lien vers la section correspondante
+* la ressource envoyé est un tableaux avec les informations principales d'une orderline.
+* POST api/orderline : envoye un tableau avec : product_id, price et quantity.
+* Aucuns paramètres disponibles pour préciser la requête.
+* cURL :`curl --location --request POST 'http://127.0.0.1:8000/api/orderline' \
+--header 'Authorization: Basic Z3JlZ29pcmU6YW50b2luZTIx' \
+--header 'Content-Type: application/json' \
+--data-raw '{"product_id": 2,"price": 20.0,"quantity": 2.0}
+'`
+* Requête : [Requête API orderline 4](https://github.com/GregoireAntoine/DevWeb/wiki/Reponse-API)
