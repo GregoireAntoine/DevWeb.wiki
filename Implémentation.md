@@ -2,6 +2,7 @@
 
 Les conventions de codage respecté sont les suivantes : 
 > Chaque nom de class commencera avec une majuscule exemple : `MaClassDjango`
+> Chaque nom de fonction ne contiendra pas de majuscule exemple : `mafonctiondjango`
 > Les noms de variables devront être le plus explicite possible il ne pourra pas y avoir de nom de variable trop court par exemple : `compteur 🆗 mais a ⭕  `
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
 
