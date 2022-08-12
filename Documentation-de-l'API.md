@@ -59,3 +59,14 @@ En commençant par un résumé des ressources, avec un lien vers la section corr
 --header 'Authorization: Basic Z3JlZ29pcmU6YW50b2luZTIx' \
 --header 'Content-Type: text/plain' \
 --data-raw '{"subject": "test","message": "zebi"}'`
+
+## API Bestsellers
+
+En commençant par un résumé des ressources, avec un lien vers la section correspondante
+* la ressource est les 3 produits les plus commandé.
+* GET api/product : Fournit toutes les informations de tous les produits avec un available_on_website = True présent dans la table product et ayant un des 3 plus gros count_sold.
+* Aucuns paramètres disponibles pour préciser la requête.
+* cURL : `curl --location --request GET 'http://127.0.0.1:8000/api/bestsellers' \
+--header 'Authorization: Basic Z3JlZ29pcmU6YW50b2luZTIx' \
+--data-raw ''`
+* Réponse : [Réponse API Bestsellers 5 ](https://github.com/GregoireAntoine/DevWeb/wiki/Reponse-API)
