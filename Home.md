@@ -33,7 +33,7 @@ Le projet est un site web de réservation en ligne pour les produits d'une boula
 * [Gestionnaire de tâches](https://github.com/users/GregoireAntoine/projects/9)
 * [Gestionnaire de temps](https://app.clockify.me/tracker)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ... 
+
 
 # Organisation du groupe
 
@@ -43,13 +43,16 @@ La première prise de contact s'est faite via un groupe messenger afin de discut
 # Outils utilisés
 
 ## Git 
+Le workflow était de push le code un fois la us complétement fonctionnel. Pour le client, nous avons travailler avec github desktop bien connu de tous car très facile d'utilisation. Pour le bilan de l'utilisation de GIT je dirais que les premiers commits ont été assez tardifs mais sinon les descriptions des commits étaient clairs et précis ce qui permettait de comprendre facilement à quoi servait le commit et à quelle US il se rapportait.
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
 
 ## Gestionnaire de tâches
+Nous avons comme demandé utilisé Github projects.
+Nous avons découper les tâches par US. 1 US =  Une carte à attribuer à quelqu'un. 
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+Chaque étudiant s'attribuait des US qu'il désirait décrire et ou mettre en place. Cependant certains étant plus rapide que d'autres se sont rajoutés des US d'autres étudiants qui n'allait pas avoir le temps de faire tout ce qu'ils avaient prévu de faire à la base. 
+
 
 ## Autres outils
-
-[Quels autres outils ont été utilisés?  Pourquoi?]
+Pour la gestion du temps de travail nous avons utilisé : Clokify car c'est un des outils les plus faciles à utiliser.
+Pour les discutions nous avons utiliser Discord et surtout Messenger afin de se transférer les informations concernant le projet.
