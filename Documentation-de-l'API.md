@@ -17,3 +17,10 @@ En commençant par un résumé des ressources, avec un lien vers la section corr
 * cURL : `curl --location --request GET 'http://127.0.0.1:8000/api/productcategory' \
 --header 'Authorization: Basic Z3JlZ29pcmU6YW50b2luZTIx'`
 * Réponse : [Réponse API productcategory 2](https://github.com/GregoireAntoine/DevWeb/wiki/Reponse-API)
+
+## API order
+En commençant par un résumé des ressources, avec un lien vers la section correspondante
+* la ressource envoyé est un tableaux avec les informations principales d'une order.
+* POST api/order : envoye un tableau avec : date_order, date_takeaway,total_quantity et total_price
+* Aucuns paramètres disponibles pour préciser la requête.
+* Requête : [Requête API order 3](https://github.com/GregoireAntoine/DevWeb/wiki/Reponse-API)
