@@ -1,4 +1,5 @@
-API Product
+## API Product
+
 En commençant par un résumé des ressources, avec un lien vers la section correspondante
 * la ressource est l'ensemble des produits proposés par le boulanger.
 * GET api/product : Fournit toutes les informations de tous les produits avec un available_on_website = True présent dans la table product
@@ -7,7 +8,8 @@ En commençant par un résumé des ressources, avec un lien vers la section corr
 --header 'Authorization: Basic Z3JlZ29pcmU6YW50b2luZTIx'`
 * Réponse : [Réponse API product](https://github.com/GregoireAntoine/DevWeb/wiki/Reponse-API)
 
-API productcategory
+## API productcategory
+
 En commençant par un résumé des ressources, avec un lien vers la section correspondante
 * la ressource est l'ensemble des categorys de produits proposés par le boulanger.
 * GET api/productcategory : Fournit toutes les categorys de produits avec un available_on_website = True présent dans la table productcategory.
