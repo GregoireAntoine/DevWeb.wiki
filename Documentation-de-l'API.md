@@ -48,3 +48,14 @@ En commençant par un résumé des ressources, avec un lien vers la section corr
 * Aucuns paramètres disponibles pour préciser la requête.
 * cURL :`curl --location --request GET 'http://127.0.0.1:8000/api/delete?=' \
 --header 'Authorization: Basic Z3JlZ29pcmU6YW50b2luZTIx'`
+
+## API message
+
+En commençant par un résumé des ressources, avec un lien vers la section correspondante
+* la ressource envoyé est un string qui a la valeur de la référence d'une commande.
+* POST api/message: envoye un JSON avec comme clés message et subject.
+* Aucuns paramètres disponibles pour préciser la requête.
+* cURL : `curl --location --request POST 'http://127.0.0.1:8000/api/message?subject=oui&message=baguette' \
+--header 'Authorization: Basic Z3JlZ29pcmU6YW50b2luZTIx' \
+--header 'Content-Type: text/plain' \
+--data-raw '{"subject": "test","message": "zebi"}'`
