@@ -53,6 +53,7 @@ Ce fichier va définir la structure de la base de donnée : table, key,etc.
 ### 3. Diagramme de classes UML
 
 [Diagramme de classes] 
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/table%20db.PNG)
 [Explication textuelle du diagramme de classes]
 
 ### 4. Fonctionnement
@@ -73,7 +74,7 @@ Nous avons choisi Postegresql Pour plusieurs raison mais une nous parait plus im
 
 ### 2. Diagrammes
 
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/table%20db.PNG)
+
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 
