@@ -38,8 +38,6 @@ Nous avons aussi rencontré quelques soucis quand à la partie du login. En effe
 
 ## Bilan Grégoire ANTOINE
 [Toutes les US ](https://github.com/GregoireAntoine/Dev-Web-2022/wiki/Backlog)
-
-
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+Je pense que la réalisation des US se rapproche très fortement de ce à quoi le client s'attendait. En effet toutes les fonctionnalités décrites dans chacune des US est bien présente et fonctionnel dans le projet. Je suis satisfait du rendu de ce projet.
 
 
