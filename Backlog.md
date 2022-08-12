@@ -17,15 +17,22 @@
 
 ### US 1 page produits
 
-En tant que client de la boulangerie je souhaite avoir accès à l'ensemble des produits que me propose la boulangerie avec leurs noms, photos, type de produits spécifiés afin de pouvoir voir les produits et me faire une idée de ce que je désire. (Grégoire Antoine)
+En tant que utilisateur du site de la boulangerie je souhaite avoir accès à l'ensemble des produits que me propose la boulangerie sous forme de tableau avec leurs noms, prix, photos afin de pouvoir voir les produits et me faire une idée de ce que je désire et pouvoir les ajouter à mon panier. 
 
+Critère d'acceptation : 
+* aucuns
+(Grégoire Antoine)
 ### US 2 page produits tri des produits
 
-En tant que client de la boulangerie je souhaite avoir accès à un type spécifique de produits afin d'accélérer ma commande.(Grégoire Antoine)
+En tant que client de la boulangerie je souhaite avoir accès à un type spécifique de produits afin d'accélérer ma commande et de ne pas passer mon temps à chercher le produit que je désire parmis les dizaines de produits proposés. 
+Critère d'acceptation : 
+* être sur la page des produits ou être sur la page d'une catégorie de produit
+(Grégoire Antoine)
 
 ### US 3 Mise en place du panier
 
 En tant que client de la boulangerie je souhaite avoir un bouton afin d'ajouter mes produits à mon panier.(Grégoire Antoine)
+### US 4 Ajout de produit au panier
 
 ### US 4 panier voir
 
