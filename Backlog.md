@@ -21,41 +21,102 @@ En tant que utilisateur du site de la boulangerie je souhaite avoir accès à l'
 
 Critère d'acceptation : 
 * aucuns
+
 (Grégoire Antoine)
 ### US 2 page produits tri des produits
 
-En tant que client de la boulangerie je souhaite avoir accès à un type spécifique de produits afin d'accélérer ma commande et de ne pas passer mon temps à chercher le produit que je désire parmis les dizaines de produits proposés. 
+En tant que client de la boulangerie je souhaite avoir accès à un type spécifique de produits afin d'accélérer ma commande et de ne pas passer mon temps à chercher le produit que je désire parmi les dizaines de produits proposés. 
 Critère d'acceptation : 
 * être sur la page des produits ou être sur la page d'une catégorie de produit
+
 (Grégoire Antoine)
 
 ### US 3 Mise en place du panier
 
-En tant que client de la boulangerie je souhaite avoir un bouton afin d'ajouter mes produits à mon panier.(Grégoire Antoine)
+En tant que client de la boulangerie je souhaite avoir un endroit où stocker tout les produits que je désire afin de ne pas faire plusieurs commande mais tout rassembler en une seule commande.
+
+Critère d'acceptation : 
+* aucuns
+
+(Grégoire Antoine)
 ### US 4 Ajout de produit au panier
+En tant que client, je souhaite pouvoir ajouter une quantités des produits que je veux dans mon panier  afin de pouvoir avoir une commande complète.
 
-### US 4 panier voir
+Critère d'acceptation : 
+* aucuns
 
-En tant que client de la boulangerie je souhaite avoir la possibilité de voir mon panier afin d'être sur que j'ai pas oublié de produits ou que je n'ai pas ajouter des produits que je ne désire pas.(Grégoire Antoine)
+(Grégoire Antoine)
+### US 5 panier voir
+
+En tant que client de la boulangerie je souhaite avoir la possibilité de voir mon panier afin d'être sur que j'ai pas oublié de produits ou que je n'ai pas ajouter des produits que je ne désire pas.
+
+Critère d'acceptation : 
+* Avoir ajouter des produits dans son panier
+
+(Grégoire Antoine)
 
 
 
-### US 5 date de commande
+### US 6 date de commande
 
-En tant que client de la boulangerie je souhaite pouvoir choisir la date de réception de ma commande afin de pouvoir la retirer à un moment ou je suis disponible.(Grégoire Antoine)
+En tant que client de la boulangerie je souhaite pouvoir choisir la date de réception de ma commande afin de pouvoir la retirer à un moment ou je suis disponible et le jour ou j'en ai besoin.
 
-### US 6 page récapitulative
+Critère d'acceptation : 
+* Avoir ajouter des produits dans son panier
+* Avoir valider le contenu de son panier.
 
-En tant que client de la boulangerie je souhaite avoir un récapitulatif de ma commande avant de la valider afin de m'assurer de la bonne teneur de mon panier et de la date que j'ai renseignée.(Grégoire Antoine)
+(Grégoire Antoine)
+
+### US 7 page récapitulative
+
+En tant que client de la boulangerie je souhaite avoir un récapitulatif de ma commande avant de la valider afin de m'assurer de la bonne teneur de mon panier et de la date que j'ai renseignée.
+
+Critère d'acceptation : 
+* Avoir ajouter des produits dans son panier
+* Avoir valider le contenu de son panier.
+* Avoir choisi une date valide 
+* Avoir enregistré la date
+
+(Grégoire Antoine)
 
 ### US 7 page confirmation
 
-En tant que client de la boulangerie je souhaite avoir un message de confirmation afin de m'assurer que ma commande à bien été réceptionnée.(Grégoire Antoine)
+En tant que client de la boulangerie je souhaite avoir un message de confirmation afin de m'assurer que ma commande à bien été réceptionnée et enregistré dans la base de donnée.
+
+Critère d'acceptation : 
+* Avoir ajouter des produits dans son panier
+* Avoir valider le contenu de son panier.
+* Avoir choisi une date valide 
+* Avoir enregistré la date
+* Etre logger
+* Avoir envoyé sa commande via le bouton sur la page checkout
+* Il faut que la commande s'enregistre sans retour d'erreur de la base de donnée.
+
+(Grégoire Antoine)
 ### US 8 Envoie d'un email avec la commande du client
+En tant que client, je souhaite recevoir un mail reprenant toute ma commande afin de garder une trace de celle-ci autre part que sur internet.
+
+Critère d'acceptation : 
+* Avoir ajouter des produits dans son panier
+* Avoir valider le contenu de son panier.
+* Avoir choisi une date valide 
+* Avoir enregistré la date
+* Etre logger
+* Avoir envoyé sa commande via le bouton sur la page checkout
+* Il faut que la commande s'enregistre sans retour d'erreur de la base de donnée.
 
 ### US 9 Page commande voir les commandes ( clients ) 
+En tant que client je souhaite voir les commandes passée précédemment afin de me rappeler mes anciennes commandes et voir celle qui sont en cours et si nécessaire pouvoir les supprimer.
 
-Le client doit pouvoir voir toutes les commandes qu'il a en cour sous forme d'un tableau par commande passée
+
+Critère d'acceptation : 
+* Etre logger
+* Avoir déjà passé des commandes 
+* Avoir des commandes en cours
+* Ne pas avoir supprimé toutes ces commandes en cours et anciennes commandes.
+
+(Grégoire Antoine)
+
 ### US 10 Forum de discussion
 
 ### US 11 page home
