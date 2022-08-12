@@ -31,9 +31,7 @@ En tant que client de la boulangerie je souhaite avoir un bouton afin d'ajouter 
 
 En tant que client de la boulangerie je souhaite avoir la possibilité de voir mon panier afin d'être sur que j'ai pas oublié de produits ou que je n'ai pas ajouter des produits que je ne désire pas.(Grégoire Antoine)
 
-### Login
 
-En tant que client de la boulangerie je souhaite pouvoir m'identifier afin de poursuivre ma commande et de pouvoir consulter mes commandes en cours.(Grégoire Antoine)
 
 ### US 5 date de commande
 
