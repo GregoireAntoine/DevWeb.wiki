@@ -1,16 +1,16 @@
 # Qualité du code
 
 Les conventions de codage respecté sont les suivantes : 
-> Chaque nom de class commencera avec une majuscule exemple : `MaClassDjango`
-> Chaque nom de fonction ne contiendra pas de majuscule exemple : `mafonctiondjango`
-> Les noms de variables devront être le plus explicite possible il ne pourra pas y avoir de nom de variable trop court par exemple : `compteur 🆗 mais a ⭕  `
->
-[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+* Chaque nom de class commencera avec une majuscule exemple : `MaClassDjango`
+* Chaque nom de fonction ne contiendra pas de majuscule exemple : `mafonctiondjango`
+* Les noms de variables devront être le plus explicite possible il ne pourra pas y avoir de nom de variable trop court par exemple : `compteur 🆗 mais a ⭕  `
+* Le linting pour le code du back end réalisé avec l'IDE VScode à été assuré grâce à l'extension Black Formatter.
+* Le linting pour le code du front end réalisé avec l'IDE VScode à été assuré grâce à ng lint
 
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
-Au vu de la difficulté d'organiser des sprint hebdomadaire comme la méthode Agile le demande, nos sprint ont été plus longs et donc nous n'avons pas sut en faire autant que l'on voulait.
+Au vu de la difficulté d'organiser des sprints hebdomadaires comme la méthode Agile le demande, nos sprint ont été plus longs et donc nous n'avons pas sut en faire autant que l'on voulait. 
 
 Premièrement nous avons réalisé le mvp qui consistait à un simple module de commande sans connexion, l'utilisateur devait ajouter son nom dans la commande.
 
@@ -22,13 +22,13 @@ Enfin pour le dernier sprint nous avons finaliser la page home reprennant les é
 
 Et pour finir, nous nous sommes occupé de la mise en page du site.
 
+Pour conclure, toutes les fonctionnalités de bases demandée par le client sont présentes et fonctionnelles dans ce projet.
+
 ## Historique de conception
 
 L'évolution du projet c'est fait comme prévu à une exception près. En effet à la base du projet nous avions décidez de réaliser l'ensemble du projet(backend et frontend) en django qui est un framework réputé car il permet de faire ces deux partie et s'occupe lui même des routes ce qui était un gain de temps considérable. Mais après discussion avec le professeur à la fin de la réalisation du projet, nous nous sommes rendu compte que nous ne pouvions pas utiliser django pour le front-end et nous avons donc du refaire toute la partie front-end avec un nouveau langage qui se trouve être Angular. 
 
 Nous avons aussi rencontré quelques soucis quand à la partie du login. En effet désireux de faire les choses le plus professionnellement possible nous voulions mettre en place un système de token qui nous permettait de récupérer les informations de l'utilisateur lors de son utilisation du site web pour sa commande. Mais la récupération de ce token a été un vrai challenge.
-
-[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
 
 ## Bugs résiduels / dette technique
 
@@ -37,8 +37,8 @@ Nous avons aussi rencontré quelques soucis quand à la partie du login. En effe
 # Bilan des implémentations individuelles d'US
 
 ## Bilan Grégoire ANTOINE
+[Toutes les US ](https://github.com/GregoireAntoine/Dev-Web-2022/wiki/Backlog)
 
-[Lien vers la description de l'US implémentée]
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
