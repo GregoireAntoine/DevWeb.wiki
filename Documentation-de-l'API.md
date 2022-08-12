@@ -40,3 +40,11 @@ En commençant par un résumé des ressources, avec un lien vers la section corr
 --data-raw '{"product_id": 2,"price": 20.0,"quantity": 2.0}
 '`
 * Requête : [Requête API orderline 4](https://github.com/GregoireAntoine/DevWeb/wiki/Reponse-API)
+
+## API delete
+En commençant par un résumé des ressources, avec un lien vers la section correspondante
+* la ressource envoyé est un string qui a la valeur de la référence d'une commande.
+* POST api/delete: envoye un number : ref.
+* Aucuns paramètres disponibles pour préciser la requête.
+* cURL :`curl --location --request GET 'http://127.0.0.1:8000/api/delete?=' \
+--header 'Authorization: Basic Z3JlZ29pcmU6YW50b2luZTIx'`
