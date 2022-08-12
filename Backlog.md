@@ -79,7 +79,7 @@ Critère d'acceptation :
 
 (Grégoire Antoine)
 
-### US 7 page confirmation
+### US 8 page confirmation
 
 En tant que client de la boulangerie je souhaite avoir un message de confirmation afin de m'assurer que ma commande à bien été réceptionnée et enregistré dans la base de donnée.
 
@@ -93,7 +93,7 @@ Critère d'acceptation :
 * Il faut que la commande s'enregistre sans retour d'erreur de la base de donnée.
 
 (Grégoire Antoine)
-### US 8 Envoie d'un email avec la commande du client
+### US 9 Envoie d'un email avec la commande du client
 En tant que client, je souhaite recevoir un mail reprenant toute ma commande afin de garder une trace de celle-ci autre part que sur internet.
 
 Critère d'acceptation : 
@@ -105,7 +105,7 @@ Critère d'acceptation :
 * Avoir envoyé sa commande via le bouton sur la page checkout
 * Il faut que la commande s'enregistre sans retour d'erreur de la base de donnée.
 
-### US 9 Page commande voir les commandes ( clients ) 
+### US 10 Page commande voir les commandes ( clients ) 
 En tant que client je souhaite voir les commandes passée précédemment afin de me rappeler mes anciennes commandes et voir celle qui sont en cours et si nécessaire pouvoir les supprimer.
 
 
@@ -117,22 +117,65 @@ Critère d'acceptation :
 
 (Grégoire Antoine)
 
-### US 10 Forum de discussion
+### US 11 Forum de discussion
+En tant que client je souhaite pouvoir contacter mon boulanger via un forum afin de ne pas le déranger par téléphone et recevoir plus d'informations. ou simplement lui faire passer un message.
 
-### US 11 page home
+Critère d'acceptation : 
+* Etre logger
 
-### US 12 home bestesellers
+(Grégoire Antoine)
+### US 12 page home
 
-En tant que client peu habitué de la boulangerie je souhaite avoir les produits tendances afin de potentiellement m'aider dans le choix de ma commande.(Grégoire Antoine)
+En tant que client je souhaite avoir une page d'acceuil m'expliquant le pourquoi du site, et reprennant les informations générales de la boulangerie afin d'être au courant du but du site et de comment il fonctionne.
 
-### US 13 navbar
+Critère d'acceptation : 
+* Aucuns
 
-En tant que client de la boulangerie je souhaite avoir la capacité de me déplacer entre toute les pages afin de pouvoir consulter chacune d'elle le plus aisément du monde.(Grégoire Antoine)
+(Grégoire Antoine)
+### US 13 home bestesellers
 
-### US 14 timeline
+En tant que client de la boulangerie je souhaite avoir les produits tendances afin de potentiellement m'aider dans le choix de ma commande.
+
+En tant que boulanger je souhaite mettre en avant mes bestsellers afin de conseiller le client au mieux.
+
+Critère d'acceptation : 
+* Aucuns
+
+(Grégoire Antoine)
+
+### US 14 navbar
+
+En tant que client de la boulangerie je souhaite avoir la capacité de me déplacer entre toute les pages afin de pouvoir consulter chacune d'elle le plus aisément du monde. Et y voir le nombre total d'articles différents que j'ai dans mon panier.
+
+Critère d'acceptation : 
+* Aucuns
+
+(Grégoire Antoine)
+
+### US 15 timeline
 
 En tant que client de la boulangerie je souhaite avoir une timeline du processus de commande afin de savoir où je me trouve dans le processus de commande.(Grégoire Antoine)
 
-### US 15 Register
+Critère d'acceptation : 
+* Remplir chacune des étapes du processus de commande.
 
-### US 16 Login
+(Grégoire Antoine)
+
+### US 16 Register
+
+En tant que client, je souhaite pouvoir me créer un compte utilisateur afin de pouvoir procédé à une commande.
+
+Critère d'acceptation : 
+* Aucuns
+
+(Grégoire Antoine)
+
+### US 17 Login
+
+En tant que client, je souhaite pouvoir me connecter à mon compte utilisateur afin de pouvoir procédé à une commande et voir mes commandes passées.
+
+Critère d'acceptation : 
+* Avoir déjà créé un compte
+* Se souvenir de son username et mot de passe
+
+(Grégoire Antoine)
