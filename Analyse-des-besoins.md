@@ -39,7 +39,7 @@ Le client désir avoir ce système en place dès la rentrée scolaire 2022
 
 
 
-# [Backlog](https://github.com/GregoireAntoine/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/GregoireAntoine/DevWeb/wiki/Backlog)
 
 # Conception de l'UI
 
