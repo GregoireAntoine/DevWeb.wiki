@@ -30,8 +30,8 @@ Le projet est un site web de réservation en ligne pour les produits d'une boula
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://github.com/users/GregoireAntoine/projects/9)
+* [Gestionnaire de temps](https://app.clockify.me/tracker)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 
