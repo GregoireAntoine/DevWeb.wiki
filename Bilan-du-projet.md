@@ -28,14 +28,14 @@ Le gestionnaire de tâches a été difficile à prendre en main au début mais u
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
 | Type de tâche | Grégoire Antoine |
-|---------------|------------|----|
-| Apprentissage |      25h   |    |
-| Rédaction US  |      15h   |    |
-| Implem US     |      50h   |     |
-| Tâche techn.  |      3h    |    |
-| Wiki          |      10h   |     |
-| ...           |      ...   |       |   
-| **Total**     |   **125h** |**130h**    |    
+|---------------|------------|
+| Apprentissage |      25h   |    
+| Rédaction US  |      15h   |    
+| Implem US     |      50h   |     
+| Tâche techn.  |      3h    |    
+| Wiki          |      10h   |     
+| ...           |      ...   |       
+| **Total**     |   **125h** |   
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
