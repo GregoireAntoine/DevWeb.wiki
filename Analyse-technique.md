@@ -73,7 +73,7 @@ Nous avons choisi Postegresql Pour plusieurs raison mais une nous parait plus im
 
 ### 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/table%20db.PNG)
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 
