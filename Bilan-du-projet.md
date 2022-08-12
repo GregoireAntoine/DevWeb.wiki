@@ -1,35 +1,41 @@
 # Bilan de la web app réalisée
 
-[Etes-vous arrivés au bout du projet?  Chacune des phases a-t'elle été correctement menée à bien?  Le client est-il content?  Et vous?]
+Nous sommes arrivés au bout du projet d'un point de vu technique. Cependant nous pensons que d'un point de vue artistique, visuel il est possible de rendre se projet encore plus beau mais ceci n'est pas spécialement évalué dans le cadre de se projet et demanderais le travail d'un web designer. 
 
+Ceci dit le client est très content du résultat définitif du site web. Et nous aussi en sommes très fier. 
 ## Points fort du projet
 
-[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
-
+La connexion et l'enregistrement avec google, et l'envoie de mail personnalisé lors des commandes des client
 
 
 # Collaboration
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+La collaboration a été très compliqué étant donné le peu de réaction de certaines personnes quant à la réalisation du projet. La solution si je devais faire un nouveau projet serait composé de deux point, choisir un groupe de travail en fonction des centres d'intérêt de chacun ce qui demande de mieux connaitre les potentiels membre avant de se mettre en groupe. Le deuxième point serait de s'assurer de l'intérêt porté par chacun des membres du groupe à propos du sujet traité pour le projet 
+
 ## Bilan de l'organisation du groupe
 
+L'organisation du groupe à été très mal répartie étant donné le manque d'implication de certaines personnes pour ce projet.
+
 ## Bilan de l'utilisation de Git
+Git a été utilisé à bon escient. Les commmits étaient complets, détaillés.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
+
+Le gestionnaire de tâches a été difficile à prendre en main au début mais une fois que l'on a compris comment il fonctionne et sa puissance, il devient un outil très pratique et redoutable dans le déroulement d'un projet collaboratif 
 
 # Temps consacré au projet 
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | ...| 
-|---------------|------------|------------|----|
-| Apprentissage |      25h   | 35 h       |    |
-| Rédaction US  |      15h   | 10 h       |    |
-| Implem US     |      50h   | 20 h       |    |
-| Tâche techn.  |      3h    | 30 h       |    |
-| Wiki          |      10h   | 5h         |    |
-| ...           |      ...   | ...        |    |
-| **Total**     |   **125h** |**130h**    |    |
+| Type de tâche | Grégoire Antoine |
+|---------------|------------|----|
+| Apprentissage |      25h   |    |
+| Rédaction US  |      15h   |    |
+| Implem US     |      50h   |     |
+| Tâche techn.  |      3h    |    |
+| Wiki          |      10h   |     |
+| ...           |      ...   |       |   
+| **Total**     |   **125h** |**130h**    |    
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
