@@ -1,6 +1,6 @@
 # Liste des utilisateurs
 
-* Administrateur : [Explication du métier]
+* Administrateur : Celui-ci se trouvera être le boulanger. Il aura un accès total à sa base de données qu'il pourra gérer depuis la page admin de celle-ci
 
 * Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
