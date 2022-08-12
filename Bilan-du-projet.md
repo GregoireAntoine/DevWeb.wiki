@@ -29,15 +29,16 @@ Le gestionnaire de tâches a été difficile à prendre en main au début mais u
 
 | Type de tâche | Grégoire Antoine |
 |---------------|------------|
-| Apprentissage |      25h   |    
-| Rédaction US  |      15h   |    
-| Implem US     |      50h   |     
-| Tâche techn.  |      3h    |    
-| Wiki          |      10h   |     
-| ...           |      ...   |       
-| **Total**     |   **125h** |   
+| Apprentissage |      21h   |    
+| Rédaction US  |      12h   |    
+| Implem US     |      100h   |     
+| Tâche techn.  |      12h    |    
+| Wiki          |      15h   |     
+| **Total**     |   **160h** |   
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
+
+Ce projet à demandé énormément de temps pour sa réalisation. Avec les 160h de travail pur qu'il a demandé nous sommes content du résultat obtenu. Le travail n'a pas été équilibré. 
 
 
 # Bilans individuels
