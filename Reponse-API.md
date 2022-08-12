@@ -232,3 +232,30 @@
 3. `{"date_order":"2022-08-29", "date_takeaway":"2022-10-25","total_quantity":10,"total_price":12}`
 
 4. `{"product_id": 2,"price": 20.0,"quantity": 2.0}`
+
+5. `[
+    {
+        "id": 2,
+        "name": "Baguette",
+        "price": 2.0,
+        "product_category_id": 1,
+        "image": "/media/upload/bagtradi_apdeoBd.jpg",
+        "available_on_website": true
+    },
+    {
+        "id": 5,
+        "name": "Pain au chocolat",
+        "price": 0.8,
+        "product_category_id": 2,
+        "image": "/media/upload/painchoc_3C6DIzD.jpg",
+        "available_on_website": true
+    },
+    {
+        "id": 4,
+        "name": "Croissant",
+        "price": 1.0,
+        "product_category_id": 2,
+        "image": "/media/upload/croissant_KBPx8Uu.jpg",
+        "available_on_website": true
+    }
+]`
