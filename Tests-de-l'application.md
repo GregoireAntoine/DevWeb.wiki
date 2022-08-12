@@ -5,7 +5,7 @@
 ## Tests unitaires : Bilan
 
 [A indiquer : 
-- le nombre de test, 
+- 3 
 - la méthodologie pour le choix des valeurs d'input, 
 - les tableaux input/output utilisés pour construire les tests 
 - si possible la couverture des tests concernés.  
