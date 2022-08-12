@@ -200,3 +200,31 @@
         "available_on_website": true
     }
 ]`
+
+2. `[
+    {
+        "id": 1,
+        "name": "Pain Blanc",
+        "available_on_website": true
+    },
+    {
+        "id": 5,
+        "name": "Pain Gris",
+        "available_on_website": true
+    },
+    {
+        "id": 4,
+        "name": "pâtisserie",
+        "available_on_website": true
+    },
+    {
+        "id": 3,
+        "name": "Tarte",
+        "available_on_website": true
+    },
+    {
+        "id": 2,
+        "name": "Viennoiserie",
+        "available_on_website": true
+    }
+]`
