@@ -228,3 +228,5 @@
         "available_on_website": true
     }
 ]`
+
+3. `{"date_order":"2022-08-29", "date_takeaway":"2022-10-25","total_quantity":10,"total_price":12}`
