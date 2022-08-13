@@ -32,9 +32,9 @@ Le gestionnaire de tâches a été difficile à prendre en main au début mais u
 | Apprentissage |      21h   |    
 | Rédaction US  |      12h   |    
 | Implem US     |      160h|     
-| Tâche techn.  |      12h    |    
+| Tâche techn.  |      14h    |    
 | Wiki          |      15h   |     
-| **Total**     |   **220h** |   
+| **Total**     |   **222h** |   
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
