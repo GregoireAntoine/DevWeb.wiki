@@ -6,7 +6,7 @@
 
 # Backend
 
-Django
+Django C'est plus léger, plus expliqué architecture de django.
 
 ### 1. Justification du choix 
 
