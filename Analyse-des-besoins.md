@@ -2,11 +2,11 @@
 
 1. Contexte
 
-Le boulanger commence à perdre trop de temps à prendre les nombreuses commandes passées par téléphone et souhaite se décharger de cette masse de travail par le biais d'un site web qui se chargerait de cela à sa place.
+Le boulanger commence à perdre trop de temps à prendre les nombreuses commandes passées par téléphone et souhaite se décharger de cette masse de travail grâce à un site web sur lequel les clients pourraient commander.
 
 2. Présentation du client et de son domaine d'activité
 
-Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à la vente du pain blanc, pain gris, baguette blanche, baguette grise, et quelques viennoiseries à la vente. Les clients peuvent soit se rendre dans la boulangerie et y acheté directement les produits qu'ils veulent, soit passer leur commande par téléphone pour ensuite se rendre en boutique pour payer et récupérer leur commande. 
+Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à la vente du pain blanc, pain gris, baguette blanche, baguette grise, et quelques viennoiseries. Les clients peuvent soit se rendre dans la boulangerie et y acheter directement les produits qu'ils veulent, soit passer leur commande par téléphone pour ensuite se rendre en boutique, payer et récupérer leur commande. 
 
 3. Description du besoin
 
@@ -16,7 +16,7 @@ Le boulanger souhaite avoir accès à un tableau reprenant les commandes avec le
 
 4. Objectif / valeur ajoutée du projet pour le client
 
-L'objectif de ce projet est de permettre au boulanger de ce consacrer pleinement au métier d'artisan boulanger et ne plus passer trop de temps au téléphone à répondre pour les commandes.
+L'objectif de ce projet est de permettre au boulanger de se consacrer pleinement au métier d'artisan boulanger et de ne plus passer trop de temps au téléphone à répondre aux clients qui veulent passer commande.
 
 5. Contraintes
 
@@ -45,7 +45,7 @@ Le client désir avoir ce système en place dès la rentrée scolaire 2022
 
 1. Présentation des principes de conception UI/UX 
 
-Pour la partie UI, le produit que notre client souhaite n'a pas besoin de laisser à l'utilisateur la possibilité d'utiliser 10 000 inputs différents en même temps. Premièrement pour éviter à l'utilisateur de rentrer des informations incorrects ( pas au bon format pour les dates, inexistantes dans la base de données,...) nous avons décidez d'utiliser un maximum de bouton qui doivent être clair quant à leur utilité. Mais aussi d'utiliser des outils fournit par le framework pour la récupération de certaines données tel que les dates par exemple. 
+Pour la partie UI, premièrement, pour éviter à l'utilisateur de rentrer des informations incorrectes ( pas au bon format pour les dates, inexistantes dans la base de données,...), nous avons décidé d'utiliser un maximum de bouton qui doivent être clair quant à leur utilité. Mais aussi d'utiliser des outils fournit par le framework pour la récupération de certaines données tel que les dates par exemple. 
 
 Le site sera d'abord constitué d'une page home reprenant les informations globales de la boulangerie, les horaires, l'adresse, des textes accrocheurs et quelques images.
 Nous avons aussi réfléchis le site comme le chemin exact que fait le cerveau de l'utilisateur lorsque il passe sa commande part téléphone : 
