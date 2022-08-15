@@ -50,7 +50,7 @@ Le workflow était de push le code un fois la us complétement fonctionnel. Pour
 Nous avons comme demandé utilisé Github projects.
 Nous avons découper les tâches par US. 1 US =  Une carte à attribuer à quelqu'un. 
 
-Chaque étudiant s'attribuait des US qu'il désirait décrire et ou mettre en place. Cependant certains étant plus rapide que d'autres se sont rajoutés des US d'autres étudiants qui n'allait pas avoir le temps de faire tout ce qu'ils avaient prévu de faire à la base. 
+Chaque étudiant s'attribuait des US qu'il désirait décrire et ou mettre en place. Cependant comme certains étaient plus rapide que d'autres, certains ont pris plus d'us.
 
 
 ## Autres outils
