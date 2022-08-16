@@ -61,7 +61,7 @@ Ce fichier va contenir tout les paramètre de Django que ce soit les authentific
 Ce fichier va définir la structure de la base de donnée : table, key,etc.
 
 ### 3. Diagramme de classes UML
-
+Clé primaire souligné
 [Diagramme de classes] 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/table%20db.PNG)
 [Explication textuelle du diagramme de classes]
