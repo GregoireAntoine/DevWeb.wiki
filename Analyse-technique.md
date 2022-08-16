@@ -17,6 +17,10 @@ Django est un framework bien connu des programmeurs. Cependants, il n'est pas la
 * Favorable au machine learning : Préféré pour les algorithmes de mechine learning en raison de la capacité de calcul et de statistique.
 * Un riche vivier de talents : Écrit en Python, l’un des langages de programmation les plus populaires, sa popularité se traduit par la disponibilité de développeurs compétents et d’une communauté active pour accélérer le processus de développement.
 
+Django est une excellente alternative si tu envisages d’utiliser de nombreuses bibliothèques externes et une base de données relationnelle. Les développeurs Django peuvent opter pour ce framework s’ils ont besoin d’une sécurité élevée et s’ils veulent construire des applications complexes et performantes.
+
+
+
 
 Django est l’un des frameworks les plus populaires depuis quelques années maintenant et il dispose d’une armée de développeurs professionnels et de soutien du monde entier. Par conséquent, si vous vous perdez en travaillant sur quelque chose dans Django, il existe une énorme communauté où vous pouvez obtenir de l’aide et des conseils d’experts. 
 
