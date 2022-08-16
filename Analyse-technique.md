@@ -9,8 +9,15 @@
 Django C'est plus léger, plus expliqué architecture de django.
 
 ### 1. Justification du choix 
-
+Django est un framework bien connu des programmeurs. Cependants, il n'est pas la seule solutions pour le backend. En effet d'autre technologie tels que Express existe. Cependant nous avons choisi d'utiliser Django pour une multitude de raisons que nous vous expliquons ci-dessous.
+* Développement plus rapide : Les développeurs peuvent utiliser le framework “batteries-included” pour ajouter des fonctionnalités afin de réduire le temps de développement et de raccourcir le délai de mise sur le marché.
+* Évolutivité : Il offre de nombreuses possibilités d’évoluer de manière transparente et de suivre l’évolution des besoins. Il prend en charge une pléthore de sites Web avec des millions d’utilisateurs et un trafic énorme.
+* Évolutivité : Il offre de nombreuses possibilités d’évoluer de manière transparente et de suivre l’évolution des besoins. Il prend en charge une pléthore de sites Web avec des millions d’utilisateurs et un trafic énorme.
 Nous avons choisi d'utiliser Django pour diverse raisons. Premièrement, cette technologie se base sur python qui est un langage de programmation très puissant et qui vise à se rependre de plus en plus dans le monde informatique grâce à ses capacités incroyables dans tous les domaines quels qu'ils soient. Ensuite, Django est composé d’un ensemble de composants et de modules qui facilitent un développement plus rapide et est utilisé par quelques-unes des plus grandes entreprises du monde comme Instagram, Mozilla, Spotify, Quora, YouTube, Reddit, Pinterest, Dropbox, bitly, Google, Disqus, etc. Aussi par rapport à l'API et sa fabrication, Django nous propose un framework django REST qui est un framework puissant qui sérialise les données de l’ORM Django qui gère toutes les migrations de bases de données et les requests SQL. 
+* Flexibilité : Prend en charge les changements rapides pendant le développement, grâce à la programmation explicite et à une multitude de bibliothèques et de paquets. Tu peux rapidement pivoter en fonction des tendances du marché tout en travaillant sur Django.
+* Favorable au machine learning : Préféré pour les algorithmes de mechine learning en raison de la capacité de calcul et de statistique.
+* Un riche vivier de talents : Écrit en Python, l’un des langages de programmation les plus populaires, sa popularité se traduit par la disponibilité de développeurs compétents et d’une communauté active pour accélérer le processus de développement.
+
 
 Django est l’un des frameworks les plus populaires depuis quelques années maintenant et il dispose d’une armée de développeurs professionnels et de soutien du monde entier. Par conséquent, si vous vous perdez en travaillant sur quelque chose dans Django, il existe une énorme communauté où vous pouvez obtenir de l’aide et des conseils d’experts. 
 
