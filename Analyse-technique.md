@@ -11,28 +11,38 @@ Django C'est plus léger, plus expliqué architecture de django.
 ### 1. Justification du choix 
 Pour le backend plusieurs solutions existent : Django, express, Ruby on Rails,... 
 
+Django est un framework de développement web open-source Python populaire utilisé pour le développement rapide de sites web et une conception propre et pragmatique. Il s’agit d’un framework robuste et facile d’accès. Ce framework permet de se concentrer sur l’écriture d’applications au lieu de réinventer la roue. son objectif premier est de faciliter la création de sites Web orientés base de données à facettes multiples. Django présente aussi d'autre avantage comme sa légèreté et son architecture (???). Django met aussi à disposition des développeurs une interface d'administration de la base de donnée. Django possède une grande communauté. Il existe énormément de forum sur stack overflow pour django. Il est donc aisé de trouver des solutions à ces problèmes. Django est écrit en python langage considéré comme très lisible par l'homme.
 
-Django est un framework bien connu des programmeurs. Cependants, il n'est pas la seule solutions pour le backend. En effet d'autre technologie tels que Express existe. Cependant nous avons choisi d'utiliser Django pour une multitude de raisons que nous vous expliquons ci-dessous.
-* Développement plus rapide : Les développeurs peuvent utiliser le framework “batteries-included” pour ajouter des fonctionnalités afin de réduire le temps de développement et de raccourcir le délai de mise sur le marché.
-* Évolutivité : Il offre de nombreuses possibilités d’évoluer de manière transparente et de suivre l’évolution des besoins. Il prend en charge une pléthore de sites Web avec des millions d’utilisateurs et un trafic énorme.
-* Sécurité : Facilite la création de sites et d’applications sécurisées et les protège contre les attaques courantes telles que la falsification des requêtes intersites, les injections SQL, le clickjacking, etc.
-* Flexibilité : Prend en charge les changements rapides pendant le développement, grâce à la programmation explicite et à une multitude de bibliothèques et de paquets. Tu peux rapidement pivoter en fonction des tendances du marché tout en travaillant sur Django.
-* Favorable au machine learning : Préféré pour les algorithmes de mechine learning en raison de la capacité de calcul et de statistique.
-* Un riche vivier de talents : Écrit en Python, l’un des langages de programmation les plus populaires, sa popularité se traduit par la disponibilité de développeurs compétents et d’une communauté active pour accélérer le processus de développement.
+Express est un framework qui fonctionne dans [Node.js](https://mobiskill.fr/emploi/developpeur-node-js/) et qui fournit les moyens pour un développeur de créer et de maintenir des serveurs robustes. Il est livré avec de nombreuses fonctionnalités intégrées, mais dispose également d’une suite gigantesque de modules complémentaires tiers que les développeurs peuvent utiliser pour fournir de meilleures fonctionnalités, une sécurité accrue et une vitesse améliorée.Express.js ne nécessitant que JavaScript, il devient plus simple pour les programmeurs de développer des applications sans grand effort. Mais il présente une courbe d’apprentissage abrupte pour les débutants en raison des nombreux nouveaux concepts introduits dans Node.js.
+
+Ruby on Rails est un framework d'application Web open source côté serveur. En tant que modèle-vue-contrôleur, Rails fournit des structures par défaut étonnantes pour une base de données, des services Web et des pages. Il est considéré comme une méthode permettant aux développeurs de gagner du temps pour écrire du code. ce framework utilise le ruby. 
+
+
+||RoR|Django|Express|
+|----|----|-----|----|
+|Langage|Ruby|Python|Javascript|
+|Documentation |***|***|**|
+|communauté|**|***|**|
+|Sécurité|**|*** la NASA utilise également le framework Django python, ce qui est un fait suffisant en soi pour défendre sa sécurité.|**|
+|Facilité d'apprentissage|*|**|***|
+|Evolutivité|***|**|***|
+|Utilise un langage d'avenir|*|***|**|
+|des injections SQL, des scripts intersites (XSS)||***||
+
+Nous avons choisi d'utiliser Django.
 
 Django est une excellente alternative si tu envisages d’utiliser de nombreuses bibliothèques externes et une base de données relationnelle. Les développeurs Django peuvent opter pour ce framework s’ils ont besoin d’une sécurité élevée et s’ils veulent construire des applications complexes et performantes.
 
 
-
-
 Django est l’un des frameworks les plus populaires depuis quelques années maintenant et il dispose d’une armée de développeurs professionnels et de soutien du monde entier. Par conséquent, si vous vous perdez en travaillant sur quelque chose dans Django, il existe une énorme communauté où vous pouvez obtenir de l’aide et des conseils d’experts. 
 
-Maintenant si l'on compare Django à son concurrent direct Node.js nous pouvons aussi démontré que l'utilisation de django st plus propice dans notre cas. 
-En effet Django fournit une page de gestion des données du backend sous forme de tableau. Le tout étant excessivement bien structuré. Cela permet un gain de temps considérable dans le développement de l'application web étant donné qu'il n'est alors pas nécessaire de construire toute la partie géré à la gestion des données et de la base de données en elle même. 
+Maintenant si l'on compare Django à son concurrent direct Node.js nous pouvons aussi démontré que l'utilisation de django est plus propice dans notre cas. 
+En effet Django fournit une page de gestion des données du backend sous forme de tableau. Cela permet un gain de temps considérable dans le développement de l'application web étant donné qu'il n'est alors pas nécessaire de construire toute la partie géré à la gestion des données et de la base de données en elle même. 
 
-Django est en python contrairement à Node.js le python est plus facile à apprendre lorsque l'ont désir faire des choses plus poussée contrairement au javascript qui peut devenir assez compliqué. Voici enfin un petit tableau comparatif de node et django.
-Nous avons choisi d'utiliser Django.
- ![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image5wiki.PNG)
+Django est en python contrairement à Node.js et Ruby on Rails, le python est plus facile à apprendre lorsque l'ont désir faire des choses plus poussée contrairement au javascript qui peut devenir assez compliqué.
+
+
+
 
 
 ### 2. Organisation du code
