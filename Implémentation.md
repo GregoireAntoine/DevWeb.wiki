@@ -14,11 +14,11 @@ Polices en ligne.
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
-Au vu de la difficulté d'organiser des sprints hebdomadaires comme la méthode Agile le demande, nos sprint ont été plus longs et donc nous n'avons pas sut en faire autant que l'on voulait. 
+Les fonctionnalités ont été délivrée au client petit à petit tel que la méthode Agile le préconise. En effet dès la troisième entrevue, le client à pu voir les débuts du projets avec l'US faites durant le dernier sprint.  
 
-Premièrement nous avons réalisé le mvp qui consistait à un simple module de commande sans connexion, l'utilisateur devait ajouter son nom dans la commande.
+Lors du 3 ème rendez-vous nous avons remis un mvp au client. Il était constitué de la page reprenant tout les articles. 
 
-Ensuite pour le sprint suivant, nous avons ensuite mis en place les modules de connexions afin que l'utilasteur soit authentifier lors sa commande.
+Ensuite pour le sprint suivant, nous avons ensuite mis en place les modules de connexions afin que l'utilisateur soit authentifier lors sa commande.
 
 Après cela, nous avons mit en place un system d'affichage des bests-sellers.
 
@@ -36,12 +36,11 @@ Nous avons aussi rencontré quelques soucis quand à la partie du login. En effe
 
 ## Bugs résiduels / dette technique
 
-[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
 
 # Bilan des implémentations individuelles d'US
 
 ## Bilan Grégoire ANTOINE
 [Toutes les US ](https://github.com/GregoireAntoine/Dev-Web-2022/wiki/Backlog)
-Je pense que la réalisation des US se rapproche très fortement de ce à quoi le client s'attendait. En effet toutes les fonctionnalités décrites dans chacune des US est bien présente et fonctionnel dans le projet. Je suis satisfait du rendu de ce projet.
+Je pense que la conception des US à été parfaitement exécuté. Elles répondent entièrement à la demande du client. En effet toutes les fonctionnalités décrites dans chacune des US est bien présente et fonctionnel dans le projet. Je suis satisfait du rendu de ce projet. Et j'ai reçu les remerciement du client qui était ravi. 
 
 
