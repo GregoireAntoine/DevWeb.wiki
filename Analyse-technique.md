@@ -23,7 +23,7 @@ Ruby on Rails est un framework d'application Web open source côté serveur. En 
 |Langage|Ruby|Python|Javascript|
 |Documentation |***|***|**|
 |communauté|**|***|**|
-|Sécurité|**|*** la NASA utilise également le framework Django python, ce qui est un fait suffisant en soi pour défendre sa sécurité.|**|
+|Sécurité|**|*** |**|
 |Facilité d'apprentissage|*|**|***|
 |Evolutivité|***|**|***|
 |Utilise un langage d'avenir|*|***|**|
@@ -41,37 +41,42 @@ En effet Django fournit une page de gestion des données du backend sous forme d
 
 Django est en python contrairement à Node.js et Ruby on Rails, le python est plus facile à apprendre lorsque l'ont désir faire des choses plus poussée contrairement au javascript qui peut devenir assez compliqué.
 
+la NASA utilise également le framework Django python, ce qui est un fait suffisant en soi pour défendre sa sécurité.
 
 
 
 
 ### 2. Organisation du code
 
-Le code est divisé en 6 fichiers principaux.
+Django est un framework avec une architecture MVT : Model View Template
 
-1. view.py
+Model correspond au fichier permet de construire les tables de sa base de donnée. Utilise des fichier en python.
 
-Dans le fichier view va se trouver les class utilisés par les API. Celles-ci sont remplies des fonctions get/post en fonction de ce quelle doivent faire.
+View correspond au fonction utilisé. Utilise des fichier en python.
 
-2. url.py
+Templates correspond au fichier html qui permettrons l'affichage des données à l'écran par le biais de fichiers html.
 
-Ce fichier va contenir le chemin de chacune des api.
+1. Model
+ Nous retrouvons le fichier models.py. Ce fichier va définir la structure de la base de donnée : table, key,etc.
 
-3. admin.py
+2. Views
+Nous allons retrouver le fichier views.py. Ce fichier de base doitcontenir les fonctions utiles ( API, fonction de traitement de données,...). Les fonctions sont écrites dans le fichier de base views.py ou dans un autre fichier qui est ensuite importé dans views.py.
 
-Ce fichier va contenir ce qui va être afficher dans l'écran de contrôle de base de donnée fournit avec le framework.
 
-4. serializer.py
 
-Ce fichier va contenir autant de class qu'il n'y a d'API. Ces classes définisse la structure de ce que doit renvoyé l'api lorsque on y fait appel.
+3. Route
+Nous allons retrouver le fichier urls.py. Ce fichier contient les routes du projet pour la partie back-end.
 
-5. settings.py
+4. Template
+Nous retrouvons tous les fichiers html que nous désirons utilisés. ( pas utilisé lors de ce projet)
 
+5. Configuration
+nous retrouvons settings.py.
 Ce fichier va contenir tout les paramètre de Django que ce soit les authentifications pour certaines choses mais aussi les différentes bibliothèque que l'on va utiliser pour ce projet
 
-6. models.py
 
-Ce fichier va définir la structure de la base de donnée : table, key,etc.
+
+
 
 ### 3. Diagramme de classes UML
 Clé primaire souligné
