@@ -18,7 +18,9 @@ Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+Mot de passe fort pour l'administration de Django
+HTTPS
+
 
 ## Suivi de la sécurisation
 
@@ -32,11 +34,13 @@ Classez ces menaces en fonction du risque.]
 
 ## Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
+Le site web nécessite un compte utilisateur. Django de par son architecture gère cela. Il nous faut donc appliqué un RGPD à notre site. 
+Le site est apparenté à un site de vente. Il faut un cadre générale de vente. 
 
 ## Mise en oeuvre de ces contraintes
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+Pour la RGPD un cookie demande à l'utilisateur d'accepter l'application de la RGPD européenne.
+Pour les conditions générales de ventes, une page est mise à disposition de l'utilisateur. Elle lui explique toutes les conditions appliquées au site web.
 
 # Bilan
 
