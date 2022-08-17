@@ -60,5 +60,10 @@ Modifier le fichier /etc/nginx/sites-enabled/default avec :
   }
 }`
 
+installer gunicorn : `pip install gunicorn`
+
+lancer gunicorn  : `gunicorn wsgi -b 127.0.0.1:8000 --pid /tmp/gunicorn.pid --daemon`
+
+rendez vous à l'adresse : `votreip:8000/admin`
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
