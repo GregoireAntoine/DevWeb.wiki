@@ -57,20 +57,25 @@ View correspond au fonction utilisé. Utilise des fichier en python.
 Templates correspond au fichier html qui permettrons l'affichage des données à l'écran par le biais de fichiers html.
 
 1. Model
+
  Nous retrouvons le fichier models.py. Ce fichier va définir la structure de la base de donnée : table, key,etc.
 
 2. Views
+
 Nous allons retrouver le fichier views.py. Ce fichier de base doitcontenir les fonctions utiles ( API, fonction de traitement de données,...). Les fonctions sont écrites dans le fichier de base views.py ou dans un autre fichier qui est ensuite importé dans views.py.
 
 
 
 3. Route
+
 Nous allons retrouver le fichier urls.py. Ce fichier contient les routes du projet pour la partie back-end.
 
 4. Template
+
 Nous retrouvons tous les fichiers html que nous désirons utilisés. ( pas utilisé lors de ce projet)
 
 5. Configuration
+
 nous retrouvons settings.py.
 Ce fichier va contenir tout les paramètre de Django que ce soit les authentifications pour certaines choses mais aussi les différentes bibliothèque que l'on va utiliser pour ce projet
 
