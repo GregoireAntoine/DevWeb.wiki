@@ -10,13 +10,13 @@ Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à
 
 3. Description du besoin
 
-Le client souhaite réduire la perte de temps générée par la réception des commandes par téléphone. Il souhaite donc avoir un site web sur lequel sera repris la totalité des articles proposés à la vente dans sa boulangerie. Il souhaite que les clients puissent sélectionner les articles qu'ils veulent commander et spécifier la date à laquelle ils désirent réceptionner leur commande.
+Le client souhaite réduire la perte de temps générée par la réception des commandes par téléphone. Il souhaite donc avoir un site web sur lequel sera repris la totalité des articles proposés à la vente dans sa boulangerie. Il souhaite que les clients puissent sélectionner les articles qu'ils veulent commander et spécifier la date à laquelle ils désirent réceptionner leur commande. Cette date sera contrainte au jours d'ouverture de la boulangerie ainsi qu'à un délai de réception de commande de 1j. Ce qui donne réception minimum 1j après le jour de commande et pas de réception le mardi. 
 
 Le boulanger souhaite avoir accès à un tableau reprenant les commandes avec les produits et dates de chacune d'elles
 
 4. Objectif / valeur ajoutée du projet pour le client
 
-L'objectif de ce projet est de permettre au boulanger de se consacrer pleinement au métier d'artisan boulanger et de ne plus passer trop de temps au téléphone à répondre aux clients qui veulent passer commande.
+L'objectif de ce projet est de permettre au boulanger de se consacrer pleinement au métier d'artisan boulanger et de ne plus passer son temps au téléphone à répondre aux clients qui veulent passer commande.
 
 5. Contraintes
 
@@ -33,10 +33,14 @@ Le client désir avoir ce système en place dès la rentrée scolaire 2022
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-| 03/07/2022   | Réfléxion sur le design| Choix des couleurs et des templates|
-| 25/07/2022   |Première démo          | Validation de la satisfaction des attentes du client|
-|              |                       |                    |
-
+|01/07/2022|Fonctionnalité du site |Décision des tâches que le site devra pouvoir effectuer|
+| 03/07/2022 | Réfléxion sur le design| Choix des couleurs et des templates|
+|10/07/2022|Discussion ajout d'autres fonctionnalités et Récupération de tout les produits que le boulanger veut mettre sur le site | Validation du client pour autres fonctionnalités|
+|17/07/2022|Démo de la page qui affiche les produits | Client demande page plus aéré|
+| 24/07/2022   |Démo de la page qui affiche les produits, le tri des produits par catégorie       | Validation de la satisfaction des attentes du client|
+|07/08/2022|Démo du panier et page d'acceuil |Validation de la satisfaction des attentes du client|
+|14/08/2022|Démo de l'envoie de la commande et de django admin lui permettant de voir toutes ces commandes|Validation de la satisfaction des attentes du client|
+|21/08/2022|Présentation du site en ligne et explication de son utilisation | Client satisfait |
 
 
 # [Backlog](https://github.com/GregoireAntoine/DevWeb/wiki/Backlog)
