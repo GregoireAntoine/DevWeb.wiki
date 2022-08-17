@@ -4,6 +4,8 @@ Nous avons choisis d'utiliser le vps dédier au projet Admin 2. Le prix de ce vp
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
 # Technique de déploiement
+Pour récupérer les fichiers du projet nous utiliserons git.
+
 Lors de la récéption du vps il fau d'abord installer nginx et postegrsql. 
 Pour installer nginx : 
 * `sudo apt update`
@@ -66,4 +68,6 @@ lancer gunicorn  : `gunicorn wsgi -b 127.0.0.1:8000 --pid /tmp/gunicorn.pid --da
 
 rendez vous à l'adresse : `votreip:8000/admin`
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+
+Les code sera mit à jour à chaque git pull fait dans le dossier du fichier. 
+[Schéma
