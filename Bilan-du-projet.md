@@ -5,7 +5,7 @@ Nous sommes arrivés au bout du projet d'un point de vu technique. Cependant nou
 Ceci dit le client est très content du résultat définitif du site web. Et nous aussi en sommes très fier. 
 ## Points fort du projet
 
-La connexion et l'enregistrement avec google, et l'envoie de mail personnalisé lors des commandes des client
+
 
 
 # Collaboration
@@ -17,6 +17,7 @@ La collaboration a été très compliqué étant donné le peu de réaction de c
 L'organisation du groupe à été très mal répartie étant donné le manque d'implication de certaines personnes pour ce projet.
 
 ## Bilan de l'utilisation de Git
+
 Git a été utilisé à bon escient. Les commmits étaient complets, détaillés.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
