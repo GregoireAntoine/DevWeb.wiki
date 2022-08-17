@@ -67,7 +67,7 @@ Nous avons choisi de mettre en place un système de fil d'Ariane afin que l'util
 
 Evidemment notre site reprends les standards des sites de e-commerces comparable d'un point de vue visuel. Ces standard sont surtout dans le placement des boutons présent sur chacun de ces sites, le tableau correspondant au panier, la barre de navigation. 
 
-Avec notre client nous avons décider d'opté pour un design simple, clair et sobre. que nous expliquons dans la partie design située ci-dessous. Simple de par ça présentation qui ne présente pas de pages contenant des dizaines voir centaines d'éléments distincts. Clair de par sa mise page. Les informations importe se trouvent au début de la page directement sous les yeux du client. Ainsi il ne doit pas chercher après diverses informations qu'il souhaiterait. Un design sobre sans l'utilisation de couleurs flashy et de forme extravagante permet à un site de ne pas vieillir trop vite du point de vue du design.
+Avec notre client nous avons décider d'opté pour un design simple, clair et sobre. que nous expliquons dans la partie design située ci-dessous. 
 
 2. Design 
 
