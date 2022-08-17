@@ -9,6 +9,9 @@
 Django C'est plus léger, plus expliqué architecture de django.
 
 ### 1. Justification du choix 
+Pour le backend plusieurs solutions existent : Django, express, Ruby on Rails,... 
+
+
 Django est un framework bien connu des programmeurs. Cependants, il n'est pas la seule solutions pour le backend. En effet d'autre technologie tels que Express existe. Cependant nous avons choisi d'utiliser Django pour une multitude de raisons que nous vous expliquons ci-dessous.
 * Développement plus rapide : Les développeurs peuvent utiliser le framework “batteries-included” pour ajouter des fonctionnalités afin de réduire le temps de développement et de raccourcir le délai de mise sur le marché.
 * Évolutivité : Il offre de nombreuses possibilités d’évoluer de manière transparente et de suivre l’évolution des besoins. Il prend en charge une pléthore de sites Web avec des millions d’utilisateurs et un trafic énorme.
@@ -28,7 +31,7 @@ Maintenant si l'on compare Django à son concurrent direct Node.js nous pouvons 
 En effet Django fournit une page de gestion des données du backend sous forme de tableau. Le tout étant excessivement bien structuré. Cela permet un gain de temps considérable dans le développement de l'application web étant donné qu'il n'est alors pas nécessaire de construire toute la partie géré à la gestion des données et de la base de données en elle même. 
 
 Django est en python contrairement à Node.js le python est plus facile à apprendre lorsque l'ont désir faire des choses plus poussée contrairement au javascript qui peut devenir assez compliqué. Voici enfin un petit tableau comparatif de node et django.
-
+Nous avons choisi d'utiliser Django.
  ![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image5wiki.PNG)
 
 
