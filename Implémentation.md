@@ -1,11 +1,15 @@
 # Qualité du code
 
 Les conventions de codage respecté sont les suivantes : 
-* Chaque nom de class commencera avec une majuscule exemple : `MaClassDjango`
-* Chaque nom de fonction ne contiendra pas de majuscule exemple : `mafonctiondjango`
-* Les noms de variables devront être le plus explicite possible il ne pourra pas y avoir de nom de variable trop court par exemple : `compteur 🆗 mais a ⭕  `
-* Le linting pour le code du back end réalisé avec l'IDE VScode à été assuré grâce à l'extension Black Formatter.
-* Le linting pour le code du front end réalisé avec l'IDE VScode à été assuré grâce à ng lint
+* Chaque nom de class commencera avec une majuscule car nous travaillons en CamelCase exemple : `MaClassDjango`
+* Chaque nom de fonction ne contiendra pas de majuscule et un trait souligné entre chaque mots exemple : `ma_fonction_django`
+* Les noms de variables devront être le plus explicite possible exemple : `compteur 🆗 mais a ⭕  `
+* Le linting pour le code du back end réalisé avec l'IDE VScode à été assuré grâce à l'extension Black Formatter. Black formatter ignore la mise en forme précédente et applique des espaces blancs horizontaux et verticaux uniformes à votre code. Par default, black applique une longueur de ligne maximale à 88 caractères. Enfin black évite les espaces blancs verticaux parasites.
+* Le linting pour le code du front end réalisé avec l'IDE VScode à été assuré grâce à ng lint. Celui ci effectue plusieurs choses sur le code tels que Minification des scripts et des styles
+Secouer les arbres
+Élimination du code mort
+Inlining de CSS critiques
+Polices en ligne
 
 # Bilan global de la réalisation
 
