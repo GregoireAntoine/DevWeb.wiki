@@ -49,10 +49,11 @@ Le client désir avoir ce système en place dès la rentrée scolaire 2022
 
 1. Présentation des principes de conception UI/UX 
 
-Pour la partie UI, premièrement, pour éviter à l'utilisateur de rentrer des informations incorrectes ( pas au bon format pour les dates, inexistantes dans la base de données,...), nous avons décidé d'utiliser un maximum de bouton qui doivent être clair quant à leur utilité. Mais aussi d'utiliser des outils fournit par le framework pour la récupération de certaines données tel que les dates par exemple. 
+Pour la partie UI, premièrement, pour éviter à l'utilisateur de rentrer des informations incorrectes ( pas au bon format pour les dates, inexistantes dans la base de données,...), nous avons décidé d'utiliser un maximum de bouton qui doivent être clair quant à leur utilité. Mais aussi d'utiliser des outils fournit par le cadre de travail Angular pour la récupération de certaines données tel que les dates par exemple. 
 
-Le site sera d'abord constitué d'une page home reprenant les informations globales de la boulangerie, les horaires, l'adresse, des textes accrocheurs et quelques images.
-Nous avons aussi réfléchis le site comme le chemin exact que fait le cerveau de l'utilisateur lorsque il passe sa commande part téléphone : 
+Le site sera d'abord constitué d'une page d'acceuil reprenant les informations globales de la boulangerie, les horaires, l'adresse, des textes accrocheurs et quelques images. 
+
+Nous avons essayé de penser le site de la façon la plus intuitive possible. Le site est structuré en page ne contenant que peu d'informations. Les entrées que l'utilisateur peut faire sur chacune de ces pages sont réduites au strict minimum. Nous avons aussi penser le site de façon à ce qu'il respecte la procédure de commande par téléphone de la boulangerie : 
 
 1. Il réfléchit à l'ensemble des articles que la boulangerie propose.
 2. Il choisit et garde en mémoire (ici dans un panier) les articles qu'il souhaite.
@@ -60,17 +61,17 @@ Nous avons aussi réfléchis le site comme le chemin exact que fait le cerveau d
 4. Il vérifie que ça commande est correct et complète.
 5. Il la valide et reçoit confirmation que ça commande a bien été prise en compte.
 
-Toutes ces étapes mis à part la 1 et 2 sont à chaque fois des pages distinctes. Ce qui permet à l'utilisateur de ne devoir faire que une chose à la fois et donc être sûr de ce qu'il fait. Aussi le site est construit de façon à ce que le client ne puisse pas passer à l'étape 3 si l'étape 2 n'est pas effectué ( panier vide ). De même pour toute les autres étapes. Pour pouvoir avoir accès à une page d'une étape de commande toute les autres étapes doivent avoir été effectuées.
+Toutes ces étapes mis à part la 1 et 2 sont à chaque fois des pages distinctes. Ce qui permet à l'utilisateur de ne devoir faire qu'une chose à la fois. Aussi le site est construit de façon à ce que le client ne puisse pas passer à l'étape 3 si l'étape 2 n'est pas effectué ( panier vide ). De même pour toute les autres étapes. Pour pouvoir avoir accès à une page d'une étape de commande toute les autres étapes doivent avoir été effectuées.
 
-Nous avons choisi de mettre en place un système de timeline afin que l'utilisateur sache à tout moment lors du processus de commande où il en est. 
+Nous avons choisi de mettre en place un système de fil d'Ariane afin que l'utilisateur sache à qu'elle étape de la commande il se trouve. 
 
-Evidemment notre site reprends les standards des sites de e-commerces comparable d'un point de vue visuel. Ces standard sont surtout dans le placement des boutons présent sur chacun de ces sites, le tableau correspondant au panier, la navbar. 
+Evidemment notre site reprends les standards des sites de e-commerces comparable d'un point de vue visuel. Ces standard sont surtout dans le placement des boutons présent sur chacun de ces sites, le tableau correspondant au panier, la barre de navigation. 
 
-Avec notre client nous avons décider d'opté pour un design simple et clair pour diverse raison. Premièrement Au moins le design est extravagant et sort de l'ordinaire au moins le site vieillira mal avec le temps. Ensuite Au plus un site est clair, au plus l'utilisateur aura facile à l'utiliser. Tout les choix fait par rapport au design du site sont beaucoup plus détaillé dans le chapitre suivant.
+Avec notre client nous avons décider d'opté pour un design simple, clair et sobre. que nous expliquons dans la partie design située ci-dessous. Simple de par ça présentation qui ne présente pas de pages contenant des dizaines voir centaines d'éléments distincts. Clair de par sa mise page. Les informations importe se trouvent au début de la page directement sous les yeux du client. Ainsi il ne doit pas chercher après diverses informations qu'il souhaiterait. Un design sobre sans l'utilisation de couleurs flashy et de forme extravagante permet à un site de ne pas vieillir trop vite du point de vue du design.
 
 2. Design 
 
-Le client n'avait pas énormément d'attente quant au design du site web. Nous en avons discuter avec lui et lui avons donc proposé une structure simple, clair et concise afin d'être sur de ne pas perdre les gens avec trop d'informations en même temps a même endroit. Dans ce design nous avons choisit la police par défaut des navigateurs afin de s'assurer premièrement qu'il n'y ai pas de bugs d'affichage si l'on utilisait une police trop lourde mais aussi comme dit précédement, au moins un site est extraordinaire dans son design au moins il vieillit vite. Voici les exemples choisit.
+Simple de par ça présentation qui ne présente pas de pages contenant des dizaines voir centaines d'éléments distincts. Clair de par sa mise page. Les informations importe se trouvent au début de la page directement sous les yeux du client. Ainsi il ne doit pas chercher après diverses informations qu'il souhaiterait. Un design sobre sans l'utilisation de couleurs flashy et de forme extravagante permet à un site de ne pas vieillir trop vite du point de vue du design.
 
 1. page reprenant les produits
 
