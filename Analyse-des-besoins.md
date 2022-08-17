@@ -65,7 +65,7 @@ Toutes ces étapes mis à part la 1 et 2 sont à chaque fois des pages distincte
 
 Nous avons choisi de mettre en place un système de fil d'Ariane afin que l'utilisateur sache à qu'elle étape de la commande il se trouve. 
 
-Evidemment notre site reprends les standards des sites de e-commerces comparable d'un point de vue visuel. Ces standard sont surtout dans le placement des boutons présent sur chacun de ces sites, le tableau correspondant au panier, la barre de navigation. 
+Evidemment notre site reprends les standards des sites de e-commerces comparable d'un point de vue visuel. Ces standard sont surtout dans le placement des boutons présent sur chacun de ces sites, le tableau correspondant au panier, la barre de navigation. les boutons de validations seront toujours à droite et ceux de non validation à gauche. Les boutons de suppression seront de couleur rouge. Les totaux seront en gras. le bouton d'accès à la page de connection sera à droite sur la barre de navigation. Les bouton de navigation vers autres page seront sur la gauche de la barre de navigation. Le nom de la boulangerie sera le premier bouton à gauche de la barre de navigation et dirigera l'utilisateur vers la page d'acceuil. Le panier sera sur la droite des boutons de navigations de la barre de navigation 
 
 Avec notre client nous avons décider d'opté pour un design simple, clair et sobre. que nous expliquons dans la partie design située ci-dessous. 
 
