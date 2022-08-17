@@ -2,7 +2,7 @@
 
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/schema%20app%20web.PNG)
-[Explication textuelle du schéma]
+Lorsque un utilisateur utilise le site, une requête est envoyé depuis angular par l'api REST à Django. Django va alors rechercher en base de données l'informations demandé dans la requête. Lorsqu'il a récupérer cette information, il la renvoie via l'api REST. Cette réponse de est ensuite reçue par angular et est interpréter et affichée si necéssaire à l'écran.
 
 # Backend
 
