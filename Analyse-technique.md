@@ -27,7 +27,7 @@ Ruby on Rails est un framework d'application Web open source côté serveur. En 
 |Facilité d'apprentissage|*|**|***|
 |Evolutivité|***|**|***|
 |Utilise un langage d'avenir|*|***|**|
-|des injections SQL, des scripts intersites (XSS)||***||
+|protéger contre des injections SQL, des scripts intersites (XSS)||***||
 
 Nous avons choisi d'utiliser Django.
 
