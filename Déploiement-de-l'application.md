@@ -76,7 +76,9 @@ Installer Angular :
 Nous utilisons un serveur Nginx dans le cadre de se projet. Il faut donc le configurer.
 
 * créer des fichier un pour votre angular et un pour votre django dans la directory /etc/nginx/sites-enabled/
-* dans le fichier angular `server {
+* dans le fichier angular 
+
+```server {
   add_header Access-Control-Allow-Methods "DELETE, POST, GET, PUT, OPTIONS";
   add_header Access-Control-Allow-Headers "Content-Type, Authorization";
   add_header Access-Control-Allow-Origin *;
@@ -92,8 +94,8 @@ Nous utilisons un serveur Nginx dans le cadre de se projet. Il faut donc le conf
     proxy_connect_timeout 10;
     proxy_read_timeout 10;
 
-    # This line is important as it tells nginx to channel all requests to port 8000.
-    # We will later run our wsgi application on this port using gunicorn.
+    This line is important as it tells nginx to channel all requests to port 8000.
+     We will later run our wsgi application on this port using gunicorn.
     proxy_pass http://127.0.0.1:4200/;
   }
 
@@ -113,10 +115,14 @@ Nous utilisons un serveur Nginx dans le cadre de se projet. Il faut donc le conf
 
 
 
-}`
+}
+
+```
 
 * dans le fichier django : 
-`server {
+```
+
+server {
   add_header Access-Control-Allow-Methods "DELETE, POST, GET, PUT, OPTIONS";
   add_header Access-Control-Allow-Headers "Content-Type, Authorization";
   add_header Access-Control-Allow-Origin *;
@@ -132,55 +138,20 @@ Nous utilisons un serveur Nginx dans le cadre de se projet. Il faut donc le conf
     proxy_connect_timeout 10;
     proxy_read_timeout 10;
 
-    # This line is important as it tells nginx to channel all requests to port 8000.
-    # We will later run our wsgi application on this port using gunicorn.
+   
     proxy_pass http://127.0.0.1:8000/;
   }
 
 
 
-    #listen 443 ssl; # managed by Certbot
-    #ssl_certificate /etc/letsencrypt/live/boulangerie.domaineprojetadmin.ovh/fullchain.pem; # managed by Certbot
-    #ssl_certificate_key /etc/letsencrypt/live/boulangerie.domaineprojetadmin.ovh/privkey.pem; # managed by Certbot
-    #include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
-    #ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
-
-
-
-
-
-
-
-
-
-
-
-    listen 443 ssl; # managed by Certbot
-    ssl_certificate /etc/letsencrypt/live/admin.boulangerie.domaineprojetadmin.ovh/fullchain.pem; # managed by Certbot
-    ssl_certificate_key /etc/letsencrypt/live/admin.boulangerie.domaineprojetadmin.ovh/privkey.pem; # managed by Certbot
+    listen 443 ssl; 
+    ssl_certificate /etc/letsencrypt/live/admin.boulangerie.domaineprojetadmin.ovh/fullchain.pem; 
+    ssl_certificate_key /etc/letsencrypt/live/admin.boulangerie.domaineprojetadmin.ovh/privkey.pem; 
     include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
     ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
 
 }
 
-# Virtual Host configuration for example.com
-#
-# You can move that to a different file under sites-available/ and symlink that
-# to sites-enabled/ to enable it.
-#
-#server {
-#	listen 80;
-#	listen [::]:80;
-#
-#	server_name example.com;
-#
-#	root /var/www/example.com;
-#	index index.html;
-#
-#	location / {
-#		try_files $uri $uri/ =404;
-#	}
-#}
 
 server {
     if ($host = admin.boulangerie.domaineprojetadmin.ovh) {
@@ -193,17 +164,21 @@ server {
     listen 80;
     return 404; # managed by Certbot
 
+}
 
-}`
+```
 
 * dans le fichier default.old déjà présent dans la directory ajouter les lignes dans server{}
 
-`add_header Acces-Control-Methods "DELETE, GET, POST, PUT, OPTIONS";
+```
+add_header Acces-Control-Methods "DELETE, GET, POST, PUT, OPTIONS";
   add_header Access-Control-Headers "Content-type, Authorization";
   add_header Access-Control-Allow-Origin *;   
   server_name boulangerie.domaineprojetadmin.ovh www.boulangerie.domaineprojetadmin.ovh;
   access_log /var/log/nginx/boulangerie_frontend_access.log;
-`
+
+
+```
 
 Les code sera mit à jour à chaque git pull fait dans le dossier du fichier. 
 [Schéma
