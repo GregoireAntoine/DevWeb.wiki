@@ -1,5 +1,11 @@
 # Présentation globale des tests
 
+Tests unitaires : Nous utilisons le module unitest
+
+Tests end-to-end : Nous utilisons le module unitest
+
+Test d'intégration : Nous utilisons Karma
+
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
 ## Tests unitaires : Bilan
