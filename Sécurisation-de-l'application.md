@@ -3,14 +3,17 @@
 ## Biens à protéger
 
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code ne pas permettre des injections SQL. Car cela pourrait endommager la base de donnée.
-- Pour la DB il faut sécuriser son accès et les données sensible des utilisateurs. Afin que les personnes mal vaillant qui arriverait à s'introduire dans la db ne puisse pas avoir accès à ces éléments sensible. Il faut aussi limité les utilisateurs ayant des status avec beaucoup de droit.
-- Pour le Serveur il y à plusieurs éléments à sécuriser. Les ports d'accès afin de limité les plages d'accès au pirates. La connexion SSH afin de sécuriser les échanges entre le programmeur et le vps. les utilisateurs au sein du vps afin de ne pas laisser la possibilité au pirates d'avoir un accès avec l'utilisateur root souvent utilisé par défaut lors des attaques. 
+- Le code : son transfert du vps au navigateur du client, l'intégrité des données rentré par l'utilisateur.
+- Pour la DB : son accès, les utilisateurs avec des droits élevé. 
+- Pour le Serveur : port, connexion SSH, utilisateurs. 
 
 ## Risques
-Injections SQL : 
+l'intégrité des données rentré par l'utilisateur : 
+Le pirate pourrait faire des injections sql cela pourrait endommager la base de donnée, effacer des utilisateur ou pire des produits et ou commandes. La probailité de cette attaque est assez importante au vu du nombre de robot actif.
 
-Le code ne pas permettre des injections SQL. Car cela pourrait endommager la base de donnée, effacer des utilisateur ou pire des produits et ou commandes. La probailité de cette attaque est assez importante au vu du nombre de robot actif. 
+transfert du code du vps au navigateur du client : 
+
+Le pirate pourrait lire ou intercepter les échanges du client avec le serveur. Au vu du nombre de robot la probabilité est assez élevé.
 
 Intrusions en base de données : 
 
@@ -24,27 +27,48 @@ Données sensibles non cryptées :
 
 Si quelqu'un s'introduit dans la base de donnée, il peut avoir accès aux données sensibles et les utiliser par la suite. 
 
- Les ports d'accès : 
+Les ports d'accès : 
 limité les plages d'accès au pirates. Donc limité le nombre de choix qu'ils ont pour attaquer. Si un pirate arrivait à rentrer, il pourrait détruire le site ou en tirer des informations.
 
+connexion SSH : 
 
+avec une connexion sans ssh le pirate pourrait lire les échanges entre le programmeur et le vps.
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+utilisateurs : 
 
-Classez ces menaces en fonction du risque.]
+Le pirate pourrait vouloir rentrer dans le vps avec un des utilisateurs par défaut. Il pourrait alors effectué tout ce qu'il veut si il est connecté avec un utilisateur à haut droit.
+
+trafic réseau : 
+
+le vps pourrait être soumit à du traffic indésirable. 
 
 ## Contre-mesures
 
-Mot de passe fort pour l'administration de Django
-HTTPS
+l'intégrité des données rentré par l'utilisateur : django élimine de lui même les tentatives d'injections sql. Mais de plus il faut en amont laisser le moins de possibilité au utilisateurs en générales de pouvoir rentré des données qui ne serait pas corrects.
 
+transfert du code du vps au navigateur du client : mettre en place HTTPS
+
+Intrusions en base de données : Mot de passe fort.
+
+Accès à un utilisateurs de haut niveaux :  Réduire le plus possible les utilisateurs avec de haut droits. Et utiliser un mot de passe très compliqué.
+
+Données sensibles non cryptées : Django crypte de base les mots de passes des utilisateur ce qui les rends irrécupérable.
+
+Les ports d'accès : mettre en place un par feu limitant au strict minimum les ports ouverts. 
+
+connexion SSH : Installer une connexion ssh.
+
+utilisateurs : Fail2ban, mettre un temps de validité d'un client inactif. Désactivez l'utilisateur root. Utiliser des mots de passes fort.
+
+trafic réseau : Mettre en place un par-feu
 
 ## Suivi de la sécurisation
+Mettre à jour son vps. apt update et apt upgrade.
+Ne donnez à personne ses codes d'accès.
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
+La surveillance et la maintenance serait dans un premier temps effectuer par un membre du groupe de façon menstruelle. Et ensuite serait voué à être automatisée.
+
+allez voir les logs. Vérifier si les données en base de données sont correct.
 
 # Validation de la sécurité
 
