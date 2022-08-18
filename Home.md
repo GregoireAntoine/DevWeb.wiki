@@ -24,7 +24,7 @@ Le site doit permettre à n'importe quel client connecté de passer une commande
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://boulangerie.domaineprojetadmin.ovh/home)
 
 
 
