@@ -26,7 +26,8 @@ Le site doit permettre à n'importe quel client connecté de passer une commande
 
 [Accès au site du projet](https://boulangerie.domaineprojetadmin.ovh/home)
 
-
+## Vidéo de démonstration du projet
+[Accès à la vidéo de présentation](https://www.youtube.com/watch?v=5zLXG-r3Uy4)
 
 ## Liens vers les outils
 
