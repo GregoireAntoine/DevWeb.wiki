@@ -25,18 +25,16 @@
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
 
 ### Critère d'acceptation : 
-#### Scénario 1 : Authentification réussie
-**Etant donné** que j'ai encodé une combinaison de nom d'utilisateur<br>
-**et** de mot de passe valide<br>
-**Quand** je clique sur le bouton Login<br>
-**Alors** je suis authentifié
-**et** je peux cliquer sur le point de menu "Mon Compte"
+#### Scénario 1 : Authentifié
+**Etant donné** que je suis authentifié
+**Quand** je clique sur le bouton "Mon Compte"<br>
+**Alors** je suis redirigé vers la page "Login" 
+**et** je peux consulter les détails de mon compte et mes commandes.
 
-#### Scénario 2 : Authentification ratée
-**Etant donné** que j'ai encodé une mauvaise combinaison de nom d'utilisateur<br>
-**et** de mot de passe <br>
+#### Scénario 2 : Non Authentifié 
+**Etant donné** que je ne suis pas authentifié
 **Quand** je clique sur le bouton Login<br>
-**Alors** je suis ne suis pas authentifié et je peux pas effectuer des achats sur le site 
+**Alors** je suis redirigé sur la page Login et je peux m'authentifier.
 
 ### Definition of done
 * Product owner accepte l'US.
