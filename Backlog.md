@@ -1,7 +1,7 @@
-|Titre|Product Backlog Item|
-|-----|-----|
-|Authentification du client|En tant que client, je souhaite me connecter à mon compte afin de pouvoir commander des produits et consulter les informations de mon compte.|
-|Consultation du compte|En tant que client, je souhaite consulter mon compte afin de pouvoir consulter son compte et ses commandes passées.|
+|Titre|Product Backlog Item|Utilisateur|
+|-----|-----|-----|
+|Authentification du client|En tant que utilisateur, je souhaite me connecter à mon compte afin de pouvoir commander des produits et consulter les informations de mon compte.|Utilisateur|
+|Consultation du compte|En tant que utilisateur enregistré, je souhaite consulter mon compte afin de pouvoir consulter son compte et ses commandes passées.|Utilisateur enregistré|
 |||
 
 # Liste des utilisateurs
