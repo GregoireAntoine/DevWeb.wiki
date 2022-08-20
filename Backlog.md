@@ -102,7 +102,7 @@ US-01
 US-03
 
 ### Description
-** En tant qu'** administrateur<br>
+**En tant qu'** administrateur<br>
 **je souhaite** ajouter un produit <br>
 **afin** qu'il soit disponible à la vente en ligne.
 
@@ -141,7 +141,7 @@ US-03
 US-04
 
 ### Description
-** En tant qu'**administrateur  <br>
+**En tant qu'**administrateur  <br>
 **je souhaite** voir l'ensemble de mes produits <br>
 **afin** de coir ce qui est disponible dans mon catalogue.
 
@@ -180,7 +180,7 @@ US-04
 US-05
 
 ### Description
-** En tant qu'**administrateur, <br>
+**En tant qu'** administrateur, <br>
 **je souhaite** mettre à jour un produit  <br>
 **afin** de maintenir mon catalogue à jour (modification de prix, modification d'images, accessibilité sur le site)
 
@@ -217,7 +217,7 @@ US-05
 US -06
 
 ### Description
-** En tant qu'**administrateur, <br>
+**En tant qu'** administrateur, <br>
 **je souhaite** rechercher un produit dans l'administration grâce à son nom, <br>
 **afin**  de gagner du temps dans mes recherches.
 
@@ -257,7 +257,7 @@ US -06
 US-07
 
 ### Description
-** En tant qu'**administrateur <br>
+**En tant qu'** administrateur <br>
 **je souhaite** créer des utilisateurs avec des profils administrateurs <br>
 **afin** de m'aider dans la gestion du site.
 
@@ -293,7 +293,7 @@ US-07
 US-08
 
 ### Description
-** En tant qu'**administrateur <br>
+**En tant qu'** administrateur <br>
 **je souhaite** supprimer un compte utilisateur <br>
 **afin** de respecter la lois européenne RGPD.
 
@@ -331,7 +331,7 @@ US-08
 US-09
 
 ### Description
-** En tant qu'**administrateur <br>
+**En tant qu'** administrateur <br>
 **je souhaite** voir l'entièreté des commandes <br>
 **afin** prévoir au mieux leurs préparations.
 
@@ -369,7 +369,7 @@ US-09
 US-10
 
 ### Description
-** En tant que**utilisateur connecté <br>
+**En tant que** utilisateur connecté <br>
 **je souhaite** voir l'entièreté des produit disponibles à la vente <br>
 **afin** de les ajouter à mon panier.
 
@@ -408,7 +408,7 @@ US-10
 US-11
 
 ### Description
-** En tant que**utilisateur  <br>
+**En tant que** utilisateur  <br>
 **je souhaite** voir l'entièreté des produit disponibles à la vente <br>
 **afin** de me renseigner sur la gamme de produit proposé.
 
@@ -447,7 +447,7 @@ US-11
 US-12
 
 ### Description
-** En tant que**utilisateur connecté <br>
+**En tant que** utilisateur connecté <br>
 **je souhaite** ajouter des produits dans mon panier <br>
 **afin** de les commander
 
@@ -496,7 +496,7 @@ US-12
 US-13
 
 ### Description
-** En tant que** utilisateur authentifier  <br>
+**En tant que** utilisateur authentifier  <br>
 **je souhaite** voir l'entièreté de panier <br>
 **afin** de savoir si ma commande est complète.
 
