@@ -240,7 +240,7 @@ US -06
 
 
 
-## 
+## Création utilisateur droit administrateur
 ### Numéro de l'US
 US-07
 
@@ -270,8 +270,9 @@ US-07
 * Revue de code
 
 ### Estimation du temps 
+10 points
 ### Découpe en tâches
-
+* Mettre en place le système d'administration de django.
 
 ### US 1 page produits
 
