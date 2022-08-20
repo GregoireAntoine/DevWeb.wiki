@@ -26,12 +26,16 @@
 
 ### Critère d'acceptation : 
 #### Scénario 1 : Authentification réussie
-**Etant** donné que j'ai encodé une combinaison de nom d'utilisateur<br>
+**Etant donné** que j'ai encodé une combinaison de nom d'utilisateur<br>
 **et** de mot de passe valide<br>
 **Quand** je clique sur le bouton Login<br>
 **Alors** je suis authentifié et je peux effectuer des achats sur le site 
 
-
+#### Scénario 2 : Authentification ratée
+**Etant donné** que j'ai encodé une mauvaise combinaison de nom d'utilisateur<br>
+**et** de mot de passe <br>
+**Quand** je clique sur le bouton Login<br>
+**Alors** je suis ne suis pas authentifié et je peux pas effectuer des achats sur le site 
 
 ### Definition of done
 * Product owner accepte l'US.
