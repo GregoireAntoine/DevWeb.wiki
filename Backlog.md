@@ -709,7 +709,7 @@ US-18
 **afin** de pouvoir commander.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/register%20page.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 adresse mail déjà existante
