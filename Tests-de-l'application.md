@@ -1,19 +1,25 @@
 # Présentation globale des tests
 
-Tests unitaires : Nous utilisons le module unitest
+Tests unitaires : Nous utilisons le module unitest. Python unittest est un framework de test intégré pour tester le code Python. Il dispose d'un lanceur de test, ce qui nous permet d'exécuter les tests sans trop d'effort. Ainsi, nous pouvons utiliser la fonction intégrée Test de l'unité module pour tester sans utiliser les modules tiers. Et  Nous utilisons Karma pour Angular .Nous utilisons karma car c'est le module de test standard d'Angular.
 
-Tests end-to-end : Nous utilisons le module unitest
+Tests end-to-end : Nous utilisons le module unitest. Python unittest est un framework de test intégré pour tester le code Python. Il dispose d'un lanceur de test, ce qui nous permet d'exécuter les tests sans trop d'effort. Ainsi, nous pouvons utiliser la fonction intégrée Test de l'unité module pour tester sans utiliser les modules tiers.
 
-Test d'intégration : Nous utilisons Karma
-
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+Test d'intégration :
 
 ## Tests unitaires : Bilan
 
 [A indiquer : 
-- 3 
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
+- 8
+- La méthodologie pour le choix des valeurs des inputs se base pour une partie des tests en django sur la récupération de donées directement depuis la base de données. Cela permet de conserver l'intégrité des tests tout au long de l'existence du projet. Ensuite certains tests ont des valeurs prédéfinies car nous vérifions le traitement spécifique lors d'un cas précis de données reçues.
+- 
+|Test|Input|Output|
+|-----|-----|-----|
+|test_product_category_exist|patisserie|patisserie|
+|ProductTests|baguel|baguel, patisserie|
+|test_getproduct_with_authentification|s.get("http://127.0.0.1:8000/api/product?available_on_website=True" )|200,"application/json"|
+|test_getproduct_without_authentification|product_response = self.client.get(
+            "http://127.0.0.1:8000/api/product?available_on_website=True"
+        )|403,"application/json"|
 - si possible la couverture des tests concernés.  
 - Le lien vers le code des tests en question
 ]
@@ -25,7 +31,7 @@ Test d'intégration : Nous utilisons Karma
 
 ## Tests end-to-end : Bilan 
 
-[Idem] 
+2
 
 ## Bilan général des tests
 
