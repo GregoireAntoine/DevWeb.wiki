@@ -48,7 +48,7 @@ US-01
 ## Le client veut consulter son compte
 
 ### Numéro de l'US
- US-01
+ US-02
 
 ### Description
 **En tant que** client, <br>
@@ -84,7 +84,40 @@ US-01
 ### Découpe en tâches
 * Création d'une page de connexion.
 
-Le client consulte son compte et ses commandes
+
+
+
+## L'administrateur rajoute un produit
+### Numéro de l'US
+US-03
+
+### Description
+** En tant qu'** administrateur<br>
+**je souhaite** ajouter un produit <br>
+**afin** qu'il soit disponible à la vente en ligne.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : Le produit n'existe pas dans le système
+**Etant donné** que le produit n'existe pas dans le système<br>
+**Quand** je clique sur ajouter<br>
+**Alors** je vois apparaitre un message de succès <br>
+
+#### Scénario 2 : Le produit existe dans le système
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+5 points
+
+### Découpe en tâches
 
 
 
