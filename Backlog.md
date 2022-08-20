@@ -682,7 +682,7 @@ US-17
 
 ## Création d'un compte utilisateur
 ### Numéro de l'US
-US-17
+US-18
 
 ### Description
 **En tant que** utilisateur non identifié  <br>
@@ -716,3 +716,41 @@ US-17
 ### Découpe en tâches
 * Mettre en place la page d'inscription.
 * Mettre en place la page de connexion.
+
+***
+
+## Envoi d'un message au boulanger
+### Numéro de l'US
+US-19
+
+### Description
+**En tant que** utilisateur identifié  <br>
+**je souhaite** envoyé un message à l'administrateur <br>
+**afin** de communiquer avec l'administrateur.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 le message contient un sujet et un message
+**Etant donné** le message contient un sujet et un message,   <br>
+**Quand** je clique sur le bouton envoyé <br>
+**Alors**Je reçois un message de succès.<br>
+
+#### Scénario 2 le message ne contient pas tout ce qu'il faut ( sujet et message)
+**Etant donné** le message ne contient pas tout ce qu'il faut,   <br>
+**Quand** je clique sur le bouton envoyé<br>
+**Alors**Je reçois un message d'erreur.<br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+10 points
+
+### Découpe en tâches
+* Mettre en place la section de message
