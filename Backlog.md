@@ -7,8 +7,46 @@
 * Utilisateur : Il s'agit du visiteur ou futur client qui désire voir les produits qui sont disponible dans sa boulangerie.
 
 # User Stories
+
+
+
+
+## Le client consulte son compte et ses commandes.
+### Numéro de l'US
+ US-01
+
+### Description
+** En tant que** utilisateur, <br>
+**je souhaite** consulter mon compte et mes commandes passsées <br>
+**afin** 
+
+#### Maquettes
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
 [A TRIER PAR PRIORITE]
+
+
+### Critère d'acceptation : 
+#### Scénario 1 :
+J'
+### Definition of done
+
+### Estimation du temps 
+### Découpe en tâches
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
