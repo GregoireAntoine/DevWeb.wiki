@@ -87,5 +87,5 @@ Pour la RGPD un cookie demande à l'utilisateur d'accepter l'application de la R
 Pour les conditions générales de ventes, une page est mise à disposition de l'utilisateur. Elle lui explique toutes les conditions appliquées au site web.
 
 # Bilan
-
+Nous pensons que la sécurisation est assez bien étant donné la [note reçue](https://www.ssllabs.com/ssltest/analyze.html?d=www.boulangerie.domaineprojetadmin.ovh&latest)
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
