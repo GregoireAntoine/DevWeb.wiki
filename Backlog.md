@@ -240,21 +240,28 @@ US -06
 
 
 
-## Le client
+## 
 ### Numéro de l'US
-
+US-07
 
 ### Description
-** En tant que** <br>
-**je souhaite** <br>
-**afin** 
+** En tant qu'**administrateur <br>
+**je souhaite** créer des utilisateurs avec des profils administrateurs <br>
+**afin** de m'aider dans la gestion du site.
 
 #### Maquettes
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 :
+#### Scénario 1 : L'utilisateur existe déjà 
+**Etant donné** que l'utilisateur existe déjà <br>
+**Quand** je modifie son profil pour lui donner les droits d'administration <br>
+**Alors** je vois apparaitre un message de succès <br>
 
+#### Scénario 1 : L'utilisateur n'existe pas
+**Etant donné** que l'utilisateur n'existe pas<br>
+**Quand** je créer son compte <br>
+**Alors** je vois apparaitre un message de succès <br>
 ### Definition of done
 * Product owner accepte l'US.
 * Les critères d'acceptances sont respectés.
@@ -383,51 +390,12 @@ Critère d'acceptation :
 * Aucuns
 
 (Grégoire Antoine)
-### US 13 home bestesellers
 
-En tant que client de la boulangerie je souhaite avoir les produits tendances afin de potentiellement m'aider dans le choix de ma commande.
 
-En tant que boulanger je souhaite mettre en avant mes bestsellers afin de conseiller le client au mieux.
+En tant que utilisateurs, utilisateurs enregistré je souhaite avoir accès au tendance de vente afin d'avoir envie d'acheter.
 
-Critère d'acceptation : 
-* Aucuns
 
-(Grégoire Antoine)
 
-### US 14 navbar
-
-En tant que client de la boulangerie je souhaite avoir la capacité de me déplacer entre toute les pages afin de pouvoir consulter chacune d'elle le plus aisément du monde. Et y voir le nombre total d'articles différents que j'ai dans mon panier.
-
-Critère d'acceptation : 
-* Aucuns
-
-(Grégoire Antoine)
-
-### US 15 timeline
-
-En tant que client de la boulangerie je souhaite avoir une timeline du processus de commande afin de savoir où je me trouve dans le processus de commande.(Grégoire Antoine)
-
-Critère d'acceptation : 
-* Remplir chacune des étapes du processus de commande.
-
-(Grégoire Antoine)
-
-### US 16 Register
-
-En tant que client, je souhaite pouvoir me créer un compte utilisateur afin de pouvoir procédé à une commande.
-
-Critère d'acceptation : 
-* Aucuns
-
-(Grégoire Antoine)
-
-### US 17 Login
-
-En tant que client, je souhaite pouvoir me connecter à mon compte utilisateur afin de pouvoir procédé à une commande et voir mes commandes passées.
-
-Critère d'acceptation : 
-* Avoir déjà créé un compte
-* Se souvenir de son username et mot de passe
 
 
 ### 
