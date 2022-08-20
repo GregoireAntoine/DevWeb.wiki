@@ -364,126 +364,171 @@ US-09
 
 ***
 
+## Voir produits
+### Numéro de l'US
+US-10
+
+### Description
+** En tant que**utilisateur connecté <br>
+**je souhaite** voir l'entièreté des produit disponibles à la vente <br>
+**afin** de les ajouter à mon panier.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : il existe des produits  
+**Etant donné** qu'il existe des produits,   <br>
+**Quand** je clique sur le bouton produit<br>
+**Alors** je suis redirigé vers la page,<br>
+**et** je vois l'entièreté des produits disponibles <br>
+
+#### Scénario 2 : Il n'existe pas de produits  
+**Etant donné** qu'il existe pas de produits,     <br>
+**Quand** je sélectionne la table product dans django admin,<br>
+**Alors** je vois apparaitre une page indiquant qu'il n'y aucuns produits disponibles.<br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+### Découpe en tâches
+* Mettre en place la page affichant les produits
+* Mettre en plâce une api permettant de récupérer les produits disponible.
+
+***
+
+## Voir produits
+### Numéro de l'US
+US-11
+
+### Description
+** En tant que**utilisateur  <br>
+**je souhaite** voir l'entièreté des produit disponibles à la vente <br>
+**afin** de me renseigner sur la gamme de produit proposé.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : il existe des produits  
+**Etant donné** qu'il existe des produits,   <br>
+**Quand** je clique sur le bouton produit<br>
+**Alors** je suis redirigé vers la page,<br>
+**et** je vois l'entièreté des produits disponibles <br>
+
+#### Scénario 2 : Il n'existe pas de produits  
+**Etant donné** qu'il existe pas de produits,     <br>
+**Quand** je sélectionne la table product dans django admin,<br>
+**Alors** je vois apparaitre une page indiquant qu'il n'y aucuns produits disponibles.<br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+### Découpe en tâches
+* Mettre en place la page affichant les produits
+* Mettre en place une api permettant de récupérer les produits disponible.
+
+***
+
+## Ajouter produits au panier
+### Numéro de l'US
+US-12
+
+### Description
+** En tant que**utilisateur connecté <br>
+**je souhaite** ajouter des produits dans mon panier <br>
+**afin** de les commander
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : Je suis authentifier et il existe des produits
+**Etant donné** qu'il existe des produits,   <br>
+**et** que je suis authentifié,<br>
+**Quand** je clique sur le bouton "ajouter au panier" d'un produit,<br>
+**Alors** le produit est rajouter à mon panier<br>
 
 
+#### Scénario 2 : Il n'existe pas de produits et je suis authentifié 
+**Etant donné** qu'il existe pas de produits,     <br>
+**Quand** je sélectionne la table product dans django admin,<br>
+**Alors** je vois apparaitre une page indiquant qu'il n'y aucuns produits disponibles.<br>
 
-### US 1 page produits
+#### Scénario 3 : Il n'existe pas de produits et je ne suis pas authentifié 
+**Etant donné** qu'il existe pas de produits,     <br>
+**Quand** je sélectionne la table product dans django admin,<br>
+**Alors** je vois apparaitre une page indiquant qu'il n'y aucuns produits disponibles.<br>
 
-En tant que utilisateur du site de la boulangerie je souhaite avoir accès à l'ensemble des produits que me propose la boulangerie sous forme de tableau avec leurs noms, prix, photos afin de pouvoir voir les produits et me faire une idée de ce que je désire et pouvoir les ajouter à mon panier. 
+#### Scénario 4 : Je ne suis pas authentifier et il existe des produits
+**Etant donné** qu'il existe des produits,   <br>
+**et** que je ne suis pas authentifié,<br>
+**Quand** je suis sur la page produits,<br>
+**Alors** je n'est pas de boutons pour ajouter des produits dans mon panier<br>
 
-Critère d'acceptation : 
-* aucuns
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
 
-(Grégoire Antoine)
-### US 2 page produits tri des produits
+### Estimation du temps 
+15 points
+### Découpe en tâches
+* Mettre en place la class panier.
 
-En tant que client de la boulangerie je souhaite avoir accès à un type spécifique de produits afin d'accélérer ma commande et de ne pas passer mon temps à chercher le produit que je désire parmi les dizaines de produits proposés. 
-Critère d'acceptation : 
-* être sur la page des produits ou être sur la page d'une catégorie de produit
+***
+## Voir panier
+### Numéro de l'US
+US-13
 
-(Grégoire Antoine)
+### Description
+** En tant que** utilisateur authentifier  <br>
+**je souhaite** voir l'entièreté de panier <br>
+**afin** de savoir si ma commande est complète.
 
-### US 3 Mise en place du panier
+#### Maquettes
 
-En tant que client de la boulangerie je souhaite avoir un endroit où stocker tout les produits que je désire afin de ne pas faire plusieurs commande mais tout rassembler en une seule commande.
+### Critère d'acceptation : 
 
-Critère d'acceptation : 
-* aucuns
+#### Scénario 1 : Panier est vide  
+**Etant donné** que le panier est vide,   <br>
+**Quand** je clique sur l'icon panier <br>
+**Alors** je suis redirigé vers la page panier,<br>
+**et** y lis que mon panier est vide avec un bouton m'invitant à être rediriger vers la page des produits pour en ajouter <br>
 
-(Grégoire Antoine)
-### US 4 Ajout de produit au panier
-En tant que client, je souhaite pouvoir ajouter une quantités des produits que je veux dans mon panier  afin de pouvoir avoir une commande complète.
+#### Scénario 2 : Panier contient des produits
+**Etant donné** que le panier n'est pas vide,     <br>
+**Quand** je clique sur l'icon panier,<br>
+**Alors** je suis redirigé vers la page panier ,<br>
+**et** y trouve tout mes produits sous forme de tableau.
 
-Critère d'acceptation : 
-* aucuns
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
 
-(Grégoire Antoine)
-### US 5 panier voir
+### Estimation du temps 
+15 points
 
-En tant que client de la boulangerie je souhaite avoir la possibilité de voir mon panier afin d'être sur que j'ai pas oublié de produits ou que je n'ai pas ajouter des produits que je ne désire pas.
-
-Critère d'acceptation : 
-* Avoir ajouter des produits dans son panier
-
-(Grégoire Antoine)
-
-
-
-### US 6 date de commande
-
-En tant que client de la boulangerie je souhaite pouvoir choisir la date de réception de ma commande afin de pouvoir la retirer à un moment ou je suis disponible et le jour ou j'en ai besoin.
-
-Critère d'acceptation : 
-* Avoir ajouter des produits dans son panier
-* Avoir valider le contenu de son panier.
-
-(Grégoire Antoine)
-
-### US 7 page récapitulative
-
-En tant que client de la boulangerie je souhaite avoir un récapitulatif de ma commande avant de la valider afin de m'assurer de la bonne teneur de mon panier et de la date que j'ai renseignée.
-
-Critère d'acceptation : 
-* Avoir ajouter des produits dans son panier
-* Avoir valider le contenu de son panier.
-* Avoir choisi une date valide 
-* Avoir enregistré la date
-
-(Grégoire Antoine)
-
-### US 8 page confirmation
-
-En tant que client de la boulangerie je souhaite avoir un message de confirmation afin de m'assurer que ma commande à bien été réceptionnée et enregistré dans la base de donnée.
-
-Critère d'acceptation : 
-* Avoir ajouter des produits dans son panier
-* Avoir valider le contenu de son panier.
-* Avoir choisi une date valide 
-* Avoir enregistré la date
-* Etre logger
-* Avoir envoyé sa commande via le bouton sur la page checkout
-* Il faut que la commande s'enregistre sans retour d'erreur de la base de donnée.
-
-(Grégoire Antoine)
-### US 9 Envoie d'un email avec la commande du client
-En tant que client, je souhaite recevoir un mail reprenant toute ma commande afin de garder une trace de celle-ci autre part que sur internet.
-
-Critère d'acceptation : 
-* Avoir ajouter des produits dans son panier
-* Avoir valider le contenu de son panier.
-* Avoir choisi une date valide 
-* Avoir enregistré la date
-* Etre logger
-* Avoir envoyé sa commande via le bouton sur la page checkout
-* Il faut que la commande s'enregistre sans retour d'erreur de la base de donnée.
-
-### US 10 Page commande voir les commandes ( clients ) 
-En tant que client je souhaite voir les commandes passée précédemment afin de me rappeler mes anciennes commandes et voir celle qui sont en cours et si nécessaire pouvoir les supprimer.
+### Découpe en tâches
+* Mettre en place la page affichant le panier
 
 
-Critère d'acceptation : 
-* Etre logger
-* Avoir déjà passé des commandes 
-* Avoir des commandes en cours
-* Ne pas avoir supprimé toutes ces commandes en cours et anciennes commandes.
+***
 
-(Grégoire Antoine)
-
-### US 11 Forum de discussion
-En tant que client je souhaite pouvoir contacter mon boulanger via un forum afin de ne pas le déranger par téléphone et recevoir plus d'informations. ou simplement lui faire passer un message.
-
-Critère d'acceptation : 
-* Etre logger
-
-(Grégoire Antoine)
-
-
-
-En tant que utilisateurs, utilisateurs enregistré je souhaite avoir accès au tendance de vente afin d'avoir envie d'acheter.
-
-
-
-
-
-### 
-(Grégoire Antoine)
