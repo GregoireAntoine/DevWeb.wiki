@@ -792,3 +792,41 @@ US-20
 ### Découpe en tâches
 * Mettre en place la section de message
 
+
+
+***
+
+## Conditions Générales de ventes
+### Numéro de l'US
+US-21
+
+### Description
+**En tant que** administrateur  <br>
+**je souhaite** avoir une page de conditions générale de vente <br>
+**afin** d'être en ordre avec la loi.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : le site fonctionne
+**Etant donné** le site fonctionne,   <br>
+**Quand** je clique sur le CDV <br>
+**Alors** Je suis redirigé vers la page de conditions générales de vente .<br>
+
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+5 points
+
+### Découpe en tâches
+* Mettre en place la page de conditions générale de vente
+
+
