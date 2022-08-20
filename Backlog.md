@@ -14,7 +14,7 @@
 US-01
 
 ### Description
-** En tant que** client<br>
+**En tant que** client<br>
 **je souhaite** me connecter à mon compte <br>
 **afin** de pouvoir commander des produits et consulter les informations de mon compte.
 
