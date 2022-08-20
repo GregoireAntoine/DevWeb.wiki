@@ -9,7 +9,41 @@
 # User Stories
 
 
+## Le client s'authentifie dans le système
+### Numéro de l'US
+US-01
 
+### Description
+** En tant que** client<br>
+**je souhaite** me connecter à mon compte <br>
+**afin** de pouvoir commander des produits et consulter les informations de mon compte.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : Le client introduit une combinaison de nom d'utilisateur et mot de passe correct. 
+**Etant donné** que j'ai utilisé une combinaison de nom d'utilisateur et mot de passe correct,<br>
+**Quand** je clique sur le bouton Login<br>
+**Alors** je suis redirigé vers la page d'acceuil <br>
+
+#### Scénario 2 : Le client introduit une combinaison de nom d'utilisateur et mot de passe incorrect. 
+**Etant donné** que j'ai utilisé une combinaison de nom d'utilisateur et mot de passe incorrect,<br>
+**Quand** je clique sur le bouton Login<br>
+**Alors** Un message d'erreur s'affiche en dessous du bouton Login<br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 Points
+
+### Découpe en tâches
+* Mettre en place une page avec un formulaire de connexion
 
 ## Le client veut consulter son compte
 
@@ -18,23 +52,24 @@
 
 ### Description
 **En tant que** client, <br>
-**je souhaite** m'authentifier <br>
+**je souhaite** consulter mon comtpe <br>
 **afin de** pouvoir consulter son compte et ses commandes passées.
 
 #### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
+
 
 ### Critère d'acceptation : 
 #### Scénario 1 : Authentifié
-**Etant donné** que je suis authentifié
+**Etant donné** que je suis authentifié<br>
 **Quand** je clique sur le bouton "Mon Compte"<br>
-**Alors** je suis redirigé vers la page "Login" 
-**et** je peux consulter les détails de mon compte et mes commandes.
+**Alors** je suis redirigé vers la page avec mon compte <br>
+**et** je peux consulter les détails de mon compte et mes commandes.<br>
 
 #### Scénario 2 : Non Authentifié 
-**Etant donné** que je ne suis pas authentifié
+**Etant donné** que je ne suis pas authentifié<br>
 **Quand** je clique sur le bouton Login<br>
-**Alors** je suis redirigé sur la page Login et je peux m'authentifier.
+**Alors** je suis redirigé sur la page Login <br>
+**et** je peux m'authentifier.
 
 ### Definition of done
 * Product owner accepte l'US.
