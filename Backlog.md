@@ -126,7 +126,7 @@ US-03
 **afin** qu'il soit disponible à la vente en ligne.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 : Le produit n'existe pas dans le système
@@ -165,7 +165,7 @@ US-04
 **afin** de coir ce qui est disponible dans mon catalogue.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 : J'ai des produits dans mon catalogue
@@ -520,7 +520,7 @@ US-13
 **afin** de savoir si ma commande est complète.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/panier.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 : Panier est vide  
