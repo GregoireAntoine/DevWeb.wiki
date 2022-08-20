@@ -16,10 +16,8 @@ Test d'intégration :
 |-----|-----|-----|
 |test_product_category_exist|patisserie|patisserie|
 |ProductTests|baguel|baguel, patisserie|
-|test_getproduct_with_authentification|s.get("http://127.0.0.1:8000/api/product?available_on_website=True" )|200,"application/json"|
-|test_getproduct_without_authentification|product_response = self.client.get(
-            "http://127.0.0.1:8000/api/product?available_on_website=True"
-        )|403,"application/json"|
+|test_getproduct_with_authentification|`s.get("http://127.0.0.1:8000/api/product?available_on_website=True" )`|200,"application/json"|
+|test_getproduct_without_authentification|`product_response = self.client.get("http://127.0.0.1:8000/api/product?available_on_website=True")`|403,"application/json"|
 - si possible la couverture des tests concernés.  
 - Le lien vers le code des tests en question
 ]
