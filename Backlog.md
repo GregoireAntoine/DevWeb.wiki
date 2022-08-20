@@ -11,30 +11,39 @@
 
 
 
-## Le client consulte son compte et ses commandes.
+## Le client s'authentifie sur le site web
+
 ### Numéro de l'US
  US-01
 
 ### Description
-** En tant que** utilisateur, <br>
-**je souhaite** consulter mon compte et mes commandes passsées <br>
-**afin** 
+** En tant que** client, <br>
+**je souhaite** m'authentifier <br>
+**afin de** pouvoir acheter des produits 
 
 #### Maquettes
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
-[A TRIER PAR PRIORITE]
-
 
 ### Critère d'acceptation : 
-#### Scénario 1 :
-J'
-### Definition of done
+#### Scénario 1 : Authentification réussie
+**Etant** donné que j'ai encodé une combinaison de nom d'utilisateur<br>
+**et** de mot de passe valide<br>
+**Quand** je clique sur le bouton Login<br>
+**Alors** je suis authentifié et je peux effectuer des achats sur le site 
 
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
 ### Estimation du temps 
 ### Découpe en tâches
 
 
-
+Le client consulte son compte et ses commandes
 
 
 
