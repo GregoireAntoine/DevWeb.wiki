@@ -201,6 +201,42 @@ US-05
 
 
 
+## Rechercher un produit avec son nom
+
+### Numéro de l'US
+US -06
+
+### Description
+** En tant qu'**administrateur, <br>
+**je souhaite** rechercher un produit dans l'administration grâce à son nom, <br>
+**afin**  de gagner du temps dans mes recherches.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : Le produit existe 
+**Etant donné** que le produit existe<br>
+**Quand** je le cherche avec son nom <br>
+**Alors** je vois apparaitre la liste des produits présent dans mon catalogue en ligne <br>
+
+#### Scénario 2 : Le produit n'existe pas 
+**Etant donné** que le produit n'existe<br>
+**Quand** je le cherche avec son nom <br>
+**Alors** je vois apparaitre la liste avec écrit "0 products" <br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+5 points
+
+### Découpe en tâches
+* Mettre en place le système d'administration de django.
 
 
 
