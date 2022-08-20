@@ -181,4 +181,3 @@ add_header Acces-Control-Methods "DELETE, GET, POST, PUT, OPTIONS";
 ```
 
 Les code sera mit à jour à chaque git pull fait dans le dossier du fichier. 
-[Schéma
