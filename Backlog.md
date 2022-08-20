@@ -382,14 +382,7 @@ Critère d'acceptation :
 * Etre logger
 
 (Grégoire Antoine)
-### US 12 page home
 
-En tant que client je souhaite avoir une page d'acceuil m'expliquant le pourquoi du site, et reprennant les informations générales de la boulangerie afin d'être au courant du but du site et de comment il fonctionne.
-
-Critère d'acceptation : 
-* Aucuns
-
-(Grégoire Antoine)
 
 
 En tant que utilisateurs, utilisateurs enregistré je souhaite avoir accès au tendance de vente afin d'avoir envie d'acheter.
