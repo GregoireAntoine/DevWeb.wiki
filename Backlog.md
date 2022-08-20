@@ -1,10 +1,10 @@
 # Liste des utilisateurs
 
-* Administrateur : Celui-ci se trouvera être le boulanger. Il aura un accès total à sa base de données qu'il pourra gérer depuis la page admin de celle-ci
+* Administrateur : Il s'agit du boulanger. Il aura un accès à l'administrateur, à son site internet.
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur enregistré : Il s'agit d'un client qui désire passer une commande. 
 
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur : Il s'agit du visiteur ou futur client qui désire voir les produits qui sont disponible dans sa boulangerie.
 
 # User Stories
 
