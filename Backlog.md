@@ -1,3 +1,9 @@
+|Titre|Product Backlog Item|
+|-----|-----|
+|Authentification du client|En tant que client, je souhaite me connecter à mon compte afin de pouvoir commander des produits et consulter les informations de mon compte.|
+|Consultation du compte|En tant que client, je souhaite consulter mon compte afin de pouvoir consulter son compte et ses commandes passées.|
+|||
+
 # Liste des utilisateurs
 
 * Administrateur : Il s'agit du boulanger. Il aura un accès à l'administrateur, à son site internet.
@@ -9,7 +15,7 @@
 # User Stories
 
 
-## Le client s'authentifie dans le système
+## Authentification du client
 ### Numéro de l'US
 US-01
 
@@ -45,7 +51,7 @@ US-01
 ### Découpe en tâches
 * Mettre en place une page avec un formulaire de connexion
 
-## Le client veut consulter son compte
+## Consultation du compte
 
 ### Numéro de l'US
  US-02
