@@ -11,7 +11,7 @@
 
 
 
-## Le client s'authentifie sur le site web
+## Le client veut consulter son compte
 
 ### Numéro de l'US
  US-01
@@ -19,7 +19,7 @@
 ### Description
 **En tant que** client, <br>
 **je souhaite** m'authentifier <br>
-**afin de** pouvoir acheter des produits et consulter mon compte.
+**afin de** pouvoir consulter son compte et ses commandes passées.
 
 #### Maquettes
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
@@ -29,7 +29,8 @@
 **Etant donné** que j'ai encodé une combinaison de nom d'utilisateur<br>
 **et** de mot de passe valide<br>
 **Quand** je clique sur le bouton Login<br>
-**Alors** je suis authentifié et je peux effectuer des achats sur le site 
+**Alors** je suis authentifié
+**et** je peux cliquer sur le point de menu "Mon Compte"
 
 #### Scénario 2 : Authentification ratée
 **Etant donné** que j'ai encodé une mauvaise combinaison de nom d'utilisateur<br>
