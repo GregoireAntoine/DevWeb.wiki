@@ -531,4 +531,188 @@ US-13
 
 
 ***
+## Voir panier
+### Numéro de l'US
+US-14
 
+### Description
+**En tant que** utilisateur non authentifier  <br>
+**je souhaite** voir l'entièreté de panier <br>
+**afin** de savoir si ma commande est complète.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : je ne suis pas authentifier 
+**Etant donné** que je ne suis pas authentifier ,   <br>
+**Quand** je clique sur l'icon panier <br>
+**Alors** je suis redirigé vers la page panier,<br>
+**et** y lis que mon panier est vide avec un bouton m'invitant à être rediriger vers la page des produits pour en ajouter <br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+
+### Découpe en tâches
+* Mettre en place la page affichant le panier
+
+
+***
+
+## Valider commande
+### Numéro de l'US
+US-15
+
+### Description
+**En tant que** utilisateur authentifier  <br>
+**je souhaite** valider ma commande <br>
+**afin** de la transmettre au boulanger.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : Mon panier n'est pas vide 
+**Etant donné** que mon panier n'est pas vide,   <br>
+**Etant donné** que j'ai définit une date de réception,   <br>
+**Quand** je clique sur le bouton valider commande <br>
+**Alors** ma commande est envoyée,<br>
+**et** je suis redirigé vers une page me confirmant l'envoie de ma commande. <br>
+
+#### Scénario 2 : Ma commande n'est pas valide
+**Etant donné** ma commande n'est pas valide,   <br>
+**Quand** je clique sur le bouton valider commande <br>
+**Alors** ma commande n'est pas enregistrée envoyée,<br>
+**et** je reçoit un message d'erreur <br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+
+### Découpe en tâches
+* Mettre en place la page de `checkout` 
+* Mettre en place l'api de mise en db de la commande
+* Mettre en place l'api d'envoie de message de confirmation
+* Mettre en place le page de confirmation de commande
+* Mettre en place le message d'erreur
+
+***
+
+## Mail de confirmation
+### Numéro de l'US
+US-16
+
+### Description
+**En tant que** utilisateur authentifier  <br>
+**je souhaite** recevoir un mail de confirmation <br>
+**afin** d'avoir une trace pour moi de ma commande.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : ma commande est enregistrée
+**Etant donné** ma commande est enregistrée,   <br>
+**Quand** je regarde mes mails <br>
+**Alors**j'ai reçu un mail contenant ma commande et toutes ces informations,<br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+10 points
+
+### Découpe en tâches
+* Mettre en place l'envoie de mail
+
+
+
+***
+## Mail de notification
+### Numéro de l'US
+US-17
+
+### Description
+**En tant que** administrateur  <br>
+**je souhaite** recevoir un mail <br>
+**afin** d'être au courant des commandes reçues.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : Une commande est passée
+**Etant donné** une commande est passée,   <br>
+**Quand** je regarde mes mails <br>
+**Alors**j'ai reçu un mail contenant une commande et toutes ces informations.<br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+
+### Découpe en tâches
+* Mettre en place l'envoie de mail
+
+
+
+***
+
+## Création d'un compte utilisateur
+### Numéro de l'US
+US-17
+
+### Description
+**En tant que** utilisateur non identifié  <br>
+**je souhaite** créer un compte <br>
+**afin** de pouvoir commander.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 adresse mail déjà existante
+**Etant donné** mon adresse mail est déjà existante,   <br>
+**Quand** je clique sur le bouton valider <br>
+**Alors**Je reçois un message d'erreur.<br>
+
+#### Scénario 2 adresse mail libre
+**Etant donné** mon adresse mail est libre,   <br>
+**Quand** je clique sur le bouton valider <br>
+**Alors**Je suis rediriger vers la page de connexion.<br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+20 points
+
+### Découpe en tâches
+* Mettre en place la page d'inscription.
+* Mettre en place la page de connexion.
