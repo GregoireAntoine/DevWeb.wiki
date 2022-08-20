@@ -15,12 +15,12 @@
 # User Stories
 
 
-## Authentification du client
+## Authentification de l'utilisateur 
 ### Numéro de l'US
 US-01
 
 ### Description
-**En tant que** client<br>
+**En tant que** utilisateur <br>
 **je souhaite** me connecter à mon compte <br>
 **afin** de pouvoir commander des produits et consulter les informations de mon compte.
 
@@ -28,12 +28,12 @@ US-01
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
 ### Critère d'acceptation : 
 
-#### Scénario 1 : Le client introduit une combinaison de nom d'utilisateur et mot de passe correct. 
+#### Scénario 1 : L'utilisateur introduit une combinaison de nom d'utilisateur et mot de passe correct. 
 **Etant donné** que j'ai utilisé une combinaison de nom d'utilisateur et mot de passe correct,<br>
 **Quand** je clique sur le bouton Login<br>
 **Alors** je suis redirigé vers la page d'acceuil <br>
 
-#### Scénario 2 : Le client introduit une combinaison de nom d'utilisateur et mot de passe incorrect. 
+#### Scénario 2 : L'utilisateur introduit une combinaison de nom d'utilisateur et mot de passe incorrect. 
 **Etant donné** que j'ai utilisé une combinaison de nom d'utilisateur et mot de passe incorrect,<br>
 **Quand** je clique sur le bouton Login<br>
 **Alors** Un message d'erreur s'affiche en dessous du bouton Login<br>
