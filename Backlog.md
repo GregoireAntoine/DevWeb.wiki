@@ -130,6 +130,39 @@ US-03
 * Mettre en place le système d'administration de django.
 
 
+## Voir l'ensemble des produits
+### Numéro de l'US
+US-04
+
+### Description
+** En tant qu'**administrateur  <br>
+**je souhaite** voir l'ensemble de mes produits <br>
+**afin** de coir ce qui est disponible dans mon catalogue.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : J'ai des produits dans mon catalogue
+**Etant donné** qu'il existe des produits<br>
+**Quand** j'accède à la page listant les produits<br>
+**Alors** je vois apparaitre la liste des produits présent dans mon catalogue en ligne <br>
+#### Scénario 2 : Je n'ai aucuns produits dans mon catalogue
+**Etant donné** qu'il n'existe aucun produit<br>
+**Quand** j'accède à la page listant les produits<br>
+**Alors** je vois apparaitre un chiffre 0 m'indiquant qu'il n'y a aucuns produits. <br
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+5 points
+
+### Découpe en tâches
+* Mettre en place le système d'administration de django.
 
 
 
@@ -140,7 +173,7 @@ US-03
 
 
 
-[Pour les US persos : Indiquer le nom de l'étudiant responsable]
+
 
 
 
