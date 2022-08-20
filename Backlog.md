@@ -51,6 +51,8 @@ US-01
 ### Découpe en tâches
 * Mettre en place une page avec un formulaire de connexion
 
+***
+
 ## Consultation du compte
 
 ### Numéro de l'US
@@ -93,6 +95,8 @@ US-01
 
 
 
+***
+
 ## Ajout d'un produit
 ### Numéro de l'US
 US-03
@@ -129,6 +133,8 @@ US-03
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
 
+
+***
 
 ## Voir l'ensemble des produits
 ### Numéro de l'US
@@ -167,6 +173,8 @@ US-04
 
 
 
+***
+
 ## Mettre à jour un produit
 ### Numéro de l'US
 US-05
@@ -199,6 +207,8 @@ US-05
 
 
 
+
+***
 
 
 ## Rechercher un produit avec son nom
@@ -240,6 +250,8 @@ US -06
 
 
 
+***
+
 ## Création utilisateur droit administrateur
 ### Numéro de l'US
 US-07
@@ -273,6 +285,8 @@ US-07
 10 points
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
+
+***
 
 ## Suppression utilisateur 
 ### Numéro de l'US
@@ -310,6 +324,8 @@ US-08
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
 
+***
+
 ## Voir entièreté commande 
 ### Numéro de l'US
 US-08
@@ -345,6 +361,8 @@ US-08
 5 points
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
+
+***
 
 
 
