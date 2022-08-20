@@ -17,7 +17,7 @@
  US-01
 
 ### Description
-** En tant que** client, <br>
+**En tant que** client, <br>
 **je souhaite** m'authentifier <br>
 **afin de** pouvoir acheter des produits 
 
@@ -39,9 +39,12 @@
 * Test unitaire réussi.
 * Test fonctionnel réussi
 * Revue de code
-### Estimation du temps 
-### Découpe en tâches
 
+### Estimation du temps 
+10 Points
+
+### Découpe en tâches
+* Création d'une page de connexion.
 
 Le client consulte son compte et ses commandes
 
