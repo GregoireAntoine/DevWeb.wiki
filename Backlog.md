@@ -258,7 +258,7 @@ US-07
 **Quand** je modifie son profil pour lui donner les droits d'administration <br>
 **Alors** je vois apparaitre un message de succès <br>
 
-#### Scénario 1 : L'utilisateur n'existe pas
+#### Scénario 2 : L'utilisateur n'existe pas
 **Etant donné** que l'utilisateur n'existe pas<br>
 **Quand** je créer son compte <br>
 **Alors** je vois apparaitre un message de succès <br>
@@ -273,6 +273,81 @@ US-07
 10 points
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
+
+## Suppression utilisateur 
+### Numéro de l'US
+US-08
+
+### Description
+** En tant qu'**administrateur <br>
+**je souhaite** supprimer un compte utilisateur <br>
+**afin** de respecter la lois européenne RGPD.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : L'utilisateur existe  
+**Etant donné** que l'utilisateur existe  <br>
+**Quand** je sélectionne un utilisateur,<br>
+**et** que je clique sur supprimer, <br>
+**Alors** je vois apparaitre un message de succès,<br>
+**et** je ne vois plus le compte ni ses informations. <br>
+
+#### Scénario 1 : L'utilisateur n'existe pas
+**Etant donné** que l'utilisateur n'existe pas<br>
+**Quand** je créer son compte <br>
+**Alors** je vois apparaitre un message de succès <br>
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+5 points
+### Découpe en tâches
+* Mettre en place le système d'administration de django.
+
+## Voir entièreté commande 
+### Numéro de l'US
+US-08
+
+### Description
+** En tant qu'**administrateur <br>
+**je souhaite** voir l'entièreté des commandes <br>
+**afin** prévoir au mieux leurs préparations.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : Il y a des commandes  
+**Etant donné** que il y a des commandes   <br>
+**Quand** je sélectionne la table product dans django admin,<br>
+**Alors** je vois apparaitre une liste avec toute les commandes,<br>
+**et** leurs informations. <br>
+
+#### Scénario 2 : Il n'y a pas de commande  
+**Etant donné** que il n'y a pas de commande     <br>
+**Quand** je sélectionne la table product dans django admin,<br>
+**Alors** je vois apparaitre une liste vide.<br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+5 points
+### Découpe en tâches
+* Mettre en place le système d'administration de django.
+
+
+
 
 ### US 1 page produits
 
