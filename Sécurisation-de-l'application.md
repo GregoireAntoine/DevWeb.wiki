@@ -68,7 +68,7 @@ Ne donnez à personne ses codes d'accès.
 
 La surveillance et la maintenance serait dans un premier temps effectuer par un membre du groupe de façon menstruelle. Et ensuite serait voué à être automatisée.
 
-allez voir les logs. Vérifier si les données en base de données sont correct.
+allez voir les logs. Vérifier si les données en base de données sont correct. Mettre en place un système de monitoring.
 
 # Validation de la sécurité
 
