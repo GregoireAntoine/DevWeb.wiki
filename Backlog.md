@@ -167,7 +167,35 @@ US-04
 
 
 
+## Mettre à jour un produit
+### Numéro de l'US
+US-05
 
+### Description
+** En tant qu'**administrateur, <br>
+**je souhaite** mettre à jour un produit  <br>
+**afin** de maintenir mon catalogue à jour (modification de prix, modification d'images, accessibilité sur le site)
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : Mise à jour du produit
+**Etant donné** que le produit contient certaines données caractéristiques<br>
+**Quand** je modifie ces données et clique sur le bouton valider <br>
+**Alors** je vois apparaitre la liste des produits présent dans mon catalogue en ligne <br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+5 points
+### Découpe en tâches
+ * Mettre en place le système d'administration de django.
 
 
 
