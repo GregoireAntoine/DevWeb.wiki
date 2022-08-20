@@ -93,7 +93,7 @@ US-01
 
 
 
-## L'administrateur rajoute un produit
+## Ajout d'un produit
 ### Numéro de l'US
 US-03
 
@@ -112,6 +112,9 @@ US-03
 **Alors** je vois apparaitre un message de succès <br>
 
 #### Scénario 2 : Le produit existe dans le système
+**Etant donné** que le produit existe dans le système<br>
+**Quand** je clique sur ajouter<br>
+**Alors** je vois apparaitre un message d'erreur <br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -124,7 +127,7 @@ US-03
 5 points
 
 ### Découpe en tâches
-
+* Mettre en place le système d'administration de django.
 
 
 
