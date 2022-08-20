@@ -30,9 +30,9 @@ Si quelqu'un s'introduit dans la base de donnée, il peut avoir accès aux donn�
 Les ports d'accès : 
 limité les plages d'accès au pirates. Donc limité le nombre de choix qu'ils ont pour attaquer. Si un pirate arrivait à rentrer, il pourrait détruire le site ou en tirer des informations.
 
-connexion SSH : 
+écoute de la connexion entre l'ordinateur et le vps : 
 
-avec une connexion sans ssh le pirate pourrait lire les échanges entre le programmeur et le vps.
+Avec une connexion sans ssh le pirate pourrait lire les échanges entre le programmeur et le vps.
 
 utilisateurs : 
 
