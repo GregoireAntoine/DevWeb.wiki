@@ -11,17 +11,18 @@
 afin de respecter la lois européenne RGPD.|administrateur|
 |Voir toutes les commandes |En tant qu'administrateur je souhaite voir toutes les commandes afin prévoir au mieux leurs préparations.|administrateur|
 |Voir produits|En tant que utilisateur authentifié je souhaite voir l'entièreté des produit disponibles à la vente afin de les ajouter à mon panier.|utilisateur authentifié|
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+|Voir produits|En tant que utilisateur non authentifié je souhaite voir l'entièreté des produit disponibles à la vente afin de me renseigner sur la gamme de produit proposé|utilisateur non authentifié|
+|Ajouter produits au panier|En tant que utilisateur authentifié je souhaite ajouter des produits dans mon panier afin de les commander|utilisateur authentifié|
+|Voir panier|En tant que utilisateur authentifier je souhaite voir l'entièreté de panier afin de savoir si ma commande est complète.|utilisateur authentifier|
+|Voir panier|En tant que utilisateur non authentifier je souhaite voir l'entièreté de panier afin de savoir si ma commande est complète.|utilisateur non authentifier|
+|Valider commande|En tant que utilisateur authentifier je souhaite valider ma commande afin de la transmettre au boulanger| utilisateur authentifier|
+|Mail de confirmation|En tant que utilisateur authentifier je souhaite recevoir un mail de confirmation afin d'avoir une trace pour moi de ma commande.|utilisateur authentifier|
+|Mail de notification|En tant que administrateur je souhaite recevoir un mail afin d'être au courant des commandes reçues.|administrateur|
+|Création d'un compte utilisateur|En tant que utilisateur non identifié je souhaite créer un compte afin** de pouvoir commander.|utilisateur non identifié|
+|Envoi d'un message au boulanger|En tant que utilisateur identifié je souhaite envoyé un message à l'administrateur afin de communiquer avec l'administrateur.|utilisateur identifié|
+|Supprimer une commande passée|En tant que utilisateur identifié je souhaite supprimer une commande déjà passée afin qu'elle ne soit plus prise en compte.|utilisateur identifié|
+|Conditions Générales de ventes|En tant que administrateur je souhaite avoir une page de conditions générale de vente afin d'être en ordre avec la loi.|administrateur|
+
 # Liste des utilisateurs
 
 * Administrateur : Il s'agit du boulanger. Il aura un accès à l'administrateur, à son site internet.
