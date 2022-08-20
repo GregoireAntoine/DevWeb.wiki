@@ -18,6 +18,9 @@ Test d'intégration :
 |ProductTests|baguel|baguel, patisserie|
 |test_getproduct_with_authentification|`s.get("http://127.0.0.1:8000/api/product?available_on_website=True" )`|200,"application/json"|
 |test_getproduct_without_authentification|`product_response = self.client.get("http://127.0.0.1:8000/api/product?available_on_website=True")`|403,"application/json"|
+|test_create_order|`order = s.post("http://127.0.0.1:8000/api/order", json=data)`|201|
+
+
 - si possible la couverture des tests concernés.  
 - Le lien vers le code des tests en question
 ]
