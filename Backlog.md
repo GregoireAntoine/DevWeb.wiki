@@ -19,7 +19,7 @@
 ### Description
 **En tant que** client, <br>
 **je souhaite** m'authentifier <br>
-**afin de** pouvoir acheter des produits 
+**afin de** pouvoir acheter des produits et consulter mon compte.
 
 #### Maquettes
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
