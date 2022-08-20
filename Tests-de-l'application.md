@@ -22,7 +22,7 @@ Test d'intégration :
 
 
 - si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
+- [Lien code test](https://github.com/GregoireAntoine/DevWeb/tree/main/boulangerie/boulangerie/tests)
 ]
 
 ## Tests d'intégration : Bilan 
