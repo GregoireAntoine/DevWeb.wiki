@@ -627,7 +627,7 @@ US-16
 #### Scénario 1 : ma commande est enregistrée
 **Etant donné** ma commande est enregistrée,   <br>
 **Quand** je regarde mes mails <br>
-**Alors**j'ai reçu un mail contenant ma commande et toutes ces informations,<br>
+**Alors** j'ai reçu un mail contenant ma commande et toutes ces informations,<br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -661,7 +661,7 @@ US-17
 #### Scénario 1 : Une commande est passée
 **Etant donné** une commande est passée,   <br>
 **Quand** je regarde mes mails <br>
-**Alors**j'ai reçu un mail contenant une commande et toutes ces informations.<br>
+**Alors** j'ai reçu un mail contenant une commande et toutes ces informations.<br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -696,12 +696,12 @@ US-18
 #### Scénario 1 adresse mail déjà existante
 **Etant donné** mon adresse mail est déjà existante,   <br>
 **Quand** je clique sur le bouton valider <br>
-**Alors**Je reçois un message d'erreur.<br>
+**Alors** Je reçois un message d'erreur.<br>
 
 #### Scénario 2 adresse mail libre
 **Etant donné** mon adresse mail est libre,   <br>
 **Quand** je clique sur le bouton valider <br>
-**Alors**Je suis rediriger vers la page de connexion.<br>
+**Alors** Je suis rediriger vers la page de connexion.<br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -735,12 +735,12 @@ US-19
 #### Scénario 1 le message contient un sujet et un message
 **Etant donné** le message contient un sujet et un message,   <br>
 **Quand** je clique sur le bouton envoyé <br>
-**Alors**Je reçois un message de succès.<br>
+**Alors** Je reçois un message de succès.<br>
 
 #### Scénario 2 le message ne contient pas tout ce qu'il faut ( sujet et message)
 **Etant donné** le message ne contient pas tout ce qu'il faut,   <br>
 **Quand** je clique sur le bouton envoyé<br>
-**Alors**Je reçois un message d'erreur.<br>
+**Alors** Je reçois un message d'erreur.<br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -754,3 +754,41 @@ US-19
 
 ### Découpe en tâches
 * Mettre en place la section de message
+
+
+
+***
+
+## Supprimer une commande passée
+### Numéro de l'US
+US-20
+
+### Description
+**En tant que** utilisateur identifié  <br>
+**je souhaite** supprimer une commande déjà passée <br>
+**afin** qu'elle ne soit plus prise en compte.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : la commande existe
+**Etant donné** la commande existe,   <br>
+**Quand** je clique sur le bouton supprimer<br>
+**Alors** la page des commandes est mis à jour .<br>
+**et** je ne vois plus cette commande.
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+10 points
+
+### Découpe en tâches
+* Mettre en place la section de message
+
