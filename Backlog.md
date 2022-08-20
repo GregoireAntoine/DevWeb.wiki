@@ -7,7 +7,7 @@
 * Utilisateur : Il s'agit du visiteur ou futur client qui désire voir les produits qui sont disponible dans sa boulangerie.
 
 # User Stories
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
 [A TRIER PAR PRIORITE]
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
