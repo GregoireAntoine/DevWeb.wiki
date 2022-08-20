@@ -5,11 +5,12 @@
 |Ajout d'un produit| En tant qu'administrateur je souhaite ajouter un produit afin qu'il soit disponible à la vente en ligne.|administrateur|
 |Voir l'ensemble des produits|En tant qu'administrateur je souhaite voir l'ensemble de mes produits afin de coir ce qui est disponible dans mon catalogue|administrateur|
 |Mettre à jour un produit|En tant qu'administrateur, je souhaite mettre à jour un produit afin de maintenir mon catalogue à jour (modification de prix, modification d'images, accessibilité sur le site)|administrateur|
-||||
-||||
-||||
-||||
-||||
+|Rechercher un produit avec son nom| En tant qu'** administrateur, je souhaite rechercher un produit dans l'administration grâce à son nom, afin de gagner du temps dans mes recherches. |administrateur|
+|Création utilisateur droit administrateur|En tant qu'administrateur je souhaite créer des utilisateurs avec des profils administrateurs afin de m'aider dans la gestion du site.|administrateur|
+|Suppression utilisateur|En tant qu'administrateur je souhaite supprimer un compte utilisateur 
+afin de respecter la lois européenne RGPD.|administrateur|
+|Voir toutes les commandes |En tant qu'administrateur je souhaite voir toutes les commandes afin prévoir au mieux leurs préparations.|administrateur|
+|Voir produits|En tant que utilisateur authentifié je souhaite voir l'entièreté des produit disponibles à la vente afin de les ajouter à mon panier.|utilisateur authentifié|
 ||||
 ||||
 ||||
