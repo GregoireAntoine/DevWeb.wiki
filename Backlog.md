@@ -240,6 +240,30 @@ US -06
 
 
 
+## Le client
+### Numéro de l'US
+
+
+### Description
+** En tant que** <br>
+**je souhaite** <br>
+**afin** 
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 :
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+### Découpe en tâches
 
 
 ### US 1 page produits
