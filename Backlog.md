@@ -19,7 +19,7 @@ US-01
 **afin** de pouvoir commander des produits et consulter les informations de mon compte.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
 ### Critère d'acceptation : 
 
 #### Scénario 1 : Le client introduit une combinaison de nom d'utilisateur et mot de passe correct. 
