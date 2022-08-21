@@ -748,7 +748,7 @@ US-19
 **afin** de communiquer avec l'administrateur.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/message%20boulanger.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 le message contient un sujet et un message
