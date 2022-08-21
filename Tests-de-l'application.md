@@ -1,15 +1,27 @@
 # Présentation globale des tests
 
-Tests unitaires : Nous utilisons le module unitest. Python unittest est un framework de test intégré pour tester le code Python. Il dispose d'un lanceur de test, ce qui nous permet d'exécuter les tests sans trop d'effort. Ainsi, nous pouvons utiliser la fonction intégrée Test de l'unité module pour tester sans utiliser les modules tiers. Et  Nous utilisons Karma pour Angular .Nous utilisons karma car c'est le module de test standard d'Angular.
+Tests unitaires : Nous utilisons le module unitest. Python unittest est un framework de test intégré pour tester le code Python. Il dispose d'un lanceur de test, ce qui nous permet d'exécuter les tests sans trop d'effort. Ce framework présente plusieurs avantage : 
+- Facile à installer et configurer
+- Bien documenté et bonne communauté
+- Rapide pour l’exécution des tests quelques ms.
 
-Tests end-to-end : Nous utilisons le module unitest. Python unittest est un framework de test intégré pour tester le code Python. Il dispose d'un lanceur de test, ce qui nous permet d'exécuter les tests sans trop d'effort. Ainsi, nous pouvons utiliser la fonction intégrée Test de l'unité module pour tester sans utiliser les modules tiers.
+Pour la méthodologie, nous allons utiliser des assertequal afin de tester si la valeur reçu est bien celle que nous sommes censé recevoir.
+
+Tests end-to-end : Nous utilisons l'outil nightwatch.js de selenium qui est un framework de tests end-to-end qui permet de tester une application via des commandes exécutées dans un environnement Node.js. Celui-ci utilise l'api webdriver pour automatiser les tests d'application web. Nous avons choisi d'utiliser ce framework car il possède : 
+- Selenium est le leader dans l’automatisation de navigateur depuis quelques années
+- Selenium est utilisable via plusieurs langages de programmation
+- une syntaxe simple mais puissante.
+- un lanceur de tests en ligne de commande qui permet d'exécuter les tests au complet, par groupe ou unitairement.
+- il est Construit pour l'intégration continue.
+- il utilise des sélecteurs CSS ou de Xpath pour trouver et vérifier la présence d'éléments dans la page.
+- il est simple d'ajouter nos propres commandes spécifiques à notre application.
 
 Test d'intégration :
 
 ## Tests unitaires : Bilan
 
 [A indiquer : 
-- 5
+- nombre de tests : 5
 - La méthodologie pour le choix des valeurs des inputs se base pour une partie des tests en django sur la récupération de donées directement depuis la base de données. Cela permet de conserver l'intégrité des tests tout au long de l'existence du projet. Ensuite certains tests ont des valeurs prédéfinies car nous vérifions le traitement spécifique lors d'un cas précis de données reçues.
 - 
 |Test|Input|Output|
@@ -21,7 +33,7 @@ Test d'intégration :
 |test_create_order|`order = s.post("http://127.0.0.1:8000/api/order", json=data)`|201|
 
 
-- si possible la couverture des tests concernés.  
+- le code coverage est très faible au vu du manque de temps pour tester tout les aspects du site web.  
 - [Lien code de test](https://github.com/GregoireAntoine/DevWeb/tree/main/boulangerie/boulangerie/tests)
 
 
@@ -32,7 +44,8 @@ Test d'intégration :
 
 ## Tests end-to-end : Bilan 
 
-2
+- 2 
+-
 
 ## Bilan général des tests
 
