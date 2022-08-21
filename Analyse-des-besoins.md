@@ -38,7 +38,7 @@ Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à
 
 #### Besoin non-fonctionnelles
 
-**Facilité d’utilisation **
+**Facilité d’utilisation**
 
 - L’ensemble des pages doit être accessible en moins de 3 clics
 - La commande doit pouvoir s’effectuer en moins de 5 clics
@@ -141,7 +141,7 @@ Afin de créer une expérience utilisateur qui répond aux besoins des utilisate
 
 ## 2. Design 
 
-1. **Menu de navigation **
+1. **Menu de navigation**
 
 Barre de menu traditionnel horizontal. Celle-ci doit avoir un menu burger lorsque le site est ouvert sur un petit appareil style smartphone. Ce genre de menu est simple et compréhensible par l'utilisateur. 
  
