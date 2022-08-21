@@ -161,7 +161,7 @@ US-03
 
 ***
 
-## Visualiser l'ensemble des produits
+## Visualiser l'ensemble des produits dans la plateforme d'administration
 ### Numéro de l'US
 US-04
 
@@ -337,16 +337,24 @@ US-08
 ### Critère d'acceptation : 
 
 #### Scénario 1 : L'administrateur reçoit une demande de suppression de compte et l'utilisateur existe dans le système.
-**Etant donné** que l'utilisateur existe  <br>
-**Quand** je sélectionne un utilisateur,<br>
-**et** que je clique sur supprimer, <br>
-**Alors** je vois apparaitre un message de succès,<br>
-**et** je ne vois plus le compte ni ses informations. <br>
+**Etant donné** que l'administrateur à reçu une demande de suppression de compte avec le nom de l'utilisateur à supprimer, <br>
+**et** que l'administrateur est authentifié,<br>
+**et** qu'il accède à la page des utilisateurs,
+**Quand** il recherche l'utilisateur par son nom,<br>
+**et** qu'il clique sur rechercher, <br>
+**et** qu'il obtient un utilisateur<br>
+**et** qu'il cliquer sur le bouton supprimer<br>
+**Alors** l'utilisateur est supprimé,<br>
+
 
 #### Scénario 2 : L'administrateur reçoit une demande de suppression de compte et l'utilisateur n'existe pas dans le système.
-**Etant donné** que l'utilisateur n'existe pas<br>
-**Quand** je créer son compte <br>
-**Alors** je vois apparaitre un message de succès <br>
+**Etant donné** que l'administrateur à reçu une demande de suppression de compte avec le nom de l'utilisateur à supprimer, <br>
+**et** que l'administrateur est authentifié,<br>
+**et** qu'il accède à la page des utilisateurs,<br>
+**Quand** il recherche l'utilisateur par son nom,<br>
+**et** qu'il clique sur rechercher, <br>
+**et** qu'il n'obtient pas d'utilisateur<br>
+**Alors** il ne peut rien supprimer<br>
 
 #### Scénario 3 : L'administrateur supprime les utilisateurs inactifs
 **Etant donné** que l'administrateur est authentifié<br>
@@ -367,32 +375,31 @@ US-08
 5 points
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
-
+* Mettre en place la page des utilisateurs
+* Mettre en place la recherche par le nom
+* Mettre en place la suppression d'un utilisateur
 ***
 
-## Voir entièreté commande 
+## Visualiser les commandes 
 ### Numéro de l'US
 US-09
 
 ### Description
 **En tant qu'** administrateur <br>
-**je souhaite** voir l'entièreté des commandes <br>
+**je souhaite** voir les commandes <br>
 **afin** prévoir au mieux leurs préparations.
 
 #### Maquettes
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : Il y a des commandes  
-**Etant donné** que il y a des commandes   <br>
-**Quand** je sélectionne la table product dans django admin,<br>
-**Alors** je vois apparaitre une liste avec toute les commandes,<br>
-**et** leurs informations. <br>
+#### Scénario 1 : L'administrateur visualise les commandes  
+**Etant donné** que l'administrateur est authentifié,<br>
+**Quand** il accède à la page des commandes ,<br>
+**Alors** il voit apparaitre une liste avec toute les commandes,<br>
 
-#### Scénario 2 : Il n'y a pas de commande  
-**Etant donné** que il n'y a pas de commande     <br>
-**Quand** je sélectionne la table product dans django admin,<br>
-**Alors** je vois apparaitre une liste vide.<br>
+
+
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -405,71 +412,29 @@ US-09
 5 points
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
-
+* Mettre en place la page de commande.
 ***
 
-## Voir produits
+## Visualiser les produits dans le site web 
 ### Numéro de l'US
 US-10
 
 ### Description
-**En tant que** utilisateur connecté <br>
-**je souhaite** voir l'entièreté des produit disponibles à la vente <br>
+**En tant que** utilisateur enregistré <br>
+**je souhaite** voir l'entièreté des produits disponibles à la vente <br>
 **afin** de les ajouter à mon panier.
 
 #### Maquettes
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
 ### Critère d'acceptation : 
 
-#### Scénario 1 : il existe des produits  
-**Etant donné** qu'il existe des produits,   <br>
-**Quand** je clique sur le bouton produit<br>
-**Alors** je suis redirigé vers la page,<br>
-**et** je vois l'entièreté des produits disponibles <br>
+#### Scénario 1 : L'utilisateur enregistré visualise les différents produits à la vente  
+**Etant donné** que l'utilisateur est authentifié,   <br>
+**Quand** il clique dans la barre de navigation sur les produits<br>
+**Alors**il redirigé vers la page des produits qui sont en vente,<br>
+**et** peut ajouter les produits à son panier avec la quantité souhaitée <br>
 
-#### Scénario 2 : Il n'existe pas de produits  
-**Etant donné** qu'il existe pas de produits,     <br>
-**Quand** je sélectionne la table product dans django admin,<br>
-**Alors** je vois apparaitre une page indiquant qu'il n'y aucuns produits disponibles.<br>
 
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-15 points
-### Découpe en tâches
-* Mettre en place la page affichant les produits
-* Mettre en plâce une api permettant de récupérer les produits disponible.
-
-***
-
-## Voir produits
-### Numéro de l'US
-US-11
-
-### Description
-**En tant que** utilisateur  <br>
-**je souhaite** voir l'entièreté des produit disponibles à la vente <br>
-**afin** de me renseigner sur la gamme de produit proposé.
-
-#### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
-### Critère d'acceptation : 
-
-#### Scénario 1 : il existe des produits  
-**Etant donné** qu'il existe des produits,   <br>
-**Quand** je clique sur le bouton produit<br>
-**Alors** je suis redirigé vers la page,<br>
-**et** je vois l'entièreté des produits disponibles <br>
-
-#### Scénario 2 : Il n'existe pas de produits  
-**Etant donné** qu'il existe pas de produits,     <br>
-**Quand** je sélectionne la table product dans django admin,<br>
-**Alors** je vois apparaitre une page indiquant qu'il n'y aucuns produits disponibles.<br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -486,41 +451,24 @@ US-11
 
 ***
 
-## Ajouter produits au panier
+## Visualiser les produits dans le site web 
 ### Numéro de l'US
-US-12
+US-11
 
 ### Description
-**En tant que** utilisateur connecté <br>
-**je souhaite** ajouter des produits dans mon panier <br>
-**afin** de les commander
+**En tant que** utilisateur  <br>
+**je souhaite** voir l'entièreté des produits disponibles à la vente  <br>
+**afin** de me renseigner sur la gamme de produit proposé.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
 ### Critère d'acceptation : 
 
-#### Scénario 1 : Je suis authentifier et il existe des produits
-**Etant donné** qu'il existe des produits,   <br>
-**et** que je suis authentifié,<br>
-**Quand** je clique sur le bouton "ajouter au panier" d'un produit,<br>
-**Alors** le produit est rajouter à mon panier<br>
+#### Scénario 1 : L'utilisateur visualise les différents produits à la vente  
+**Etant donné** que l'utilisateur n'est pas authentifié,   <br>
+**Quand** il clique dans la barre de navigation sur les produits<br>
+**Alors**il redirigé vers la page des produits qui sont en vente.<br>
 
-
-#### Scénario 2 : Il n'existe pas de produits et je suis authentifié 
-**Etant donné** qu'il existe pas de produits,     <br>
-**Quand** je sélectionne la table product dans django admin,<br>
-**Alors** je vois apparaitre une page indiquant qu'il n'y aucuns produits disponibles.<br>
-
-#### Scénario 3 : Il n'existe pas de produits et je ne suis pas authentifié 
-**Etant donné** qu'il existe pas de produits,     <br>
-**Quand** je sélectionne la table product dans django admin,<br>
-**Alors** je vois apparaitre une page indiquant qu'il n'y aucuns produits disponibles.<br>
-
-#### Scénario 4 : Je ne suis pas authentifier et il existe des produits
-**Etant donné** qu'il existe des produits,   <br>
-**et** que je ne suis pas authentifié,<br>
-**Quand** je suis sur la page produits,<br>
-**Alors** je n'est pas de boutons pour ajouter des produits dans mon panier<br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -532,33 +480,65 @@ US-12
 ### Estimation du temps 
 15 points
 ### Découpe en tâches
-* Mettre en place la class panier.
+* Mettre en place la page affichant les produits
+* Mettre en place une api permettant de récupérer les produits disponible.
+
 
 ***
-## Voir panier
+
+## Ajouter un produit au panier
+### Numéro de l'US
+US-12
+
+### Description
+**En tant que** utilisateur enregistré<br>
+**je souhaite** ajouter un produit dans mon panier <br>
+**afin** de le commander
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : l'utilisateur est authentifier 
+**Etant donné** l'utilisateur est authentifié   <br>
+**Quand** il clique sur le bouton "ajouter au panier" d'un produit,<br>
+**Alors** le produit est rajouter à son panier<br>
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+### Découpe en tâches
+* Mettre en place le panier.
+* Créer une page produit
+* Créer un bouton d'ajout au panier
+* Créer une liste permettant de sélectionner la quantité.
+
+***
+## Visualiser le panier
 ### Numéro de l'US
 US-13
 
 ### Description
-**En tant que** utilisateur authentifier  <br>
-**je souhaite** voir l'entièreté de panier <br>
-**afin** de savoir si ma commande est complète.
+**En tant que** utilisateur enregistré  <br>
+**je souhaite** voir mon panier <br>
+**afin** de faire des modifications préalables.
 
 #### Maquettes
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/panier.PNG)
 ### Critère d'acceptation : 
 
-#### Scénario 1 : Panier est vide  
-**Etant donné** que le panier est vide,   <br>
-**Quand** je clique sur l'icon panier <br>
-**Alors** je suis redirigé vers la page panier,<br>
-**et** y lis que mon panier est vide avec un bouton m'invitant à être rediriger vers la page des produits pour en ajouter <br>
-
-#### Scénario 2 : Panier contient des produits
-**Etant donné** que le panier n'est pas vide,     <br>
-**Quand** je clique sur l'icon panier,<br>
-**Alors** je suis redirigé vers la page panier ,<br>
-**et** y trouve tout mes produits sous forme de tableau.
+#### Scénario 1 : L'utilisateur enregistré visualise son panier 
+**Etant donné** que l'utilisateur est authentifié,   <br>
+**Quand** je clique dans la barre de navigation sur l'icône du panier <br>
+**Alors** il est redirigé vers la page panier,<br>
+**et** voit les produits qu'il à ajouter à son panier ( Nom, prix, quantité ). <br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -571,42 +551,9 @@ US-13
 15 points
 
 ### Découpe en tâches
-* Mettre en place la page affichant le panier
-
-
-***
-## Voir panier
-### Numéro de l'US
-US-14
-
-### Description
-**En tant que** utilisateur non authentifier  <br>
-**je souhaite** voir l'entièreté de panier <br>
-**afin** de savoir si ma commande est complète.
-
-#### Maquettes
-
-### Critère d'acceptation : 
-
-#### Scénario 1 : je ne suis pas authentifier 
-**Etant donné** que je ne suis pas authentifier ,   <br>
-**Quand** je clique sur l'icon panier <br>
-**Alors** je suis redirigé vers la page panier,<br>
-**et** y lis que mon panier est vide avec un bouton m'invitant à être rediriger vers la page des produits pour en ajouter <br>
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-15 points
-
-### Découpe en tâches
-* Mettre en place la page affichant le panier
-
+* Créer la page affichant le panier 
+* Créer des conditions particulières d'affichage en cas de panier vide.
+* Créer le panier
 
 ***
 
