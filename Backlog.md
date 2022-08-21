@@ -557,25 +557,25 @@ US-13
 
 ***
 
-## Valider commande
+## Valider une commande 
 ### Numéro de l'US
 US-15
 
 ### Description
-**En tant que** utilisateur authentifier  <br>
+**En tant que** utilisateur enregistré<br>
 **je souhaite** valider ma commande <br>
-**afin** de la transmettre au boulanger.
+**afin** d'avoir les produits que je souhaite.
 
 #### Maquettes
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : Mon panier n'est pas vide 
-**Etant donné** que mon panier n'est pas vide,   <br>
-**Etant donné** que j'ai définit une date de réception,   <br>
-**Quand** je clique sur le bouton valider commande <br>
-**Alors** ma commande est envoyée,<br>
-**et** je suis redirigé vers une page me confirmant l'envoie de ma commande. <br>
+#### Scénario 1 : L'utilisateur enregistrer val
+**Etant donné** l'utilisateur est enregistré,   <br>
+**et** que son panier n'est pas vide.
+**Quand** il clique sur le bouton valider commande <br>
+**Alors**il arrive sur une page lui demandant la date de réception de sa commande <br>
+**et** est  <br>
 
 #### Scénario 2 : Ma commande n'est pas valide
 **Etant donné** ma commande n'est pas valide,   <br>
