@@ -970,7 +970,7 @@ US-24
 **afin** d'être aidé dans mon choix.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/meilleurs%20ventes.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 : je vois un produit qui m'intéresse
