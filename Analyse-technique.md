@@ -110,7 +110,14 @@ Lorsqu'une requête est envoyé en backend,
 - Les principes de nommages utilisés sont les suivants : Pas de verbes, utilisation du pluriel pour les collections. Tout les noms sont en Anglais. 
 - L'outil pour faire les APIs est DjangoRest api. 
 - L'outil pour tester les API est postman.
+Nous avons décidé d'utiliser Django Rest Api pour diverses raisons dont voici une liste non exhaustive. 
 
+- Politiques d'authentification incluant les packages pour OAuth1a et OAuth2.
+- Sérialisation qui prend en charge les sources de données ORM et non-ORM.
+- Personnalisable tout au long du processus.
+- Une documentation étendue et un excellent support communautaire.
+- Utilisé et approuvé par des sociétés internationalement reconnues, dont Mozilla, Red Hat, Heroku et Eventbrite.
+source : https://www.emencia.com/fr/technologies/django-rest-framework/#:~:text=Quelques%20bonnes%20raisons%20d%27utiliser,tout%20au%20long%20du%20processus.
 [Lien vers la liste des endpoints documentés](https://github.com/GregoireAntoine/DevWeb/wiki/Documentation-de-l'API)
 
 # Base de données : Postgresql
