@@ -43,10 +43,13 @@ Nous avons aussi rencontré quelques soucis quand à la partie du login. En effe
 
 ## Bilan Grégoire ANTOINE
 **Qualité de la réalisation**
+
 Je pense que la conception des US à été plutôt bien respectée. En effet les différences entre les maquettes et la réalisation final est bien présente. Mais ces modifications sont due à un ajout de fonctionnalité supplémentaire non prévu lors de la réalisation de ces maquettes.
 
 **Difficultés rencontrées**
+
 Lors de la réalisation du site web. Plusieurs difficultés ce sont présentées. 
+
 - L'affichage des produits qui ne voulait pas se faire
 - L'ajout de quantité qui à créé beaucoup d'erreur.
 
