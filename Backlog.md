@@ -887,3 +887,109 @@ US-22
 
 ### Découpe en tâches
 * Mettre en place la page de choix de date
+
+***
+
+## Informations générales boulangerie
+### Numéro de l'US
+US-23
+
+### Description
+**En tant que** utilisateur non authentifié  <br>
+**je souhaite** avoir les informations générales de la boulangerie ( horaire, adresse,...) <br>
+**afin** d'être le plus renseigné sur la boulangerie.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : je suis sur la page d'acceuil
+**Etant donné** que je suis sur la page d'acceuil,   <br>
+**Quand** je navigue sur cette page<br>
+**Alors** je vois les informations générales de la boulangerie.<br>
+
+
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+10 points
+
+### Découpe en tâches
+* Mettre en place la section d'informations générales.
+
+
+## Meilleurs ventes
+### Numéro de l'US
+US-23
+
+### Description
+**En tant que** utilisateur authentifié  <br>
+**je souhaite** être informé des meilleurs ventes. <br>
+**afin** d'être aidé dans mon choix.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : je vois un produit qui m'intéresse
+**Etant donné** je vois un produit qui m'intéresse,   <br>
+**Quand** je clique sur ajouter au panier <br>
+**Alors** je vois que mon panier contient un produit en plus.<br>
+
+
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+10 points
+
+### Découpe en tâches
+* Mettre en place la section des meilleurs ventes
+
+
+## Meilleurs ventes
+### Numéro de l'US
+US-24
+
+### Description
+**En tant que** utilisateur non authentifié  <br>
+**je souhaite** être informé des meilleurs ventes. <br>
+**afin** d'être aidé dans mon choix.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : je vois un produit qui m'intéresse
+**Etant donné** je vois un produit qui m'intéresse,   <br>
+**Quand** je clique sur le produit <br>
+**Alors** rien ne se passe <br>
+
+
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+10 points
+
+### Découpe en tâches
+* Mettre la section des meilleures ventes
