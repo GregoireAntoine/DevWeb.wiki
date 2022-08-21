@@ -150,6 +150,7 @@ Barre de menu traditionnel horizontal. Celle-ci doit avoir un menu burger lorsqu
 Contenu éditorial se veut conçu sur les mêmes bases que le restes des autres sites d'e-commerces
 
 3. **formulaire**
+
  Les formulaires sont toujours de la même structure si ce n'est le nombre d'entrée qui diffèrent et leurs type.
 
 4. **Processus de commande**
