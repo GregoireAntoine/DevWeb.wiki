@@ -83,7 +83,7 @@ US-01
 **afin de** pouvoir consulter son compte et ses commandes passées.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
 
 ### Critère d'acceptation : 
 #### Scénario 1 : Authentifié
@@ -126,7 +126,7 @@ US-03
 **afin** qu'il soit disponible à la vente en ligne.
 
 #### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
+
 ### Critère d'acceptation : 
 
 #### Scénario 1 : Le produit n'existe pas dans le système
