@@ -136,16 +136,25 @@ Afin de créer une expérience utilisateur qui répond aux besoins des utilisate
 
 * Pertinence
 > * Fonctionnalité attendue : Les fonctionnalités de base de tout site de e-commerce tels que le compte utilisateur, voir les produits, commander, consulter ces commandes.  
-> *
-> *
+> * Tests d’utilisation : J'ai laissé les membres de ma familles naviguer sur le site afin d'avoir un retour sur ce qui était bien et ce qui était à changé pour une utilisation plus simple.
+> * Originalité : Afin que le site présente un intérêt au yeux du client et ne soit pas exactement comme tous les autres sites de e-commerce, j'ai fait en sorte de personnalisé ce qui pouvait l'être afin de différentier mon site de celui des concurrents.
 
 2. Design 
 
 1. Menu de navigation 
 
 Barre de menu traditionnel horizontal. Celle-ci doit avoir un menu burger lorsque le site est ouvert sur un petit appareil style smartphone. Ce genre de menu est simple et compréhensible par l'utilisateur. 
-Page de connexion 
+ 
+2. Le contenu
 
+contenu éditorial se veut conçu sur les mêmes bases que le restes des autres sites d'e-commerces
+
+3. formulaire
+
+
+4. processus de commande
+Pour le processus de commande j'ai implémenté un fil d'ariane permettant à l'utilisateur de voir toutes les étapes de commandes et où il en est dans ces étapes. 
+Page de connexion
 ![page de connexion](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
 
 Page d'enregistrement
