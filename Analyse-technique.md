@@ -9,42 +9,51 @@ Lorsque un utilisateur utilise le site, une requête est envoyé depuis angular 
 Django C'est plus léger, plus expliqué architecture de django.
 
 ### 1. Justification du choix 
-Pour le backend plusieurs solutions existent : Django, express, Ruby on Rails,... 
+Réalisé en python 
 
-Django est un framework de développement web open-source Python populaire utilisé pour le développement rapide de sites web et une conception propre et pragmatique. Il s’agit d’un framework robuste et facile d’accès. Ce framework permet de se concentrer sur l’écriture d’applications au lieu de réinventer la roue. son objectif premier est de faciliter la création de sites Web orientés base de données à facettes multiples. Django présente aussi d'autre avantage comme sa légèreté et son architecture (???). Django met aussi à disposition des développeurs une interface d'administration de la base de donnée. Django possède une grande communauté. Il existe énormément de forum sur stack overflow pour django. Il est donc aisé de trouver des solutions à ces problèmes. Django est écrit en python langage considéré comme très lisible par l'homme.
+Python est un langage réputée pour être facile à apprendre et donc la courbe de progression est accessible. Il bénéficie d’une énorme communauté et d’un nombre croissant de développeurs suite à l’utilisation de Python pour le machine learning ou le data science. Sur stackeoverflow, cette année, on recense que le plus de questions posées concernaient des questions sur python
+Source: https://dev.to/theme_selection/the-best-python-web-frameworks-d2d
 
-Express est un framework qui fonctionne dans Node.js et qui fournit les moyens pour un développeur de créer et de maintenir des serveurs robustes. Il est livré avec de nombreuses fonctionnalités intégrées, mais dispose également d’une suite gigantesque de modules complémentaires tiers que les développeurs peuvent utiliser pour fournir de meilleures fonctionnalités, une sécurité accrue et une vitesse améliorée.Express.js ne nécessitant que JavaScript, il devient plus simple pour les programmeurs de développer des applications sans grand effort. Mais il présente une courbe d’apprentissage abrupte pour les débutants en raison des nombreux nouveaux concepts introduits dans Node.js.
+Interface d'administration
 
-Ruby on Rails est un framework d'application Web open source côté serveur. En tant que modèle-vue-contrôleur, Rails fournit des structures par défaut étonnantes pour une base de données, des services Web et des pages. Il est considéré comme une méthode permettant aux développeurs de gagner du temps pour écrire du code. ce framework utilise le ruby. 
+Django dispose d’une interface d’administration configurable qui permet de gérer l’ensemble des données du système afin de faire des opérations de création, de lecture, de modification ou de suppression (CRUD).
+Source: https://docs.djangoproject.com/fr/4.1/ref/contrib/admin/
 
+Piles incluses (« batteries-includes »)
 
-||RoR|Django|Express|
-|----|----|-----|----|
-|Langage|Ruby|Python|Javascript|
-|Documentation |***|***|**|
-|communauté|**|***|**|
-|Sécurité|**|*** |**|
-|Facilité d'apprentissage|*|**|***|
-|Evolutivité|***|**|***|
-|Utilise un langage d'avenir|*|***|**|
-|protéger contre des injections SQL, des scripts intersites (XSS)||***||
+Django a une philosophie « batteries-includes ». Il fournit aux développeurs tout une série de ressources nécessaires aux développements:
+- Routage des urls
+- Authentification
+- ORM (Object Relational Mapper) pour communiquer avec la base de données
+- Migration des données
+- Etc.
 
-Nous avons choisi d'utiliser Django.
+Richesse des packages disponibles
 
-Django est une excellente alternative si on envisage d’utiliser de nombreuses bibliothèques externes et une base de données relationnelle. Les développeurs Django peuvent opter pour ce framework s’ils ont besoin d’une sécurité élevée et s’ils veulent construire des applications complexes et performantes.
+Django dispose de nombreux packages qui permettent d’accélérer le développement, de ne pas réinventer la roue et d’utiliser des librairies déjà éprouvées par de nombreux autres développeurs. De plus, la maintenance est assuré par les développeurs de ces packages. A l’heure actuelle (21 août 2022), 3892 packages sont disponibles.
+Source: https://djangopackages.org/
 
+Richesse de sa documentation et de sa communauté
+Django dispose d’une documentation complète et détaillée de l’ensemble du fonctionnement du framework. 
+Source: https://docs.djangoproject.com/fr/4.1/
 
-Django est l’un des frameworks les plus populaires depuis quelques années maintenant et il dispose d’une armée de développeurs professionnels et de soutien du monde entier. Par conséquent, si vous vous perdez en travaillant sur quelque chose dans Django, il existe une énorme communauté où vous pouvez obtenir de l’aide et des conseils d’experts. 
+Avec plus de 65 000 étoiles, Django est le framework python le plus apprécié sur GitHub. Il bénéficie également de nombreux forks (plus de 27 k), ce qui témoigne de sa popularité.
+Il est maintenu à jour très régulièrement. Dernier commit il y a 3 jours, le 18 août 2022.
 
-Maintenant si l'on compare Django à son concurrent direct Node.js nous pouvons aussi démontré que l'utilisation de django est plus propice dans notre cas. 
-En effet Django fournit une page de gestion des données du backend sous forme de tableau. Cela permet un gain de temps considérable dans le développement de l'application web étant donné qu'il n'est alors pas nécessaire de construire toute la partie géré à la gestion des données et de la base de données en elle même. 
+Source: https://github.com/django/django
 
-Django est en python contrairement à Node.js et Ruby on Rails, le python est plus facile à apprendre lorsque l'ont désir faire des choses plus poussée contrairement au javascript qui peut devenir assez compliqué.
+Sécurité
 
-la NASA utilise également le framework Django python, ce qui est un fait suffisant en soi pour défendre sa sécurité.
+Django permet non seulement un développement rapide mais également sécurisé.
+Il permet en effet d’éviter:
+- SQL Injection
+- Injection de script entre-sites
+- Fausse requête entre-sites
 
+Il est régulièrement mis à jour. Des releases de sécurité sont effectués très régulièrement.
 
-
+Source: 
+https://www.djangoproject.com/weblog/2022/jul/04/security-releases/
 
 ### 2. Organisation du code
 
@@ -125,6 +134,12 @@ Angular
 Angular a été développé par google en 2009. C'est un framework javascript. Angular est un MVC framework.
 
 
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/temps_knowledge.PNG)
+Comme nous pouvons voir sur ce schéma il faut moins de temps pour commencer à savoir utiliser Angular par rapport à Reactjs et Vue.
+
+
+
+source : [source  temps_connaissances](https://www.wanadev.fr/227-react-vue-angular-quel-framework-front-choisir-en-2021/)
 
 ||Angular| React | Vue|
 |Architecture MVC|Oui |Non|Non, CBA|
