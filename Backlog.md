@@ -935,7 +935,7 @@ US-23
 **afin** d'être aidé dans mon choix.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/meilleur%20vente%20connect%C3%A9.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 : je vois un produit qui m'intéresse
