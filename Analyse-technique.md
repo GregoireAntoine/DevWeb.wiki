@@ -192,8 +192,18 @@ Source : https://angular.io/guide/security#trusting-safe-values
 
 
 ### Comparaison de Angular, React et Vue 
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/comparatif%20reactg%20angular%20vue.png)
+source : https://medium.com/@SkeptRaiser/pourquoi-sommes-nous-pass%C3%A9-de-angular-2-%C3%A0-vue-js-et-pourquoi-nous-navons-pas-choisi-react-2d6376f95562
 
+Dans le cadre de ce projet certains point sont plus importants que d'autres comme par exemple : 
+- intégrabilité à bootstrap,
+- la communauté,
+- la stabilité,
+- la documentation,
+- la réusabilité du code, 
+- la facilité d'apprentissage.
 
+Lorsque l'on regarde toutes ces choses on peut voir que les 3 framesworks sont à peu près égaux. cependant la faculté de angular à permettre la programmation en typescript et non pas seulement en javascript comme les deux autres à beaucoup joué dans notre choix.
 ### 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 Pour la partie css, nous avons utilisé bootstrap v4 qui nous permet de gagner un temps considérable. Bootstrap découpe la page sous forme de tableaux avec plein de case comme un jeu d'échec. Il suffit de donner la case dans laquelle l'élément doit se trouver sous forme de class pour le placer. 
