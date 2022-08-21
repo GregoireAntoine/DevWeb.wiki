@@ -147,7 +147,24 @@ Nous avons aussi ajouter un dossier environnement dans le dossier `/src` celui r
 
 ### 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+1. page reprenant les produits
+
+![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image1wiki.PNG)
+
+2. la page pour modifier la composition de son panier 
+
+![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image2wiki.PNG)
+
+3. la page de reprise de la date
+
+![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image3wiki.PNG)
+
+4. récapitulatif des informations de la commande
+
+![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image4wiki.PNG)
+
+
+Les résultats sont assez proche des maquettes. 
 
 ### 5.  Fonctionnement
 Exemple : validation d'une commande
