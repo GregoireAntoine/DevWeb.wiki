@@ -122,9 +122,13 @@ Angular
 
 ### 1. Justification du choix du framework JS
 
-Nous avons choisi d'utiliser angular et non React.Angular est un framework en typescript. React un framework en Javascript. TypeScript est plus fiable. TypeScript est plus explicite. TypeScript et JavaScript sont pratiquement interchangeables. TypeScript est multi-navigateurs. Sa popularité et son utilisation augmentent considérablement.
-Le projet s’améliore à chaque nouvelle version et des fonctionnalités plus intéressantes sont ajoutées avec les nouvelles versions. La documentation d'angular est maintenue par google. Celle de React par facebook. Liaison de données bidirectionnelle pour angular contrairement à React.js. Angular fournit divers composants de conception de matériaux, permettant une configuration facile de l'interface utilisateur. La où React a des  outils d'interface utilisateur qui sont développés par la communauté et qui offrent une grande variété de composants d'interface utilisateur. Angular ne nécessite pas de bibliothèques supplémentaires. React est plus dépendant d'une bibliothèque de gestion d'état. Anguar ne nécessite pas de bibliothèque supplémentaire. puisque des fonctions telles que la liaison de données, la génération de projet, le routage basé sur les composants, l'injection de dépendances et la validation de formulaire sont incluses dans le package d'Angular.React est un framework pour le développement d'interface utilisateur . Par conséquent, les applications écrites avec React nécessitent la mise en œuvre de bibliothèques supplémentaires. Au final nous constatons que les différences entres ces frameworks n'affecte pas le projet. 
+Angular a été développé par google en 2009. C'est un framework javascript. Angular est un MVC framework.
 
+
+
+||Angular| React | Vue|
+|Architecture MVC|Oui |Non|Non, CBA|
+| Besoins de librairie additionnelles|Non|Oui| Non|
 
 
 ### 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
@@ -141,7 +145,7 @@ Nous avons décidé d'utiliser bootstrap afin de pouvoir utiliser les templates 
 
 ### 3. Organisation du code
 
-Les fichiers des différentes pages sont chacuns dans un dossier séparer eux même situés dans le dossier projet `/src/app/component`. Chaque dossier de page comporte 3 fichier différents un HTML afin d'avoir le rendu de la page, un fichier typescript qui va nous permettre de rendre cette page dynamique et enfin un fichier scss que nous n'utilisons pas étant donné que nous utilisons bootstrap. Le dossier contenant les 3 pages est généré automatiquement avec a commande `ng component nom du component`
+Les fichiers des différentes pages sont chacuns dans un dossier séparer eux même situés dans le dossier projet `/src/app/component`. Chaque dossier de page comporte 3 fichier différents un HTML afin d'avoir le rendu de la page, un fichier typescript qui va nous permettre de rendre cette page dynamique et enfin un fichier scss que nous n'utilisons pas étant donné que nous utilisons bootstrap. Le dossier contenant les 3 pages est généré automatiquement avec la commande `ng component nom du component`
 
 Nous avons aussi ajouter un dossier environnement dans le dossier `/src` celui reprends 2 fichier typescript qui nous permettent de découper notre code au maximum afin de garder un code clair, structuré et lisible.
 
