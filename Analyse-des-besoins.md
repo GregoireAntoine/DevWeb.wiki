@@ -183,7 +183,7 @@ Pour le processus de commande j'ai implémenté un fil d'ariane permettant à l'
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/message%20boulanger.PNG)
 
-**Page affichant le panier **
+**Page affichant le panier**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/panier.PNG)
 
