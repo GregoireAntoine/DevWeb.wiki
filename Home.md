@@ -92,7 +92,6 @@ Malheureusement, cette réparation équitable n’a pas été respecté pour div
 
 
 ## Autres outils
-Clockify 
 Afin de pouvoir mesurer le temps passé sur chaque tâche du projet, nous avons utilisé outil de suivi de temps, Clockify.
 Celui-ci offre des fonctionnalités avancées de suivi de temps, permet un nombre illimitée de membres de l’équipe et est gratuit.
 
