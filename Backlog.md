@@ -89,17 +89,13 @@ US-01
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
 
 ### Critère d'acceptation : 
-#### Scénario 1 : Authentifié
+#### Scénario 1 : L'utilisateur enregistré est authentifié et veut accéder à son compte
 **Etant donné** que je suis authentifié<br>
 **Quand** je clique sur le bouton "Mon Compte"<br>
 **Alors** je suis redirigé vers la page avec mon compte <br>
 **et** je peux consulter les détails de mon compte et mes commandes.<br>
-
-#### Scénario 2 : Non Authentifié 
-**Etant donné** que je ne suis pas authentifié<br>
-**Quand** je clique sur le bouton Login<br>
-**Alors** je suis redirigé sur la page Login <br>
-**et** je peux m'authentifier.
+ 
+Prérequis : l'utilisateur doit être connecté au système voir US-01.
 
 ### Definition of done
 * Product owner accepte l'US.
