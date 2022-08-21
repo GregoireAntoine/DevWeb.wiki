@@ -34,5 +34,6 @@ Le code est déployé / mis à jour quand une nouvelle fonctionnalité du site w
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/sch%C3%A9ma%20deploiement.PNG)
 1. Développement
 2. Teste
-3. Déploiement
-4. Vérification
+3. Mise en commun du code sur git
+4. Déploiement
+5. Vérification
