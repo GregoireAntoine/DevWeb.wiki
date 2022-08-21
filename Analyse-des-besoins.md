@@ -55,24 +55,28 @@ Afin de créer une expérience utilisateur qui répond aux besoins des utilisate
 
 * Facilité d'accès
 > * Appellation : Chaque bouton et chaque page ont étés appelés de façon claire et précise par rapport à ce qu'ils font ou traitent
-> * 
+> *  
 > * 
 * Accessibilité
 > * Compatibilité avec tous les navigateurs : nous sommes assuré d'utiliser des technologies qui supporter par les navigateurs principaux tels que ( Google chrome, Safari, Mozilla Firefox, Opéra, Microsoft Edge )
 > * Temps de réponse :  nous avons fait en sorte que le temps de réponse des différents éléments du site web soit le plus petit possible.
-> * 
+> * Facilité à comprendre le contenu et à se l’approprier : cela permet aux utilisateurs de ne pas être perdu sur le site et de toujours savoir où trouver l'information recherchée. 
+
 * Attractivité
 > * Palette de couleur et contraste : Nous avons utilisé la couleur de la boulangerie ( bleu clair ) en contraste avec beaucoup de blanc. Afin de faire ressortir les éléments importants de chaque pages du reste des éléments moins importants.
 > * Elements graphiques : nous avons utilisez des éléments comme fontawesome ce qui nous permet d'intégrer des icônes qui sont très répendue et connue de beaucoup de gens. Cela nous permet d'être sur que les gens comprennent l'utilité des éléments présentant ces icônes au premier coup d'oeil.
 > * Typographie :  Nous avons utiliser une typographie simple et que tout les navigateurs savent affiché.
+
 * Ergonomie
-> * 
-> *
-> *
+> * Navigation : La navigation se fait via la barre de navigation qui est présente sur chaque page du site web. 
+> * Structure : La structure à été pensé comme les grand sites de vente en ligne tels que amazon, rakuten,etc. Repsecter la structure identique à chacun d'eux permet de ne pas perdre l'utilisateur dans l'utilisation du site web.
+> * Cohérence : je me suis basé sur un framework bootstrap et donc ce framework apporte de l'homogényté et de la cohérence de part le faite qu'il nous permet d'utiliser les mêmes composants à différents endroits du site.
+
 * Crédibilité
-> * 
-> *
-> *
+> * Conformité : Le site présente une page de condition de vente obligatoire pour cette catégorie de site.
+> * Contenu vérifiable : Les différentes informations sur la boulangerie que contient la page home sont vérifiable sur internet que ce soit l'horaire ou l'adresse.
+> * Choix approprier pour atteindre les objectifs : Chaque éléments dont l'utilisateur aura besoin pour réaliser une action sera au format le plus adapté afin que celui-ci sache tout de suite comment s'y prendre.
+
 * Pertinence
 > * 
 > *
