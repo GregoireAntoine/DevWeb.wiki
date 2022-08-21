@@ -6,22 +6,20 @@ Lorsque un utilisateur utilise le site, une requête est envoyé depuis angular 
 
 # Backend
 
-Django C'est plus léger, plus expliqué architecture de django.
-
 ### 1. Justification du choix 
-Réalisé en python 
+**Réalisé en python** 
 
 Python est un langage réputée pour être facile à apprendre et donc la courbe de progression est accessible. Il bénéficie d’une énorme communauté et d’un nombre croissant de développeurs suite à l’utilisation de Python pour le machine learning ou le data science. Sur stackeoverflow, cette année, on recense que le plus de questions posées concernaient des questions sur python
 
 Source: https://dev.to/theme_selection/the-best-python-web-frameworks-d2d
 
-Interface d'administration
+**Interface d'administration**
 
 Django dispose d’une interface d’administration configurable qui permet de gérer l’ensemble des données du système afin de faire des opérations de création, de lecture, de modification ou de suppression (CRUD).
 
 Source: https://docs.djangoproject.com/fr/4.1/ref/contrib/admin/
 
-Piles incluses (« batteries-includes »)
+**Piles incluses (« batteries-includes »)**
 
 Django a une philosophie « batteries-includes ». Il fournit aux développeurs tout une série de ressources nécessaires aux développements:
 - Routage des urls
@@ -33,13 +31,13 @@ Django a une philosophie « batteries-includes ». Il fournit aux développeur
 Source : https://docs.djangoproject.com/en/4.1/ref/contrib/
 Source : https://www.editions-eni.fr/open/mediabook.aspx?idR=1b3260b808f45a58fbe42dade3ad24e7
 
-Richesse des packages disponibles
+**Richesse des packages disponibles**
 
 Django dispose de nombreux packages qui permettent d’accélérer le développement, de ne pas réinventer la roue et d’utiliser des librairies déjà éprouvées par de nombreux autres développeurs. De plus, la maintenance est assuré par les développeurs de ces packages. A l’heure actuelle (21 août 2022), 3892 packages sont disponibles.
 
 Source: https://djangopackages.org/
 
-Richesse de sa documentation et de sa communauté
+**Richesse de sa documentation et de sa communauté**
 Django dispose d’une documentation complète et détaillée de l’ensemble du fonctionnement du framework. 
 
 Source: https://docs.djangoproject.com/fr/4.1/
@@ -49,7 +47,7 @@ Il est maintenu à jour très régulièrement. Dernier commit il y a 3 jours, le
 
 Source: https://github.com/django/django
 
-Sécurité
+**Sécurité**
 
 Django permet non seulement un développement rapide mais également sécurisé.
 Il permet en effet d’éviter:
@@ -61,6 +59,25 @@ Il est régulièrement mis à jour. Des releases de sécurité sont effectués t
 
 Source: https://www.djangoproject.com/weblog/2022/jul/04/security-releases/
 
+Au niveau des framework de développements web, nous avons également analysé Laravel (en php) et des framework avec node js (comme meteor ou express). Notre choix s’est porté sur Django car nous avions besoin de pouvoir effectuer un développement dans des délais courts, sécurisé et dans un langage facile à apprendre.
+
+Au niveau des framework de développements web, nous avons également analysé d’autres framework disponibles dans d’autres technologies, Laravel (en PHP) et des framework avec Node js (comme Meteor ou Express). 
+
+Notre choix s’est porté sur Django car contrairement aux autres framework, nous pouvions:
+
+- Rapidement réaliser une application web dans le délai imparti grâce à sa « piles - incluses » et les nombreux packages disponibles qui accélère le développement
+- Se reposer sur un framework dont la sécurité est reconnue
+- Développer dans un langage dont la courbe d’apprentissage est la plus accessible
+
+En plus de ces fonctionnalités, Django offre une plateforme d’administration comme Laravel et dispose une énorme communauté comme Node JS.
+
+Django nous semble donc le choix le plus approprié par rapport à notre besoin.
+
+Voici ci-dessous les raisons plus détaillés de notre choix.
+
+Source: https://betterprogramming.pub/what-will-be-the-best-backend-development-framework-for-2021-489652dee555
+
+Source: https://betterprogramming.pub/what-will-be-the-best-backend-development-framework-for-2021-489652dee555
 ### 2. Organisation du code
 
 Django est un framework avec une architecture MVT : Model View Template
@@ -137,21 +154,41 @@ Angular
 
 ### 1. Justification du choix du framework JS
 
-Angular a été développé par google en 2009. C'est un framework javascript. Angular est un MVC framework.
+Angular est un open-source framework frontal conçu pour les applications modernes et des applications Web puissantes. Il continue d'affirmer sa domination en tant que nom le plus établi dans le monde du front-end Frameworks JavaScript.
+source : https://cynoteck.com/fr/blog-post/reasons-to-use-angular-for-your-web-app/#:~:text=Le%20principal%20avantage%20de%20AngularJS,applications%20d%27une%20seule%20page.
 
+
+**Rapidité d’exécution conséquente :**
+
+Les allers-retours entre le serveur et le navigateur sont considérablement réduits. Tous les calculs se font sur la partie client. Cela se traduit par un sentiment de réelle efficacité dans l’exécution des requêtes et dans le temps.
+
+Source : https://www.bocasay.com/fr/developpement-application-angular/
+
+**Qualité du code source :**
+Les développeurs qui maintiennent le code source d’Angular sont formés par Google, ce qui assure un certain niveau de qualité, de performance et de sécurité.
+Source : https://www.bocasay.com/fr/developpement-application-angular/
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/temps_knowledge.PNG)
 Comme nous pouvons voir sur ce schéma il faut moins de temps pour commencer à savoir utiliser Angular par rapport à Reactjs et Vue.
 
+**Communauté et popularité :**
+Angular compte plus de 63 000 étoiles sur GitHub. 500 grandes entreprises du monde entier utilisent Angular
 
-
+source : https://kinsta.com/fr/blog/angular-vs-react/#qui-utilise-angular-
 source : [source  temps_connaissances](https://www.wanadev.fr/227-react-vue-angular-quel-framework-front-choisir-en-2021/)
 
-||Angular| React | Vue|
-|Architecture MVC|Oui |Non|Non, CBA|
-| Besoins de librairie additionnelles|Non|Oui| Non|
+**Architecture : **
+Angular dispose d'une architecture MVC. Il implémente des fonctionnalités de base et optionnelles sous la forme d'un ensemble de bibliothèques TypeScript que vous importez dans vos applications. Chaque application Angular fonctionne grâce à au moins un component. C'est le component racine qui lie la hiérarchie des components au DOM.
+
+source : https://www.ambient-it.net/comment-fonctionne-angular/#:~:text=L%27architecture%20d%27Angular&text=Il%20impl%C3%A9mente%20des%20fonctionnalit%C3%A9s%20de,hi%C3%A9rarchie%20des%20components%20au%20DOM.
+
+**Sécurité** 
+
+Construit de façon à prévenir du cross sites scripting.
+Source : https://angular.io/guide/security#trusting-safe-values
 
 
+### ## Comparaison avec React et Vue 
 ### 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 Pour la partie css, nous avons utilisé bootstrap v4 qui nous permet de gagner un temps considérable. Bootstrap découpe la page sous forme de tableaux avec plein de case comme un jeu d'échec. Il suffit de donner la case dans laquelle l'élément doit se trouver sous forme de class pour le placer. 
