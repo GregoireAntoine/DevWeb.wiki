@@ -20,21 +20,23 @@ L'objectif de ce projet est de permettre au boulanger de se consacrer pleinement
 
 5. Contraintes
 
-Le client désir avoir ce système en place dès la rentrée scolaire 2022
+Le client désir avoir ce système en place dès la rentrée scolaire 2022-2023
 
 # Contacts avec le client
+1.Organisation des interactions
+ Un seul élève est dans charge des interactions avec le client celle-ci s'effectue chaque dimanche des mois de juillet et août. Lors de ces rencontres, l'étudiant en charge se présente chez le boulanger et passe 1h avec lui afin de faire le point sur : 
 
-1. Organisation des interactions
+- ce qui a été réalisé
+- ce qu'il faut modifier dans ce qui a été réalisé
+- ce qui va être fait 
+- ce qu'il faut modifié sur ce qu'il va être fait
 
-2. Compte-rendu des contacts avec le client
-
-3. Compte-rendu des contacts avec le client
-
+2.Compte-rendu des contacts avec le client
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 |01/07/2022|Fonctionnalité du site |Décision des tâches que le site devra pouvoir effectuer|
-| 03/07/2022 | Réfléxion sur le design| Choix des couleurs et des templates|
+| 03/07/2022 | Réflexion sur le design| Choix des couleurs et des templates|
 |10/07/2022|Discussion ajout d'autres fonctionnalités et Récupération de tout les produits que le boulanger veut mettre sur le site | Validation du client pour autres fonctionnalités|
 |17/07/2022|Démo de la page qui affiche les produits | Client demande page plus aéré|
 | 24/07/2022   |Démo de la page qui affiche les produits, le tri des produits par catégorie       | Validation de la satisfaction des attentes du client|
