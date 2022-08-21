@@ -34,7 +34,7 @@ Test d'intégration :
 
 
 - le code coverage est très faible au vu du manque de temps pour tester tout les aspects du site web.  
-- [Lien code de test](https://github.com/GregoireAntoine/DevWeb/tree/main/boulangerie/boulangerie/tests)
+- [Lien code de test](https://github.com/GregoireAntoine/DevWeb/blob/main/boulangerie/boulangerie/tests/test_api.py)
 
 
 ## Tests d'intégration : Bilan 
