@@ -80,29 +80,7 @@ Source: https://betterprogramming.pub/what-will-be-the-best-backend-development-
 Source: https://betterprogramming.pub/what-will-be-the-best-backend-development-framework-for-2021-489652dee555
 ### 2. Organisation du code
 
-Django est un framework avec une architecture MVT : Model View Template
-
-Model correspond au fichier permet de construire les tables de sa base de donnée. Utilise des fichier en python.
-
-View correspond au fonction utilisé. Utilise des fichier en python.
-
-Templates correspond au fichier html qui permettrons l'affichage des données à l'écran par le biais de fichiers html.
-
-– apps.py: déclare la classe boulangerie (sous-classe de django.apps.AppConfig) qui représente l'application Rest CRUD Apis et sa configuration.
-
-– settings.py: contient les paramètres de notre projet Django : moteur de base de données, liste INSTALLED_APPS avec le framework Django REST, application de didacticiels, CORS et MIDDLEWARE.
-
-– models.py: définit la classe de modèle de données boulangerie (sous-classe de django.db.models.Model).
-
-– migrations/0001_initial.py: est créé lorsque nous effectuons des migrations pour le modèle de données et sera utilisé pour générer une table/collection de base de données.
-
-– serializers.py: gère la sérialisation et la désérialisation avec la classe TutorialSerializer (sous-classe de rest_framework.serializers.ModelSerializer).
-
-– views.py: contains functions to process HTTP requests and produce HTTP responses (using TutorialSerializer).
-
-– urls.py: contient des fonctions pour traiter les requêtes HTTP et produire des réponses HTTP (à l'aide de TutorialSerializer).
-
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/organisation%20django.PNG)
 
 
 
@@ -225,9 +203,7 @@ Nous avons décidé d'utiliser bootstrap afin de pouvoir utiliser les templates 
 
 ### 3. Organisation du code
 
-Les fichiers des différentes pages sont chacuns dans un dossier séparer eux même situés dans le dossier projet `/src/app/component`. Chaque dossier de page comporte 3 fichier différents un HTML afin d'avoir le rendu de la page, un fichier typescript qui va nous permettre de rendre cette page dynamique et enfin un fichier scss que nous n'utilisons pas étant donné que nous utilisons bootstrap. Le dossier contenant les 3 pages est généré automatiquement avec la commande `ng component nom du component`
-
-Nous avons aussi ajouter un dossier environnement dans le dossier `/src` celui reprends 2 fichier typescript qui nous permettent de découper notre code au maximum afin de garder un code clair, structuré et lisible.
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/organisation%20angular.PNG)
 
 ### 4. Apparence
 
