@@ -142,6 +142,7 @@ Nous avons choisi Postgresql. Postgres offre une plus grande variété de types 
 * Si vous construisez une application avec des cartes ou si vous stockez des données géographiques, vous devez utiliser PostgreSQL, car GeoDjango n'est entièrement compatible qu'avec PostgreSQL.
 * PostgreSQL possède l'ensemble le plus riche de fonctionnalités prises en charge par Django.
 
+source : https://docs.djangoproject.com/en/4.1/ref/contrib/postgres/
 ### 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
