@@ -129,13 +129,13 @@ US-03
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : Le produit n'existe pas dans le système
-**Etant donné** que le produit n'existe pas dans le système<br>
+#### Scénario 1 : Le nom du produit n'existe pas dans le système
+**Etant donné** que le nom du produit n'existe pas dans le système<br>
 **Quand** je clique sur ajouter<br>
 **Alors** je vois apparaitre un message de succès <br>
 
-#### Scénario 2 : Le produit existe dans le système
-**Etant donné** que le produit existe dans le système<br>
+#### Scénario 2 : Le nom du produit existe dans le système
+**Etant donné** que le nom du produit existe dans le système<br>
 **Quand** je clique sur ajouter<br>
 **Alors** je vois apparaitre un message d'erreur <br>
 
