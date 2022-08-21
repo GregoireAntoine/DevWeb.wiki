@@ -1,33 +1,14 @@
 |Titre|Product Backlog Item|Utilisateur|
 |-----|-----|-----|
-|Authentifier l'utilisateur|En tant que utilisateur enregistré
-je souhaite me connecter à mon compte
-afin de pouvoir commander des produits et consulter les informations de mon compte.|Utilisateur|
-|Consultation du compte|En tant que utilisateur enregistré, je souhaite consulter mon compte afin de pouvoir consulter son compte et ses commandes passées.|Utilisateur enregistré|
-|Ajout d'un produit| En tant qu'administrateur je souhaite ajouter un produit afin qu'il soit disponible à la vente en ligne.|administrateur|
-|Voir l'ensemble des produits|En tant qu'administrateur je souhaite voir l'ensemble de mes produits afin de coir ce qui est disponible dans mon catalogue|administrateur|
-|Mettre à jour un produit|En tant qu'administrateur, je souhaite mettre à jour un produit afin de maintenir mon catalogue à jour (modification de prix, modification d'images, accessibilité sur le site)|administrateur|
-|Rechercher un produit avec son nom| En tant qu'** administrateur, je souhaite rechercher un produit dans l'administration grâce à son nom, afin de gagner du temps dans mes recherches. |administrateur|
-|Création utilisateur droit administrateur|En tant qu'administrateur je souhaite créer des utilisateurs avec des profils administrateurs afin de m'aider dans la gestion du site.|administrateur|
-|Suppression utilisateur|En tant qu'administrateur je souhaite supprimer un compte utilisateur 
-afin de respecter la lois européenne RGPD.|administrateur|
-|Voir toutes les commandes |En tant qu'administrateur je souhaite voir toutes les commandes afin prévoir au mieux leurs préparations.|administrateur|
-|Voir produits|En tant que utilisateur authentifié je souhaite voir l'entièreté des produit disponibles à la vente afin de les ajouter à mon panier.|utilisateur authentifié|
-|Voir produits|En tant que utilisateur non authentifié je souhaite voir l'entièreté des produit disponibles à la vente afin de me renseigner sur la gamme de produit proposé|utilisateur non authentifié|
-|Ajouter produits au panier|En tant que utilisateur authentifié je souhaite ajouter des produits dans mon panier afin de les commander|utilisateur authentifié|
-|Voir panier|En tant que utilisateur authentifier je souhaite voir l'entièreté de panier afin de savoir si ma commande est complète.|utilisateur authentifier|
-|Voir panier|En tant que utilisateur non authentifier je souhaite voir l'entièreté de panier afin de savoir si ma commande est complète.|utilisateur non authentifier|
-|Valider commande|En tant que utilisateur authentifier je souhaite valider ma commande afin de la transmettre au boulanger| utilisateur authentifier|
-|Mail de confirmation|En tant que utilisateur authentifier je souhaite recevoir un mail de confirmation afin d'avoir une trace pour moi de ma commande.|utilisateur authentifier|
-|Mail de notification|En tant que administrateur je souhaite recevoir un mail afin d'être au courant des commandes reçues.|administrateur|
-|Création d'un compte utilisateur|En tant que utilisateur non identifié je souhaite créer un compte afin** de pouvoir commander.|utilisateur non identifié|
-|Envoi d'un message au boulanger|En tant que utilisateur identifié je souhaite envoyé un message à l'administrateur afin de communiquer avec l'administrateur.|utilisateur identifié|
-|Supprimer une commande passée|En tant que utilisateur identifié je souhaite supprimer une commande déjà passée afin qu'elle ne soit plus prise en compte.|utilisateur identifié|
-|Conditions Générales de ventes|En tant que administrateur je souhaite avoir une page de conditions générale de vente afin d'être en ordre avec la loi.|administrateur|
-|choisir la date de réception de ma commande|En tant que utilisateur authentifié je souhaite pouvoir choisir la date de réception de ma commande dans les date proposée par la boulangerie afin de la prévoir à un moment qui m'arrange.|utilisateur authentifié|
-|être informé des meilleurs ventes|En tant que utilisateur authentifié je souhaite être informé des meilleurs ventes. afin d'être aidé dans mon choix.|utilisateur authentifié|
-|être informé des meilleurs ventes|En tant que utilisateur non authentifié je souhaite être informé des meilleurs ventes. afin d'être aidé dans mon choix.|utilisateur non authentifié|
-|informations générales de la boulangerie|En tant que utilisateur non authentifié je souhaite avoir les informations générales de la boulangerie ( horaire, adresse,...) afin d'être le plus renseigné sur la boulangerie.|utilisateur non authentifié|
+|Authentifier l'utilisateur|En tant que utilisateur enregistréje souhaite me connecter à mon compteafin de pouvoir commander des produits et consulter les informations de mon compte.|utilisateur enregistré|
+|Consulter son compte|En tant que utilisateur enregistré, je souhaite consulter mon compte afin de pouvoir voir mes informations personnelles et mes commandes passées.| utilisateur enregistré|
+|Ajouter un produit|En tant qu' administrateurje souhaite ajouter un produit afin qu'il soit disponible à la vente en ligne.|administrateur|
+|Visualiser l'ensemble des produits dans la plateforme d'administration|En tant qu'administrateur je souhaite voir l'ensemble de mes produitsafin de savoir ce qui est disponible dans mon catalogue.|administrateur|
+|Mettre à jour un produit|En tant qu' administrateur,je souhaite mettre à jour un produit afin de maintenir mon catalogue à jour (modification de prix, modification d'images, accessibilité sur le site, etc.)|administrateur|
+|Rechercher un produit|En tant qu' administrateur, je souhaite rechercher un produit par son nom dans la plateforme d'administration, afin de gagner du temps dans mes recherches.|administrateur|
+|Créer un utilisateur "administrateur"|En tant qu' administrateur je souhaite créer des utilisateurs avec des profils administrateurs afin de m'aider dans la gestion du site.|administrateur |
+|Supprimer un utilisateur|En tant qu' administrateur je souhaite supprimer un utilisateur afin d'enlever des utilisateurs inactifs et permettre à l'utilisateur d'exercer son droit à l'oubli (RGPD).|administrateur |
+|Visualiser les commandes|En tant qu' administrateur je souhaite voir les commandes afin prévoir au mieux leurs préparations.| administrateur |
 # Liste des utilisateurs
 
 * Administrateur : Il s'agit du boulanger. Il aura un accès à l'administrateur, à son site internet.
@@ -44,7 +25,7 @@ afin de respecter la lois européenne RGPD.|administrateur|
 US-01
 
 ### Description
-**En tant que** utilisateur <br>
+**En tant que** utilisateur enregistré <br>
 **je souhaite** me connecter à mon compte <br>
 **afin** de pouvoir commander des produits et consulter les informations de mon compte.
 
@@ -52,12 +33,12 @@ US-01
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
 ### Critère d'acceptation : 
 
-#### Scénario 1 : L'utilisateur introduit une combinaison de nom d'utilisateur et mot de passe correct. 
+#### Scénario 1 : L'utilisateur enregistré introduit une combinaison de nom d'utilisateur et mot de passe correct. 
 **Etant donné** que j'ai utilisé une combinaison de nom d'utilisateur et mot de passe correct,<br>
 **Quand** je clique sur le bouton Login<br>
 **Alors** je suis redirigé vers la page d'acceuil <br>
 
-#### Scénario 2 : L'utilisateur introduit une combinaison de nom d'utilisateur et mot de passe incorrect. 
+#### Scénario 2 : L'utilisateur enregistré introduit une combinaison de nom d'utilisateur et mot de passe incorrect. 
 **Etant donné** que j'ai utilisé une combinaison de nom d'utilisateur et mot de passe incorrect,<br>
 **Quand** je clique sur le bouton Login<br>
 **Alors** Un message d'erreur s'affiche en dessous du bouton Login<br>
@@ -83,7 +64,7 @@ US-01
  US-02
 
 ### Description
-**En tant que** client, <br>
+**En tant que** utilisateur enregistré, <br>
 **je souhaite** consulter mon compte <br>
 **afin de** pouvoir voir mes informations personnelles et mes commandes passées.
 
@@ -91,7 +72,7 @@ US-01
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
 
 ### Critère d'acceptation : 
-#### Scénario 1 : L'utilisateur enregistré est authentifié et veut accéder à son compte
+#### Scénario 1 : L'utilisateur enregistré veut accéder à son compte
 **Etant donné** que je suis authentifié<br>
 **Quand** je clique sur le bouton "Mon Compte"<br>
 **Alors** je suis redirigé vers la page avec mon compte <br>
