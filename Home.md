@@ -78,6 +78,3 @@ Au début du projet nous nous sommes distribué les US de façon équitable. L'o
 ## Autres outils
 Pour la gestion du temps de travail nous avons utilisé : Clokify car c'est un des outils les plus faciles à utiliser.
 Pour les discutions nous avons utiliser Discord et surtout Messenger afin de se transférer les informations concernant le projet.
-
-
-dans le bilan us expliquer que on est tous content. 
