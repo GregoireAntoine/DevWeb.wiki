@@ -29,8 +29,10 @@ Et pour finir, nous nous sommes occupé de la mise en page du site.
 Pour conclure, toutes les fonctionnalités de bases demandée par le client sont présentes et fonctionnelles dans ce projet.
 
 ## Historique de conception
+Changement d’architecture
 
-L'évolution du projet c'est fait comme prévu à une exception près. En effet à la base du projet nous avions décidez de réaliser l'ensemble du projet(backend et frontend) en django qui est un framework réputé car il permet de faire ces deux partie et s'occupe lui même des routes ce qui était un gain de temps considérable. Mais après discussion avec le professeur à la fin de la réalisation du projet, nous nous sommes rendu compte que nous ne pouvions pas utiliser django pour le front-end et nous avons donc du refaire toute la partie front-end avec un nouveau langage qui se trouve être Angular. 
+Après avoir développé initialement le projet complètement en Django (Frontend et Backend), nous avons contacté le professeur afin de vérifier que l’architecture choisie correspondait à celle demandée.
+Il s’avère que nous ne pouvions utiliser Django comme un full stack framework mais uniquement pour sa partie Backend. Nous avons donc modifier notre approche en utilisant Angular pour le frontend et Django Rest Api comme rest api entre angular et django.
 
 Nous avons aussi rencontré quelques soucis quand à la partie du login. En effet désireux de faire les choses le plus professionnellement possible nous voulions mettre en place un système de token qui nous permettait de récupérer les informations de l'utilisateur lors de son utilisation du site web pour sa commande. Mais la récupération de ce token a été un vrai challenge.
 
@@ -40,7 +42,7 @@ Nous avons aussi rencontré quelques soucis quand à la partie du login. En effe
 # Bilan des implémentations individuelles d'US
 
 ## Bilan Grégoire ANTOINE
-Toutes les US
+Toutes les US.
 Je pense que la conception des US à été parfaitement exécuté. Elles répondent entièrement à la demande du client. En effet toutes les fonctionnalités décrites dans chacune des US est bien présente et fonctionnel dans le projet. Je suis satisfait du rendu de ce projet. Et j'ai reçu les remerciement du client qui était ravi. 
 
 
