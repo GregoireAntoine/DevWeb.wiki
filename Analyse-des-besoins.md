@@ -67,21 +67,7 @@ Le projet doit être disponible pour la rentrée académique 2022.
 Le projet est estimé à 60 jours de travaille par personne.
 
 **Contrainte de portée**
-Le projet est définit par différentes fonctionnalités tels que 
-- la présentation de produit
-- Le tri des produits par catégorie
-- la commande l'envoie de message au boulanger
-- la connexion à un compte utilisateur
-- la création de compte utilisateur
-- le choix de la date de commande 
-- la présentation des 3 produits les plus vendus
-- la page d'acceuil reprenant les informations global de la boulangerie
-- la barre de navigation
-- le panier
-- l'envoi de mail de confirmation au client et au boulanger 
-- La mise en place de Django admin
-- La modification du panier.
-- La page contenant les conditions générales de ventes.  
+Le projet est définit par différentes fonctionnalités tels que celle reprises dans les besoins fonctionnelles et non fonctionnelles
 
 # Contacts avec le client
 ## 1.Organisation des interactions
