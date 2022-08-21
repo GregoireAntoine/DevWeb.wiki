@@ -1,4 +1,6 @@
 # Choix du serveur d'hébergement
+Nous avons opté pour un vps et non un serveur entier au vu du peu de trafic et de donnée que générera le site web. 
+
 
 Configuration matériel :  
 - 1vCore
@@ -16,7 +18,9 @@ Services inclus :
 Prix : 
 5.52€ TTC/mois
 
-Nous avons choisis d'utiliser un vps chez ovh car c'est une compagnie bien connue et réputée pour ses vps à un prix très abordable. Les vps présente toute les caractéristiques minimums nécessaires à la réalisation de ce projet. 
+Nous avons choisis d'utiliser un vps chez ovh car c'est une compagnie bien connue et réputée pour ses vps à un prix très abordable. Les vps présente toute les caractéristiques minimums nécessaires à la réalisation de ce projet que ce soit en terme de puissance ou d'espace de stockage.
+
+De plus si l'espace de stockage venait à manquer, il est possible dans acheter du supplémentaire.
 
 
 # Technique de déploiement
