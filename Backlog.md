@@ -37,7 +37,7 @@ afin de respecter la lois européenne RGPD.|administrateur|
 # User Stories
 
 
-## Authentification de l'utilisateur 
+## Authentifier l'utilisateur
 ### Numéro de l'US
 US-01
 
@@ -75,7 +75,7 @@ US-01
 
 ***
 
-## Consultation du compte
+## Consulter son compte
 
 ### Numéro de l'US
  US-02
@@ -116,7 +116,7 @@ Prérequis : l'utilisateur doit être connecté au système voir US-01.
 
 ***
 
-## Ajout d'un produit
+## Ajouter un produit
 ### Numéro de l'US
 US-03
 
@@ -129,15 +129,19 @@ US-03
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : Le nom du produit n'existe pas dans le système
-**Etant donné** que le nom du produit n'existe pas dans le système<br>
+#### Scénario 1 : L'administrateur encode un produit dont le nom du produit n'existe pas dans le système
+**Etant donné** L'administrateur est authentifié,<br>
+**et** qu'il est sur la page des produits dans l'interface d'administration,<br>
+**et** que le nom du produit n'existe pas dans le système<br>
 **Quand** je clique sur ajouter<br>
 **Alors** je vois apparaitre un message de succès <br>
 
-#### Scénario 2 : Le nom du produit existe dans le système
-**Etant donné** que le nom du produit existe dans le système<br>
+#### Scénario 2 : L'administrateur encode un produit dont le nom du produit existe dans le système
+**Etant donné** L'administrateur est authentifié,<br>
+**et** qu'il est sur la page des produits dans l'interface d'administration,<br>
+**et** que le nom du produit existe dans le système<br>
 **Quand** je clique sur ajouter<br>
-**Alors** je vois apparaitre un message d'erreur <br>
+**Alors** je vois apparaitre un message d'erreur m'indiquant que le produit existe déjà. <br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -151,31 +155,30 @@ US-03
 
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
-
+* Mettre en place une contrainte d'unicité sur le nom du produit.
+* Permettre l'ajout d'un produit dans la plateforme d'administration.
+* Avoir une page de produit.
 
 ***
 
-## Voir l'ensemble des produits
+## Visualiser l'ensemble des produits
 ### Numéro de l'US
 US-04
 
 ### Description
 **En tant qu'**administrateur  <br>
 **je souhaite** voir l'ensemble de mes produits <br>
-**afin** de coir ce qui est disponible dans mon catalogue.
+**afin** de savoir ce qui est disponible dans mon catalogue.
 
 #### Maquettes
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : J'ai des produits dans mon catalogue
-**Etant donné** qu'il existe des produits<br>
-**Quand** j'accède à la page listant les produits<br>
-**Alors** je vois apparaitre la liste des produits présent dans mon catalogue en ligne <br>
-#### Scénario 2 : Je n'ai aucuns produits dans mon catalogue
-**Etant donné** qu'il n'existe aucun produit<br>
-**Quand** j'accède à la page listant les produits<br>
-**Alors** je vois apparaitre un chiffre 0 m'indiquant qu'il n'y a aucuns produits. <br
+#### Scénario 1 : L'administrateur consulte les produits dans son catalogue
+**Etant donné** que l'administrateur est authentifié<br> 
+**Quand** il accède à la page listant les produits<br>
+**Alors** il voit apparaitre la liste des produits présent dans son catalogue en ligne. <br>
+
 ### Definition of done
 * Product owner accepte l'US.
 * Les critères d'acceptances sont respectés.
@@ -188,7 +191,7 @@ US-04
 
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
-
+* Avoir une page de produit.
 
 
 
@@ -201,16 +204,18 @@ US-05
 ### Description
 **En tant qu'** administrateur, <br>
 **je souhaite** mettre à jour un produit  <br>
-**afin** de maintenir mon catalogue à jour (modification de prix, modification d'images, accessibilité sur le site)
+**afin** de maintenir mon catalogue à jour (modification de prix, modification d'images, accessibilité sur le site, etc.)
 
 #### Maquettes
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : Mise à jour du produit
-**Etant donné** que le produit contient certaines données caractéristiques<br>
-**Quand** je modifie ces données et clique sur le bouton valider <br>
-**Alors** je vois apparaitre la liste des produits présent dans mon catalogue en ligne <br>
+#### Scénario 1 : L'administrateur met à jour un produit
+**Etant donné** que l'administrateur est authentifié,<br>
+**et** qu'il accède à la page produit <br>
+**et** clique sur un des produits <br>
+**Quand** il clique sur le bouton modifier <br>
+**Alors** il peut modifier l'ensemble des caractéristiques du produit séléctionné <br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -223,6 +228,7 @@ US-05
 5 points
 ### Découpe en tâches
  * Mettre en place le système d'administration de django.
+* Permettre l'édition d'un produit.
 
 
 
@@ -230,29 +236,33 @@ US-05
 ***
 
 
-## Rechercher un produit avec son nom
+## Rechercher un produit 
 
 ### Numéro de l'US
 US -06
 
 ### Description
 **En tant qu'** administrateur, <br>
-**je souhaite** rechercher un produit dans l'administration grâce à son nom, <br>
+**je souhaite** rechercher un produit par son nom dans la plateforme d'administration, <br>
 **afin**  de gagner du temps dans mes recherches.
 
 #### Maquettes
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : Le produit existe 
-**Etant donné** que le produit existe<br>
-**Quand** je le cherche avec son nom <br>
-**Alors** je vois apparaitre la liste des produits présent dans mon catalogue en ligne <br>
+#### Scénario 1 : L'administrateur recherche un produit qui existe dans le système
+**Etant donné** que l'administrateur est authentifié<br>
+**et** qu'il se trouve sur la page des produits,<br>
+**Quand** il tape le nom du produit dans la barre de recherche, <br>
+**et** qu'il clique sur le bouton rechercher<br>
+**Alors** il voit apparaitre le produit qu'il recherche <br>
 
-#### Scénario 2 : Le produit n'existe pas 
-**Etant donné** que le produit n'existe<br>
-**Quand** je le cherche avec son nom <br>
-**Alors** je vois apparaitre la liste avec écrit "0 products" <br>
+#### Scénario 2 : L'administrateur recherche un produit qui n'existe pas dans le système
+**Etant donné** que l'administrateur est authentifié<br>
+**et** qu'il se trouve sur la page des produits,<br>
+**Quand** il tape le nom du produit dans la barre de recherche, <br>
+**et** qu'il clique sur le bouton rechercher<br>
+**Alors** il ne voit apparaitre aucun produit <br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -266,12 +276,12 @@ US -06
 
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
-
+* Mettre en place un système de recherche par le nom du produit
 
 
 ***
 
-## Création utilisateur droit administrateur
+## Créer un utilisateur "administrateur"
 ### Numéro de l'US
 US-07
 
@@ -284,15 +294,19 @@ US-07
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : L'utilisateur existe déjà 
-**Etant donné** que l'utilisateur existe déjà <br>
-**Quand** je modifie son profil pour lui donner les droits d'administration <br>
-**Alors** je vois apparaitre un message de succès <br>
 
-#### Scénario 2 : L'utilisateur n'existe pas
-**Etant donné** que l'utilisateur n'existe pas<br>
-**Quand** je créer son compte <br>
-**Alors** je vois apparaitre un message de succès <br>
+#### Scénario 1 : L'administrateur créé un utilisateur et il n'existe pas dans le système
+**Etant donné** que l'administrateur est authentifié,<br>
+**et** qu'il accède à la page des utilisateurs,<br>
+**Quand** il rempli les informations nécessaire à la création d'un utilisateur et qu'il clique sur créer <br>
+**Alors** il voit apparaitre un message de succès lui indiquant que l'utilisateur est bien créé.<br>
+
+#### Scénario 2: L'administrateur créé un utilisateur et il existe déjà dans le système
+**Etant donné** que l'administrateur est authentifié,<br>
+**et** qu'il accède à la page des utilisateurs,<br>
+**Quand** il rempli les informations nécessaire à la création d'un utilisateur et qu'il clique sur créer <br>
+**Alors** il voit apparaitre un message d'erreur lui indiquant que l'utilisateur existe déjà.<br>
+
 ### Definition of done
 * Product owner accepte l'US.
 * Les critères d'acceptances sont respectés.
@@ -304,33 +318,44 @@ US-07
 10 points
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
-
+* Mettre en place la page d'utilisateur
+* Permettre l'ajout d'utilisateur.
+* Mettre contrainte d'unicité sur le nom d'utilisateur.
 ***
 
-## Suppression utilisateur 
+## Supprimer un utilisateur 
 ### Numéro de l'US
 US-08
 
 ### Description
 **En tant qu'** administrateur <br>
-**je souhaite** supprimer un compte utilisateur <br>
-**afin** de respecter la lois européenne RGPD.
+**je souhaite** supprimer un utilisateur <br>
+**afin** d'enlever des utilisateurs inactifs et permettre à l'utilisateur d'exercer son droit à l'oubli (RGPD).
 
 #### Maquettes
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : L'utilisateur existe  
+#### Scénario 1 : L'administrateur reçoit une demande de suppression de compte et l'utilisateur existe dans le système.
 **Etant donné** que l'utilisateur existe  <br>
 **Quand** je sélectionne un utilisateur,<br>
 **et** que je clique sur supprimer, <br>
 **Alors** je vois apparaitre un message de succès,<br>
 **et** je ne vois plus le compte ni ses informations. <br>
 
-#### Scénario 1 : L'utilisateur n'existe pas
+#### Scénario 2 : L'administrateur reçoit une demande de suppression de compte et l'utilisateur n'existe pas dans le système.
 **Etant donné** que l'utilisateur n'existe pas<br>
 **Quand** je créer son compte <br>
 **Alors** je vois apparaitre un message de succès <br>
+
+#### Scénario 3 : L'administrateur supprime les utilisateurs inactifs
+**Etant donné** que l'administrateur est authentifié<br>
+**et** qu'il accède à la page des utilisateurs<br>
+**Quand** il recherche les utilisateurs s'étant connecté depuis plus d'un 1 an. <br>
+**et** qu'il les sélectionnes <br>
+**et** qu'il clique sur le bouton supprimer
+**Alors** L'utilisateurs ne sont plus présent sur le système. <br>
+
 ### Definition of done
 * Product owner accepte l'US.
 * Les critères d'acceptances sont respectés.
