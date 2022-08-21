@@ -40,7 +40,7 @@ Nous avons aussi rencontré quelques soucis quand à la partie du login. En effe
 # Bilan des implémentations individuelles d'US
 
 ## Bilan Grégoire ANTOINE
-[Toutes les US ](https://github.com/GregoireAntoine/Dev-Web-2022/wiki/Backlog)
+Toutes les US
 Je pense que la conception des US à été parfaitement exécuté. Elles répondent entièrement à la demande du client. En effet toutes les fonctionnalités décrites dans chacune des US est bien présente et fonctionnel dans le projet. Je suis satisfait du rendu de ce projet. Et j'ai reçu les remerciement du client qui était ravi. 
 
 
