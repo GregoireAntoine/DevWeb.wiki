@@ -1,6 +1,8 @@
 |Titre|Product Backlog Item|Utilisateur|
 |-----|-----|-----|
-|Authentification du client|En tant que utilisateur, je souhaite me connecter à mon compte afin de pouvoir commander des produits et consulter les informations de mon compte.|Utilisateur|
+|Authentifier l'utilisateur|En tant que utilisateur enregistré
+je souhaite me connecter à mon compte
+afin de pouvoir commander des produits et consulter les informations de mon compte.|Utilisateur|
 |Consultation du compte|En tant que utilisateur enregistré, je souhaite consulter mon compte afin de pouvoir consulter son compte et ses commandes passées.|Utilisateur enregistré|
 |Ajout d'un produit| En tant qu'administrateur je souhaite ajouter un produit afin qu'il soit disponible à la vente en ligne.|administrateur|
 |Voir l'ensemble des produits|En tant qu'administrateur je souhaite voir l'ensemble de mes produits afin de coir ce qui est disponible dans mon catalogue|administrateur|
