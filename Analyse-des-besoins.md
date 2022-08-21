@@ -51,25 +51,32 @@ Le client désir avoir ce système en place dès la rentrée scolaire 2022-2023
 
 1. Présentation des principes de conception UI/UX 
 
-Pour la partie UI, premièrement, pour éviter à l'utilisateur de rentrer des informations incorrectes ( pas au bon format pour les dates, inexistantes dans la base de données,...), nous avons décidé d'utiliser un maximum de bouton qui doivent être clair quant à leur utilité. Mais aussi d'utiliser des outils fournit par le cadre de travail Angular pour la récupération de certaines données tel que les dates par exemple. 
+Afin de créer une expérience utilisateur qui répond aux besoins des utilisateurs, nous avons créer le site web en vérifiant/validant 6 étapes clés. Le but étant d'avoir une conception orienté utilisateur.
 
-Le site sera d'abord constitué d'une page d'acceuil reprenant les informations globales de la boulangerie, les horaires, l'adresse, des textes accrocheurs et quelques images. 
-
-Nous avons essayé de penser le site de la façon la plus intuitive possible. Le site est structuré en page ne contenant que peu d'informations. Les entrées que l'utilisateur peut faire sur chacune de ces pages sont réduites au strict minimum. Nous avons aussi penser le site de façon à ce qu'il respecte la procédure de commande par téléphone de la boulangerie : 
-
-1. Il réfléchit à l'ensemble des articles que la boulangerie propose.
-2. Il choisit et garde en mémoire (ici dans un panier) les articles qu'il souhaite.
-3. Il choisit la date à laquelle la commande doit être prête.
-4. Il vérifie que ça commande est correct et complète.
-5. Il la valide et reçoit confirmation que ça commande a bien été prise en compte.
-
-Toutes ces étapes mis à part la 1 et 2 sont à chaque fois des pages distinctes. Ce qui permet à l'utilisateur de ne devoir faire qu'une chose à la fois. Aussi le site est construit de façon à ce que le client ne puisse pas passer à l'étape 3 si l'étape 2 n'est pas effectué ( panier vide ). De même pour toute les autres étapes. Pour pouvoir avoir accès à une page d'une étape de commande toute les autres étapes doivent avoir été effectuées.
-
-Nous avons choisi de mettre en place un système de fil d'Ariane afin que l'utilisateur sache à qu'elle étape de la commande il se trouve. 
-
-Evidemment notre site reprends les standards des sites de e-commerces comparable d'un point de vue visuel. Ces standard sont surtout dans le placement des boutons présent sur chacun de ces sites, le tableau correspondant au panier, la barre de navigation. les boutons de validations seront toujours à droite et ceux de non validation à gauche. Les boutons de suppression seront de couleur rouge. Les totaux seront en gras. le bouton d'accès à la page de connection sera à droite sur la barre de navigation. Les bouton de navigation vers autres page seront sur la gauche de la barre de navigation. Le nom de la boulangerie sera le premier bouton à gauche de la barre de navigation et dirigera l'utilisateur vers la page d'acceuil. Le panier sera sur la droite des boutons de navigations de la barre de navigation 
-
-Avec notre client nous avons décider d'opté pour un design simple, clair et sobre. que nous expliquons dans la partie design située ci-dessous. 
+* Facilité d'accès
+> * Appellation : Chaque bouton et chaque page ont étés appelés de façon claire et précise par rapport à ce qu'ils font ou traitent
+> * 
+> * 
+* Accessibilité
+> * Compatibilité avec tous les navigateurs : nous sommes assuré d'utiliser des technologies qui supporter par les navigateurs principaux tels que ( Google chrome, Safari, Mozilla Firefox, Opéra, Microsoft Edge )
+> * Temps de réponse :  nous avons fait en sorte que le temps de réponse des différents éléments du site web soit le plus petit possible.
+> * 
+* Attractivité
+> * Palette de couleur et contraste : Nous avons utilisé la couleur de la boulangerie ( bleu clair ) en contraste avec beaucoup de blanc. Afin de faire ressortir les éléments importants de chaque pages du reste des éléments moins importants.
+> * Elements graphiques : nous avons utilisez des éléments comme fontawesome ce qui nous permet d'intégrer des icônes qui sont très répendue et connue de beaucoup de gens. Cela nous permet d'être sur que les gens comprennent l'utilité des éléments présentant ces icônes au premier coup d'oeil.
+> * Typographie :  Nous avons utiliser une typographie simple et que tout les navigateurs savent affiché.
+* Ergonomie
+> * 
+> *
+> *
+* Crédibilité
+> * 
+> *
+> *
+* Pertinence
+> * 
+> *
+> *
 
 2. Design 
 
