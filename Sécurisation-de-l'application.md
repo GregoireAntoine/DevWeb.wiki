@@ -6,7 +6,7 @@
 Code s'est 
 
 **Confidentialité**
-Le code est réservé au développeurs
+Le code est réservé au développeurs et Authentification JWT
 
 **Intégrité :** 
 consiste à garantir que seuls les logiciels autorisés s’exécuteront dans le système. Les logiciels non autorisés présentent différents risques pour les entreprises 
