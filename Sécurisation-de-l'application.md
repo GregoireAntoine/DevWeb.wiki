@@ -34,9 +34,15 @@ Serveur
 - [ ] Intégrité:
     - [ ] Pénétration du système
     - [ ] Accès non autorisé
-- [ ] Confidientailité
+- [ ] Confidentialité
     - [ ] Interception des données
 
+
+code 
+
+- SQL Injection
+        - Cross Site Scripting
+        - Cross site request forgery
 ## Contre-mesures
 - Disponibilité:
     >- OVH met en place un système de mitigation du trafic si une attaque DDOS intervient
@@ -51,6 +57,7 @@ Serveur
      >- La confidentialité des échanges
      >- l’authentification du serveur
      >- L’intégrité des échanges
+
 
 # Validation de la sécurité
 
