@@ -1,23 +1,23 @@
 # Description générale du projet
 
-1. Contexte
+## 1. Contexte
 
 Le boulanger commence à perdre trop de temps à prendre les nombreuses commandes passées par téléphone et souhaite se décharger de cette masse de travail grâce à un site web sur lequel les clients pourraient commander.
 
-2. Présentation du client et de son domaine d'activité
+## 2. Présentation du client et de son domaine d'activité
 
 Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à la vente du pain blanc, pain gris, baguette blanche, baguette grise, et quelques viennoiseries. Les clients peuvent soit se rendre dans la boulangerie et y acheter directement les produits qu'ils veulent, soit passer leur commande par téléphone pour ensuite se rendre en boutique, payer et récupérer leur commande. 
 
-3. Description du besoin
+## 3. Description du besoin
 
-Besoin fonctionnelles
+#### Besoin fonctionnelles
 
-Processus
+**Processus**
 - La validation de la commande doit envoyer une notification au boulanger
 - Le client reçoit automatiquement un mail de confirmation de la commande quand il a commandé 
 - Le boulanger reçoit un mail quand un client remplit le formulaire de contact
 
-Actions de saisie, de modification ou de suppression:
+**Actions de saisie, de modification ou de suppression:**
 - Le client peut ajouter un article à son panier
 - Le client peut modifier la quantité d’article dans son panier
 - Le client peut supprimer un produit dans son panier
@@ -26,47 +26,47 @@ Actions de saisie, de modification ou de suppression:
 - Le boulanger peut ajouter, modifier ou supprimer un produit
 - Le boulanger peut ajouter ou supprimer un utilisateur 
 
-Authentification et inscription
+**Authentification et inscription**
 - Le client doit entrer un nom d’utilisateur et un mot de passe pour se connecter
 - Le client doit être authentifié pour pouvoir commander
 
-Respect des obligations légales
+**Respect des obligations légales**
 - L’utilisateur doit donner son consentement avant la collecte des données
 - L’utilisateur est informé de la collecte des cookies
 - L’utilisateur est informé sur la nature des données collectées et sa finalité
 - L’utilisateur peut demander la suppression de son compte
 
-Besoin non-fonctionnelles
+#### Besoin non-fonctionnelles
 
-Facilité d’utilisation 
+**Facilité d’utilisation **
 
 - L’ensemble des pages doit être accessible en moins de 3 clics
 - La commande doit pouvoir s’effectuer en moins de 5 clics
 
-Portabilité du système
+**Portabilité du système**
 
 - Le site web doit être accessible aussi bien sur ordinateur que sur tablette et téléphone
 
-Maintenabilité du système
+**Maintenabilité du système**
 
 - Le site web doit pouvoir gérer les erreurs et permettre au gestionnaire de faire les interventions nécessaires pour réparer celui-ci
 
 
-4. Objectif / valeur ajoutée du projet pour le client
+## 4. Objectif / valeur ajoutée du projet pour le client
 
 Grâce au site web développé, le boulanger pourra se consacrer à son coeur de métier, la cuisine et la préparation de ses produits. Les notifications reçues directement sur son téléphone lui permettant de continuellement travailler à flux tendu. Cela lui donnera donc un gain de temps important.
 
-5. Contraintes
+## 5. Contraintes
 
-Contrainte de temps
+**Contrainte de temps**
 
 Le projet doit être disponible pour la rentrée académique 2022. 
 
-Contrainte de coût
+**Contrainte de coût**
 
 Le projet est estimé à 60 jours de travaille par personne.
 
-Contrainte de portée
+**Contrainte de portée**
 Le projet est définit par différentes fonctionnalités tels que 
 - la présentation de produit
 - Le tri des produits par catégorie
@@ -84,11 +84,11 @@ Le projet est définit par différentes fonctionnalités tels que
 - La page contenant les conditions générales de ventes.  
 
 # Contacts avec le client
-1.Organisation des interactions
+## 1.Organisation des interactions
 Nous avons proposé au client d’adapter une méthodologie de projet AGILE. De cette manière, nous pouvons voir le client plus souvent et vérifier avec lui que cela correspond à ses attentes. 
 De plus, le client était rassuré de savoir que son projet avançait et ravi de voir l’évolution et la valeur ajoutée à chaque fin de sprint.
 
-2.Compte-rendu des contacts avec le client
+## 2.Compte-rendu des contacts avec le client
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
@@ -106,83 +106,83 @@ De plus, le client était rassuré de savoir que son projet avançait et ravi de
 
 # Conception de l'UI
 
-1. Présentation des principes de conception UI/UX 
+## 1. Présentation des principes de conception UI/UX 
 
 Afin de créer une expérience utilisateur qui répond aux besoins des utilisateurs, nous avons créer le site web en vérifiant/validant 6 étapes clés. Le but étant d'avoir une conception orienté utilisateur.
 
-* Facilité d'accès
+* **Facilité d'accès**
 > * Appellation : Chaque bouton et chaque page ont étés appelés de façon claire et précise par rapport à ce qu'ils font ou traitent
 > * Taille des éléments : Chaque éléments à une taille suffisante pour que l'utilisateur n'est pas besoin de s'y reprendre à 5 fois pour cliquer dessus.
 > * Le site est facilement lisible : La taille de police utilisée n'est pas trop petite afin de permettre aux personne âgées de pouvoir consulter le site dans problème.
-* Accessibilité
+* **Accessibilité**
 > * Compatibilité avec tous les navigateurs : nous sommes assuré d'utiliser des technologies qui supporter par les navigateurs principaux tels que ( Google chrome, Safari, Mozilla Firefox, Opéra, Microsoft Edge )
 > * Temps de réponse :  nous avons fait en sorte que le temps de réponse des différents éléments du site web soit le plus petit possible.
 > * Facilité à comprendre le contenu et à se l’approprier : cela permet aux utilisateurs de ne pas être perdu sur le site et de toujours savoir où trouver l'information recherchée. 
 
-* Attractivité
+* **Attractivité**
 > * Palette de couleur et contraste : Nous avons utilisé la couleur de la boulangerie ( bleu clair ) en contraste avec beaucoup de blanc. Afin de faire ressortir les éléments importants de chaque pages du reste des éléments moins importants.
 > * Elements graphiques : nous avons utilisez des éléments comme fontawesome ce qui nous permet d'intégrer des icônes qui sont très répendue et connue de beaucoup de gens. Cela nous permet d'être sur que les gens comprennent l'utilité des éléments présentant ces icônes au premier coup d'oeil.
 > * Typographie :  Nous avons utiliser une typographie simple et que tout les navigateurs savent affiché.
 
-* Ergonomie
+* **Ergonomie**
 > * Navigation : La navigation se fait via la barre de navigation qui est présente sur chaque page du site web. 
 > * Structure : La structure à été pensé comme les grand sites de vente en ligne tels que amazon, rakuten,etc. Repsecter la structure identique à chacun d'eux permet de ne pas perdre l'utilisateur dans l'utilisation du site web.
 > * Cohérence : je me suis basé sur un framework bootstrap et donc ce framework apporte de l'homogényté et de la cohérence de part le faite qu'il nous permet d'utiliser les mêmes composants à différents endroits du site.
 
-* Crédibilité
+* **Crédibilité**
 > * Conformité : Le site présente une page de condition de vente obligatoire pour cette catégorie de site.
 > * Contenu vérifiable : Les différentes informations sur la boulangerie que contient la page home sont vérifiable sur internet que ce soit l'horaire ou l'adresse.
 > * Choix approprier pour atteindre les objectifs : Chaque éléments dont l'utilisateur aura besoin pour réaliser une action sera au format le plus adapté afin que celui-ci sache tout de suite comment s'y prendre.
 
-* Pertinence
+* **Pertinence**
 > * Fonctionnalité attendue : Les fonctionnalités de base de tout site de e-commerce tels que le compte utilisateur, voir les produits, commander, consulter ces commandes.  
 > * Tests d’utilisation : J'ai laissé les membres de ma familles naviguer sur le site afin d'avoir un retour sur ce qui était bien et ce qui était à changé pour une utilisation plus simple.
 > * Originalité : Afin que le site présente un intérêt au yeux du client et ne soit pas exactement comme tous les autres sites de e-commerce, j'ai fait en sorte de personnalisé ce qui pouvait l'être afin de différentier mon site de celui des concurrents.
 
-2. Design 
+## 2. Design 
 
-1. Menu de navigation 
+1. **Menu de navigation **
 
 Barre de menu traditionnel horizontal. Celle-ci doit avoir un menu burger lorsque le site est ouvert sur un petit appareil style smartphone. Ce genre de menu est simple et compréhensible par l'utilisateur. 
  
-2. Le contenu
+2. **Le contenu**
 
 Contenu éditorial se veut conçu sur les mêmes bases que le restes des autres sites d'e-commerces
 
-3. formulaire
+3. **formulaire**
  Les formulaires sont toujours de la même structure si ce n'est le nombre d'entrée qui diffèrent et leurs type.
 
-4. Processus de commande
+4. **Processus de commande**
 
 Pour le processus de commande j'ai implémenté un fil d'ariane permettant à l'utilisateur de voir toutes les étapes de commandes et où il en est dans ces étapes. 
 
 
 ***
 
-Page de connexion
+**Page de connexion**
 ![page de connexion](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
 
-Page d'enregistrement
+**Page d'enregistrement**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/register%20page.PNG)
 
-Page de vérification de commande
+**Page de vérification de commande**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/Checkout.PNG)
 
-Page d'entré de la date de récupération
+**Page d'entré de la date de récupération**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/dateorder.PNG)
 
-Page affichant les produits à l'utilisateur
+**Page affichant les produits à l'utilisateur**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
 
-Page permettant l'envoie d'un message au boulanger
+**Page permettant l'envoie d'un message au boulanger**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/message%20boulanger.PNG)
 
-Page affichant le panier 
+**Page affichant le panier **
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/panier.PNG)
 
