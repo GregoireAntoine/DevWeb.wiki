@@ -84,8 +84,9 @@ Afin de créer une expérience utilisateur qui répond aux besoins des utilisate
 
 2. Design 
 
-Simple de par ça présentation qui ne présente pas de pages contenant des dizaines voir centaines d'éléments distincts. Clair de par sa mise page. Les informations importe se trouvent au début de la page directement sous les yeux du client. Ainsi il ne doit pas chercher après diverses informations qu'il souhaiterait. Un design sobre sans l'utilisation de couleurs flashy et de forme extravagante permet à un site de ne pas vieillir trop vite du point de vue du design.
+1. Menu de navigation 
 
+Barre de menu traditionnel horizontal. Celle-ci doit avoir un menu burger lorsque le site est ouvert sur un petit appareil style smartphone. Ce genre de menu est simple et compréhensible par l'utilisateur. 
 Page de connexion 
 
 ![page de connexion](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
