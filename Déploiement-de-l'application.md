@@ -31,6 +31,7 @@ Dans une approche Big Bang, le service est déployé pour l’ensemble des utili
 Le code est déployé / mis à jour quand une nouvelle fonctionnalité du site web à été programmé et testée.
 
 ### Etapes du déploiement d'une nouvelle fonctionnalité. : 
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/sch%C3%A9ma%20deploiement.PNG)
 1. Développement
 2. Teste
 3. Déploiement
