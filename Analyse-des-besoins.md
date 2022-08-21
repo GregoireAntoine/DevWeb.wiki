@@ -77,3 +77,23 @@ Simple de par ça présentation qui ne présente pas de pages contenant des diza
 
 Page de connexion 
 ![page de connexion](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
+
+Page d'enregistrement
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/register%20page.PNG)
+
+Page de vérification de commande
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/Checkout.PNG)
+
+Page d'entré de la date de récupération
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/dateorder.PNG)
+
+Page affichant les produits à l'utilisateur
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
+
+Page permettant l'envoie d'un message au boulanger
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/message%20boulanger.PNG)
+
+Page affichant le panier 
+
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/panier.PNG)
+
