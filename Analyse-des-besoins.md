@@ -147,13 +147,18 @@ Barre de menu traditionnel horizontal. Celle-ci doit avoir un menu burger lorsqu
  
 2. Le contenu
 
-contenu éditorial se veut conçu sur les mêmes bases que le restes des autres sites d'e-commerces
+Contenu éditorial se veut conçu sur les mêmes bases que le restes des autres sites d'e-commerces
 
 3. formulaire
+ Les formulaires sont toujours de la même structure si ce n'est le nombre d'entrée qui diffèrent et leurs type.
 
+4. Processus de commande
 
-4. processus de commande
 Pour le processus de commande j'ai implémenté un fil d'ariane permettant à l'utilisateur de voir toutes les étapes de commandes et où il en est dans ces étapes. 
+
+
+***
+
 Page de connexion
 ![page de connexion](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
 
