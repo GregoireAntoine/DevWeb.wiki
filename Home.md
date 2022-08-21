@@ -27,7 +27,7 @@ La boulangerie Dorattio a exprimé le besoin d’avoir un site web de réservati
         * Langage : Typescript
 * Base de données : 
     * Postgresql
-        * Version: 
+        * Version: 14
         * Langage: SQL
 
 ## Site du projet
