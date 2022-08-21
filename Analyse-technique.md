@@ -89,13 +89,20 @@ View correspond au fonction utilisé. Utilise des fichier en python.
 Templates correspond au fichier html qui permettrons l'affichage des données à l'écran par le biais de fichiers html.
 
 – apps.py: déclare la classe boulangerie (sous-classe de django.apps.AppConfig) qui représente l'application Rest CRUD Apis et sa configuration.
+
 – settings.py: contient les paramètres de notre projet Django : moteur de base de données, liste INSTALLED_APPS avec le framework Django REST, application de didacticiels, CORS et MIDDLEWARE.
+
 – models.py: définit la classe de modèle de données boulangerie (sous-classe de django.db.models.Model).
+
 – migrations/0001_initial.py: est créé lorsque nous effectuons des migrations pour le modèle de données et sera utilisé pour générer une table/collection de base de données.
+
 – serializers.py: gère la sérialisation et la désérialisation avec la classe TutorialSerializer (sous-classe de rest_framework.serializers.ModelSerializer).
+
 – views.py: contains functions to process HTTP requests and produce HTTP responses (using TutorialSerializer).
+
 – urls.py: contient des fonctions pour traiter les requêtes HTTP et produire des réponses HTTP (à l'aide de TutorialSerializer).
-– urls.py: a également des modèles d'URL qui incluent tutorials.urls, ce sont les configurations d'URL racine.
+
+
 
 
 
