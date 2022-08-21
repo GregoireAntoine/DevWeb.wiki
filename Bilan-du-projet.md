@@ -39,7 +39,9 @@ Le gestionnaire de tâches a été difficile à prendre en main au début mais u
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
-Ce projet à demandé énormément de temps pour sa réalisation. Avec les 222h de travail pur qu'il a demandé nous sommes satisfait du résultat obtenu même si il reste encore des points à parfaire. Malheureusement le temps n'étant pas infini, nous pouvons quand même être fier du résultat obtenu.
+Ce projet à demandé énormément de temps pour sa réalisation. Avec les 222h, au départ nous avions tablé sur 60h de travail par personne, qu'il a demandé nous sommes satisfait du résultat obtenu même si il reste encore des points à parfaire. Malheureusement le temps n'étant pas infini, nous pouvons quand même être fier du résultat obtenu. 
+
+Tout le monde n'a pas eu la même quantité d'heure de travail comme peut en attester le tableau reprenant les heures de chaque membres ci-dessus.
 
 
 # Bilans individuels
