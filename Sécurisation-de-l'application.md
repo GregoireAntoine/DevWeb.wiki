@@ -3,47 +3,58 @@
 ## Biens à protéger 
 ### Le code
 **Disponibilité :**
-Code s'est 
+-  Seules les personnes autorisées doivent y avoir accès
 
 **Confidentialité**
-Le code est réservé au développeurs et Authentification JWT
+- Le code est réservé au développeurs et Authentification JWT
+- Les ressources ne sont pas modifiées de manière frauduleuse.
 
 **Intégrité :** 
-consiste à garantir que seuls les logiciels autorisés s’exécuteront dans le système. Les logiciels non autorisés présentent différents risques pour les entreprises 
+- consiste à garantir que seuls les logiciels autorisés s’exécuteront dans le système. Les logiciels non autorisés présentent différents risques pour les entreprises 
 
-- ### Pour la DB : 
-
-**Disponibilité :**
+ ### Pour la DB  
+**Disponibilité**
+- Seules les personnes authentifié et qui sont autorisées doivent y avoir accès.
 
 **Confidentialité**
+- Les ressources ne sont pas modifiées de manière frauduleuse.
 
-**Intégrité :** 
+**Intégrité**  
+- La fiabilité et à la crédibilité des données de la base de donnée.
 
-- ### Pour le serveur : 
+ ### Pour le serveur  
+
 Il faut vérifier que le serveur soit toujours 
-- **Disponible**
-- **Accessible uniquement sous authentification**
-- **Communication entre les applications ne puissent être lues**
+- Disponible
+- Accessible uniquement sous authentification
+- Communication entre les applications ne puissent être lues
 
 ## Risques
-Serveur
+### Serveur
 
-- [ ] Disponibilité: 
-    - [ ] Attaque par déni de service (DDOS)
-    - [ ] Crash du système
-- [ ] Intégrité:
-    - [ ] Pénétration du système
-    - [ ] Accès non autorisé
-- [ ] Confidentialité
-    - [ ] Interception des données
+- Disponibilité: 
+    > - Attaque par déni de service (DDOS)
+    > - Crash du système
+- Intégrité:
+    > - Pénétration du système
+    > - Accès non autorisé
+- Confidentialité
+    > - Interception des données
 
 
-code 
+### code 
 
-- SQL Injection
-        - Cross Site Scripting
-        - Cross site request forgery
+- SQL Injection 
+- Cross Site Scripting
+- Cross site request forgery
+
+### données : 
+- Données inaccessibles
+- Données corrompues
+- Données volées
+
 ## Contre-mesures
+### serveur
 - Disponibilité:
     >- OVH met en place un système de mitigation du trafic si une attaque DDOS intervient
      >- Mise en place d’un serveur annexe qui permet de prendre le relais
@@ -58,10 +69,21 @@ code
      >- l’authentification du serveur
      >- L’intégrité des échanges
 
+### donnée
+- Accès sécurisé à la db
+- Collecte minimale de données
+- Backup
+
+### code 
+- Valider les inputs utilisateurs.
+- Echappement de caractère spéciaux.
+- Compte utilisateurs SQL à accès limité.
+- utiliser un framework qui évite les failles xss
+
 
 # Validation de la sécurité
 
-Nous avons fait tester la sécurité de notre site web à un outil en ligne le testant sous tout les angles. La note maximale est A+. Nous avons reçu un A ce qui est acceptable. [note reçue](https://www.ssllabs.com/ssltest/analyze.html?d=www.boulangerie.domaineprojetadmin.ovh&latest)
+Afin de tester notre site, nous avons demandé à des amis à nous d'essayer de s'introduire dans notre base de donnée. 
 
 # Cadre légal
 
