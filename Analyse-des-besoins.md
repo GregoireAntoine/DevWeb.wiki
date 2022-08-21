@@ -10,26 +10,83 @@ Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à
 
 3. Description du besoin
 
-Le client souhaite réduire la perte de temps générée par la réception des commandes par téléphone. Il souhaite donc avoir un site web sur lequel sera repris la totalité des articles proposés à la vente dans sa boulangerie. Il souhaite que les clients puissent sélectionner les articles qu'ils veulent commander et spécifier la date à laquelle ils désirent réceptionner leur commande. Cette date sera contrainte au jours d'ouverture de la boulangerie ainsi qu'à un délai de réception de commande de 1j. Ce qui donne réception minimum 1j après le jour de commande et pas de réception le mardi. 
+Besoin fonctionnelles
 
-Le boulanger souhaite avoir accès à un tableau reprenant les commandes avec les produits et dates de chacune d'elles
+Processus
+- La validation de la commande doit envoyer une notification au boulanger
+- Le client reçoit automatiquement un mail de confirmation de la commande quand il a commandé 
+- Le boulanger reçoit un mail quand un client remplit le formulaire de contact
+
+Actions de saisie, de modification ou de suppression:
+- Le client peut ajouter un article à son panier
+- Le client peut modifier la quantité d’article dans son panier
+- Le client peut supprimer un produit dans son panier
+- Le client peut supprimer tout son panier
+- Le client peut encoder une date de réception de la commande
+- Le boulanger peut ajouter, modifier ou supprimer un produit
+- Le boulanger peut ajouter ou supprimer un utilisateur 
+
+Authentification et inscription
+- Le client doit entrer un nom d’utilisateur et un mot de passe pour se connecter
+- Le client doit être authentifié pour pouvoir commander
+
+Respect des obligations légales
+- L’utilisateur doit donner son consentement avant la collecte des données
+- L’utilisateur est informé de la collecte des cookies
+- L’utilisateur est informé sur la nature des données collectées et sa finalité
+- L’utilisateur peut demander la suppression de son compte
+
+Besoin non-fonctionnelles
+
+Facilité d’utilisation 
+
+- L’ensemble des pages doit être accessible en moins de 3 clics
+- La commande doit pouvoir s’effectuer en moins de 5 clics
+
+Portabilité du système
+
+- Le site web doit être accessible aussi bien sur ordinateur que sur tablette et téléphone
+
+Maintenabilité du système
+
+- Le site web doit pouvoir gérer les erreurs et permettre au gestionnaire de faire les interventions nécessaires pour réparer celui-ci
+
 
 4. Objectif / valeur ajoutée du projet pour le client
 
-L'objectif de ce projet est de permettre au boulanger de se consacrer pleinement au métier d'artisan boulanger et de ne plus passer son temps au téléphone à répondre aux clients qui veulent passer commande.
+Grâce au site web développé, le boulanger pourra se consacrer à son coeur de métier, la cuisine et la préparation de ses produits. Les notifications reçues directement sur son téléphone lui permettant de continuellement travailler à flux tendu. Cela lui donnera donc un gain de temps important.
 
 5. Contraintes
 
-Le client désir avoir ce système en place dès la rentrée scolaire 2022-2023
+Contrainte de temps
+
+Le projet doit être disponible pour la rentrée académique 2022. 
+
+Contrainte de coût
+
+Le projet est estimé à 60 jours de travaille par personne.
+
+Contrainte de portée
+Le projet est définit par différentes fonctionnalités tels que 
+- la présentation de produit
+- Le tri des produits par catégorie
+- la commande l'envoie de message au boulanger
+- la connexion à un compte utilisateur
+- la création de compte utilisateur
+- le choix de la date de commande 
+- la présentation des 3 produits les plus vendus
+- la page d'acceuil reprenant les informations global de la boulangerie
+- la barre de navigation
+- le panier
+- l'envoi de mail de confirmation au client et au boulanger 
+- La mise en place de Django admin
+- La modification du panier.
+- La page contenant les conditions générales de ventes.  
 
 # Contacts avec le client
 1.Organisation des interactions
- Un seul élève est dans charge des interactions avec le client celle-ci s'effectue chaque dimanche des mois de juillet et août. Lors de ces rencontres, l'étudiant en charge se présente chez le boulanger et passe 1h avec lui afin de faire le point sur : 
-
-- ce qui a été réalisé
-- ce qu'il faut modifier dans ce qui a été réalisé
-- ce qui va être fait 
-- ce qu'il faut modifié sur ce qu'il va être fait
+Nous avons proposé au client d’adapter une méthodologie de projet AGILE. De cette manière, nous pouvons voir le client plus souvent et vérifier avec lui que cela correspond à ses attentes. 
+De plus, le client était rassuré de savoir que son projet avançait et ravi de voir l’évolution et la valeur ajoutée à chaque fin de sprint.
 
 2.Compte-rendu des contacts avec le client
 
@@ -55,8 +112,8 @@ Afin de créer une expérience utilisateur qui répond aux besoins des utilisate
 
 * Facilité d'accès
 > * Appellation : Chaque bouton et chaque page ont étés appelés de façon claire et précise par rapport à ce qu'ils font ou traitent
-> *  
-> * 
+> * Taille des éléments : Chaque éléments à une taille suffisante pour que l'utilisateur n'est pas besoin de s'y reprendre à 5 fois pour cliquer dessus.
+> * Le site est facilement lisible : La taille de police utilisée n'est pas trop petite afin de permettre aux personne âgées de pouvoir consulter le site dans problème.
 * Accessibilité
 > * Compatibilité avec tous les navigateurs : nous sommes assuré d'utiliser des technologies qui supporter par les navigateurs principaux tels que ( Google chrome, Safari, Mozilla Firefox, Opéra, Microsoft Edge )
 > * Temps de réponse :  nous avons fait en sorte que le temps de réponse des différents éléments du site web soit le plus petit possible.
@@ -78,7 +135,7 @@ Afin de créer une expérience utilisateur qui répond aux besoins des utilisate
 > * Choix approprier pour atteindre les objectifs : Chaque éléments dont l'utilisateur aura besoin pour réaliser une action sera au format le plus adapté afin que celui-ci sache tout de suite comment s'y prendre.
 
 * Pertinence
-> * 
+> * Fonctionnalité attendue : Les fonctionnalités de base de tout site de e-commerce tels que le compte utilisateur, voir les produits, commander, consulter ces commandes.  
 > *
 > *
 
