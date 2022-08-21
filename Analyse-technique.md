@@ -135,7 +135,7 @@ Lorsqu'une requête est envoyé en backend,
 
 [Lien vers la liste des endpoints documentés](https://github.com/GregoireAntoine/DevWeb/wiki/Documentation-de-l'API)
 
-# Base de données : Postegresql
+# Base de données : Postgresql
 
 ### 1. Justification du choix 
 Nous avons choisi Postgresql. 
