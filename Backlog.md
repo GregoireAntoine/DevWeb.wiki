@@ -793,18 +793,18 @@ US-20
 US-21
 
 ### Description
-**En tant que** administrateur  <br>
+**En tant que** utilisateur non enregistré,<br>
 **je souhaite** avoir une page de conditions générale de vente <br>
-**afin** d'être en ordre avec la loi.
+**afin** d'être informer des règles suivies par le site web.
 
 #### Maquettes
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/cdv.PNG)
 ### Critère d'acceptation : 
 
-#### Scénario 1 : le site fonctionne
-**Etant donné** le site fonctionne,   <br>
-**Quand** je clique sur le CDV <br>
-**Alors** Je suis redirigé vers la page de conditions générales de vente .<br>
+#### Scénario 1 : l'utilisateur non enregistré se rend sur la page des conditions générales de ventes
+**Etant donné** que l'utilisateur est non authentifier   <br>
+**Quand** il clique sur le bouton CDV<br>
+**Alors** il est redirigé vers la page de conditions générales de vente .<br>
 
 
 
@@ -830,7 +830,7 @@ US-21
 US-23
 
 ### Description
-**En tant que** utilisateur non authentifié  <br>
+**En tant que** utilisateur non enregistré<br>
 **je souhaite** avoir les informations générales de la boulangerie ( horaire, adresse,...) <br>
 **afin** d'être le plus renseigné sur la boulangerie.
 
@@ -838,10 +838,11 @@ US-23
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : je suis sur la page d'acceuil
-**Etant donné** que je suis sur la page d'acceuil,   <br>
-**Quand** je navigue sur cette page<br>
-**Alors** je vois les informations générales de la boulangerie.<br>
+#### Scénario 1 : l'utilisateur non enregistré se rend sur la page d'acceuil
+**Etant donné** que l'utilisateur n'est pas authentifié,   <br>
+**Quand** il clique sur le bouton doratiotto<br>
+**Alors** il arrive sur la page d'acceuil<br>
+**et** y trouve toutes les infromations à propos de la boulangerie.
 
 
 
@@ -857,50 +858,17 @@ US-23
 10 points
 
 ### Découpe en tâches
+* Mettre en place la page d'acceuil
 * Mettre en place la section d'informations générales.
 
 
-## Meilleurs ventes
-### Numéro de l'US
-US-23
 
-### Description
-**En tant que** utilisateur authentifié  <br>
-**je souhaite** être informé des meilleurs ventes. <br>
-**afin** d'être aidé dans mon choix.
-
-#### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/meilleur%20vente%20connect%C3%A9.PNG)
-### Critère d'acceptation : 
-
-#### Scénario 1 : je vois un produit qui m'intéresse
-**Etant donné** je vois un produit qui m'intéresse,   <br>
-**Quand** je clique sur ajouter au panier <br>
-**Alors** je vois que mon panier contient un produit en plus.<br>
-
-
-
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-10 points
-
-### Découpe en tâches
-* Mettre en place la section des meilleurs ventes
-
-
-## Meilleurs ventes
+## Visualiser les meilleurs ventes
 ### Numéro de l'US
 US-24
 
 ### Description
-**En tant que** utilisateur non authentifié  <br>
+**En tant que** utilisateur non enregistré <br>
 **je souhaite** être informé des meilleurs ventes. <br>
 **afin** d'être aidé dans mon choix.
 
@@ -908,10 +876,10 @@ US-24
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/meilleurs%20ventes.PNG)
 ### Critère d'acceptation : 
 
-#### Scénario 1 : Affichage des meilleures ventes
-**Etant donné** que le site web garde l'historique des ventes,   <br>
-**Quand** je vois la section des meilleurs ventes<br>
-**Alors** je vois les produits les plus vendus. <br>
+#### Scénario 1 : l'utilisateur non enregistré voit les meilleures ventes
+**Etant donné** l'utilisateur n'est pas authentifier,   <br>
+**Quand** il se trouve sur la page d'acceuil<br>
+**Alors** il voit les produits les plus vendus. <br>
 
 
 
@@ -927,4 +895,5 @@ US-24
 10 points
 
 ### Découpe en tâches
+* Créer la page d'acceuil
 * Mettre la section des meilleures ventes
