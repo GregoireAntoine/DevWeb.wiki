@@ -143,6 +143,7 @@ Nous avons choisi Postgresql.
 > * PostgreSQL possède l'ensemble le plus riche de fonctionnalités prises en charge par Django.
 
 source : https://docs.djangoproject.com/en/4.1/ref/contrib/postgres/
+source : https://www.enterprisedb.com/postgres-tutorials/why-django-so-impressive-developing-postgresql-and-python
 ### 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
@@ -179,7 +180,7 @@ Angular compte plus de 63 000 étoiles sur GitHub. 500 grandes entreprises du mo
 source : https://kinsta.com/fr/blog/angular-vs-react/#qui-utilise-angular-
 source : [source  temps_connaissances](https://www.wanadev.fr/227-react-vue-angular-quel-framework-front-choisir-en-2021/)
 
-**Architecture : **
+**Architecture :**
 Angular dispose d'une architecture MVC. Il implémente des fonctionnalités de base et optionnelles sous la forme d'un ensemble de bibliothèques TypeScript que vous importez dans vos applications. Chaque application Angular fonctionne grâce à au moins un component. C'est le component racine qui lie la hiérarchie des components au DOM.
 
 source : https://www.ambient-it.net/comment-fonctionne-angular/#:~:text=L%27architecture%20d%27Angular&text=Il%20impl%C3%A9mente%20des%20fonctionnalit%C3%A9s%20de,hi%C3%A9rarchie%20des%20components%20au%20DOM.
@@ -190,7 +191,9 @@ Construit de façon à prévenir du cross sites scripting.
 Source : https://angular.io/guide/security#trusting-safe-values
 
 
-### ## Comparaison avec React et Vue 
+### Comparaison de Angular, React et Vue 
+
+
 ### 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 Pour la partie css, nous avons utilisé bootstrap v4 qui nous permet de gagner un temps considérable. Bootstrap découpe la page sous forme de tableaux avec plein de case comme un jeu d'échec. Il suffit de donner la case dans laquelle l'élément doit se trouver sous forme de class pour le placer. 
