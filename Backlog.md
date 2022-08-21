@@ -849,3 +849,41 @@ US-21
 * Mettre en place la page de conditions générale de vente
 
 
+***
+
+## Date de réception commande
+### Numéro de l'US
+US-22
+
+### Description
+**En tant que** utilisateur authentifié  <br>
+**je souhaite** pouvoir choisir la date de réception de ma commande dans les date proposée par la boulangerie <br>
+**afin** de la prévoir à un moment qui m'arrange.
+
+#### Maquettes
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/cdv.PNG)
+### Critère d'acceptation : 
+
+#### Scénario 1 : Je choisi une date valide
+**Etant donné** que j'ai choisi une date valide,   <br>
+**Quand** je clique sur suivant <br>
+**Alors** Je suis redirigé vers la page de vérifications de ma commande .<br>
+
+#### Scénario 2 : Je choisi une date non valide
+**Etant donné** que j'ai choisi une date non valide,   <br>
+**Quand** je clique sur suivant <br>
+**Alors** Je vois apparaitre une alerte me demandant de choisir une date valide .<br>
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+10 points
+
+### Découpe en tâches
+* Mettre en place la page de choix de date
