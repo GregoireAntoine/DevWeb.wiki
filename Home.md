@@ -69,12 +69,33 @@ Avec l’équipe, nous avons défini le workflow suivant pour versionner notre c
 - Il modifie l'état de l'issue en done. 
 
 ## Gestionnaire de tâches
-Nous avons comme demandé utilisé Github projects.
-Nous avons découper les tâches par US. 1 US = Une carte à attribuer à quelqu'un. Chaque carte se trouvaient dans la colonne to do. Chaque élève se l'attribue et la déplace dans la colonne in progress lorsqu'il travaille dessus. Une fois l'US finie et commit, l'élève déplace la carte dans la colonne done. 
+GITHUB PROJECTS a été utilisé pour gérer les différentes tâches de notre projet.
 
-Au début du projet nous nous sommes distribué les US de façon équitable. L'objectif était de réaliser une US par personne par semaine comme indiqué dans la méthode Agile pour présenter chaque semaine l'avancement du site au client. Cependant en début de projet, l'implication de certains membres du groupe étant plus faible, une redistribution des US à été effectuée. 
+Avant de pouvoir organiser nos tâches dans le gestionnaire, nous avons d’abord réaliser le product backlog.
+
+Pour ce faire, nous avons:
+- Rencontrer le client pour entendre ses besoins
+- Réaliser les users stories
+- Prioriser les users stories avec le client 
+- Découper ses users stories en tâches
+
+Suite à cela, nous avons décider de réaliser des sprints de 7 jours dans lequel nous avons :
+- Ajouter une série de tâches issues des users stories prioritaires
+- Défini ensemble l’assignation des tâches
+
+Deux consignes avaient acceptés par le groupe:
+
+ - Lorsqu’un développement était problématique ou compliquée, il a été demandé à la personne en difficulté de contacter le groupe afin de demander de l’aide.
+- Lorsqu’un choix technologique ou d’implémentation non défini au préalable devait être fait, il fallait en avertir le groupe et faire l’objet d’une validation par celui-ci. 
+
+Malheureusement, cette réparation équitable n’a pas été respecté pour diverses raisons qui sont propres à chacun.
 
 
 ## Autres outils
-Pour la gestion du temps de travail nous avons utilisé : Clokify car c'est un des outils les plus faciles à utiliser.
-Pour les discutions nous avons utiliser Discord et surtout Messenger afin de se transférer les informations concernant le projet.
+Clockify 
+Afin de pouvoir mesurer le temps passé sur chaque tâche du projet, nous avons utilisé outil de suivi de temps, Clockify.
+Celui-ci offre des fonctionnalités avancées de suivi de temps, permet un nombre illimitée de membres de l’équipe et est gratuit.
+
+Messenger
+Afin de pouvoir communiquer rapidement et efficacement avec l’ensemble de l’équipe, nous avons utilisé l’outil de messagerie, Messenger.
+Cet outil est utilisé activement depuis des années par l’ensemble de l’équipe. Cela garantit de pouvoir directement les joindre en cas de demandes ou de problèmes.
