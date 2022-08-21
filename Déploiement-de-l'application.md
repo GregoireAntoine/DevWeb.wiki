@@ -1,11 +1,22 @@
 # Choix du serveur d'hébergement
 
 Configuration matériel :  
+- 1vCore
  - Ram 2GO
-- Espace disque 5 GO
-Prix : 
+- Espace disque 40 GO SSD NVME
+- connexion 250mbit/s
 
-Nous avons choisis d'utiliser le vps dédier au projet Admin 2. Le prix de ce vps est de 5 euros par mois. Le nom de domaine est d'une valeur de 5€/an. Sur ce vps nous avons installer un serveur nginx. Nous avons installer Django sur ce serveur. Nous avons choisi celui-ci étant donné que pour utiliser les fonctionnalité de bases il est gratuit. 
+Services inclus : 
+- Anti-DDos
+- KVM
+- Root access
+- API
+- adress ipv4 : 1
+- Monitoring et Interventions 24/7
+Prix : 
+5.52€ TTC/mois
+
+Nous avons choisis d'utiliser un vps chez ovh car c'est une compagnie bien connue et réputée pour ses vps à un prix très abordable. Les vps présente toute les caractéristiques minimums nécessaires à la réalisation de ce projet. 
 
 
 # Technique de déploiement
