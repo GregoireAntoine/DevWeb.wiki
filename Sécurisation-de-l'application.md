@@ -1,44 +1,32 @@
 # Analyse de la sécurité
 
 ## Biens à protéger 
-- Le code : son transfert du vps au navigateur du client, l'intégrité des données rentré par l'utilisateur.
-- Pour la DB : son accès, les utilisateurs avec des droits élevé, Données sensibles. 
-- Pour le Serveur : port, connexion , utilisateurs. 
+### Le code
+**Disponibilité :**
+Code s'est 
+
+**Confidentialité**
+Le code est réservé au développeurs
+
+**Intégrité :** 
+consiste à garantir que seuls les logiciels autorisés s’exécuteront dans le système. Les logiciels non autorisés présentent différents risques pour les entreprises 
+
+- Pour la DB : 
+
+**Disponibilité :**
+
+**Confidentialité**
+
+**Intégrité :** 
+- Pour le Serveur : 
+
+**Disponibilité :**
+
+**Confidentialité**
+
+**Intégrité :**  
 
 ## Risques
-l'intégrité des données rentré par l'utilisateur : 
-Le pirate pourrait faire des injections sql cela pourrait endommager la base de donnée, effacer des utilisateur ou pire des produits et ou commandes. La probabilité de cette attaque est assez importante au vu du nombre de robots actifs.
-
-transfert du code du vps au navigateur du client : 
-
-Le pirate pourrait lire ou intercepter les échanges du client avec le serveur. Au vu du nombre de robot la probabilité est assez élevé.
-
-Intrusions en base de données : 
-
- Les robots de pays étranger sont la principale menace à cela. La probabilité est assez élévé. L'impact d'une tel attaque serait de voir des données de la db supprimer. voir les informations des clients utilisé à mauvais escient. L'impact de cette attaque sur le travail du client pourrait être très grave si il perdait par exemple ses commandes.
-
-Accès à un utilisateurs de haut niveaux : 
-
- L'accès à un tel utilisateur pourrait être dangereux en cas d'attaque. Ou de fausse manipulation de la part du boulanger. Il pourrait supprimer des données essentiel au fonctionnement de la boulangerie. 
-
-Données sensibles : 
-
-Si quelqu'un s'introduit dans la base de donnée, il peut avoir accès aux données sensibles et les utiliser par la suite. Cette attaque peut être dangereuse car le pirate pourrait réutiliser ces données  
-
-Les ports d'accès : 
-limité les plages d'accès au pirates. Donc limité le nombre de choix qu'ils ont pour attaquer. Si un pirate arrivait à rentrer, il pourrait détruire le site ou en tirer des informations.
-
-écoute de la connexion entre l'ordinateur et le vps : 
-
-Avec une connexion sans ssh le pirate pourrait lire les échanges entre le programmeur et le vps. Pour ensuite avoir accès au vps.
-
-utilisateurs : 
-
-Le pirate pourrait vouloir rentrer dans le vps avec un des utilisateurs par défaut. Il pourrait alors effectué tout ce qu'il veut si il est connecté avec un utilisateur à haut droit.
-
-trafic réseau : 
-
-le vps pourrait être soumit à du trafic indésirable. 
 
 ## Contre-mesures
 
