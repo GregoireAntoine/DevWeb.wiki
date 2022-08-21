@@ -30,3 +30,4 @@ Le code est déployé / mis à jour quand une nouvelle fonctionnalité du site w
 1. Développement
 2. Teste
 3. Déploiement
+4. Vérification
