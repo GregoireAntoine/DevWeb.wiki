@@ -976,10 +976,10 @@ US-24
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/meilleurs%20ventes.PNG)
 ### Critère d'acceptation : 
 
-#### Scénario 1 : je vois un produit qui m'intéresse
-**Etant donné** je vois un produit qui m'intéresse,   <br>
-**Quand** je clique sur le produit <br>
-**Alors** rien ne se passe <br>
+#### Scénario 1 : Affichage des meilleures ventes
+**Etant donné** que le site web garde l'historique des ventes,   <br>
+**Quand** je vois la section des meilleurs ventes<br>
+**Alors** je vois les produits les plus vendus. <br>
 
 
 
