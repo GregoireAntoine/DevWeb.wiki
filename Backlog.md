@@ -861,7 +861,7 @@ US-22
 **afin** de la prévoir à un moment qui m'arrange.
 
 #### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/cdv.PNG)
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/dateorder.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 : Je choisi une date valide
