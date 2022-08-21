@@ -1,13 +1,13 @@
 # Présentation globale des tests
 
-Tests unitaires : Nous utilisons le module unitest. Python unittest est un framework de test intégré pour tester le code Python. Il dispose d'un lanceur de test, ce qui nous permet d'exécuter les tests sans trop d'effort. Ce framework présente plusieurs avantage : 
+**Tests unitaires :** Nous utilisons le module unitest. Python unittest est un framework de test intégré pour tester le code Python. Il dispose d'un lanceur de test, ce qui nous permet d'exécuter les tests sans trop d'effort. Ce framework présente plusieurs avantage : 
 - Facile à installer et configurer
 - Bien documenté et bonne communauté
 - Rapide pour l’exécution des tests quelques ms.
 
 Pour la méthodologie, nous allons utiliser des assertequal afin de tester si la valeur reçu est bien celle que nous sommes censé recevoir.
 
-Tests end-to-end : Nous utilisons l'outil nightwatch.js de selenium qui est un framework de tests end-to-end qui permet de tester une application via des commandes exécutées dans un environnement Node.js. Celui-ci utilise l'api webdriver pour automatiser les tests d'application web. Nous avons choisi d'utiliser ce framework car il possède : 
+**Tests end-to-end :** Nous utilisons l'outil nightwatch.js de selenium qui est un framework de tests end-to-end qui permet de tester une application via des commandes exécutées dans un environnement Node.js. Celui-ci utilise l'api webdriver pour automatiser les tests d'application web. Nous avons choisi d'utiliser ce framework car il possède : 
 - Selenium est le leader dans l’automatisation de navigateur depuis quelques années
 - Selenium est utilisable via plusieurs langages de programmation
 - une syntaxe simple mais puissante.
