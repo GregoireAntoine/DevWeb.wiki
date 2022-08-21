@@ -103,6 +103,7 @@ Prérequis : l'utilisateur doit être connecté au système voir US-01.
 * Test unitaire réussi.
 * Test fonctionnel réussi
 * Revue de code
+* Avoir réalisé US-01 
 
 ### Estimation du temps 
 10 Points
