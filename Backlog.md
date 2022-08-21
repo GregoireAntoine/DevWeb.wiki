@@ -570,18 +570,13 @@ US-15
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : L'utilisateur enregistrer val
+#### Scénario 1 : L'utilisateur enregistré valide sa commande
 **Etant donné** l'utilisateur est enregistré,   <br>
-**et** que son panier n'est pas vide.
+**et** que son panier contient au moins un article.
+**et** qu'il a encodé la date de réception
 **Quand** il clique sur le bouton valider commande <br>
-**Alors**il arrive sur une page lui demandant la date de réception de sa commande <br>
-**et** est  <br>
-
-#### Scénario 2 : Ma commande n'est pas valide
-**Etant donné** ma commande n'est pas valide,   <br>
-**Quand** je clique sur le bouton valider commande <br>
-**Alors** ma commande n'est pas enregistrée envoyée,<br>
-**et** je reçoit un message d'erreur <br>
+**Alors**la commande est enregistrée <br>
+**et** il est redirigé vers une page de confirmation  <br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -594,31 +589,33 @@ US-15
 15 points
 
 ### Découpe en tâches
-* Mettre en place la page de `checkout` 
-* Mettre en place l'api de mise en db de la commande
-* Mettre en place l'api d'envoie de message de confirmation
-* Mettre en place le page de confirmation de commande
-* Mettre en place le message d'erreur
+* Créer la page de `checkout` 
+* Créer la page de récupération de date 
+* Créer l'api de mise en db de la commande
+* Créer l'api d'envoie de message de confirmation
+* Créer le page de confirmation de commande
+* Créer le message d'erreur
 
 ***
 
-## Mail de confirmation
+## Envoyer mail de confirmation de la commande
 ### Numéro de l'US
 US-16
 
 ### Description
-**En tant que** utilisateur authentifier  <br>
+**En tant que** utilisateur enregistré<br>
 **je souhaite** recevoir un mail de confirmation <br>
-**afin** d'avoir une trace pour moi de ma commande.
+**afin** d'avoir une trace de ma commande.
 
 #### Maquettes
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : ma commande est enregistrée
-**Etant donné** ma commande est enregistrée,   <br>
-**Quand** je regarde mes mails <br>
-**Alors** j'ai reçu un mail contenant ma commande et toutes ces informations,<br>
+#### Scénario 1 : L'utilisateur enregistré à valider sa commande et reçoit un mail de confirmation
+**Etant donné** que l'utilisateur est authentifié,   <br>
+**et** que sa commande est valide <br>
+**Quand** sa commande est enregistée <br>
+**Alors** il reçoit un mail de confirmation avec les informations de sa commande.<br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -632,6 +629,7 @@ US-16
 
 ### Découpe en tâches
 * Mettre en place l'envoie de mail
+* Mettre en place l'enregistrement de commande 
 
 
 
@@ -823,44 +821,6 @@ US-21
 
 ***
 
-## Date de réception commande
-### Numéro de l'US
-US-22
-
-### Description
-**En tant que** utilisateur authentifié  <br>
-**je souhaite** pouvoir choisir la date de réception de ma commande dans les date proposée par la boulangerie <br>
-**afin** de la prévoir à un moment qui m'arrange.
-
-#### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/dateorder.PNG)
-### Critère d'acceptation : 
-
-#### Scénario 1 : Je choisi une date valide
-**Etant donné** que j'ai choisi une date valide,   <br>
-**Quand** je clique sur suivant <br>
-**Alors** Je suis redirigé vers la page de vérifications de ma commande .<br>
-
-#### Scénario 2 : Je choisi une date non valide
-**Etant donné** que j'ai choisi une date non valide,   <br>
-**Quand** je clique sur suivant <br>
-**Alors** Je vois apparaitre une alerte me demandant de choisir une date valide .<br>
-
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-10 points
-
-### Découpe en tâches
-* Mettre en place la page de choix de date
-
-***
 
 ## Informations générales boulangerie
 ### Numéro de l'US
