@@ -77,7 +77,7 @@ Il faut vérifier que le serveur soit toujours
 ### code 
 - Valider les inputs utilisateurs.
 - Echappement de caractère spéciaux.
-- Compte utilisateurs SQL à accès limité.
+- Compte utilisateurs à accès limité.
 - utiliser un framework qui évite les failles xss
 
 
