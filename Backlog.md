@@ -825,7 +825,7 @@ US-21
 **afin** d'être en ordre avec la loi.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/cdv.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 : le site fonctionne
