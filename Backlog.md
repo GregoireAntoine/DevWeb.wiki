@@ -22,7 +22,10 @@ afin de respecter la lois européenne RGPD.|administrateur|
 |Envoi d'un message au boulanger|En tant que utilisateur identifié je souhaite envoyé un message à l'administrateur afin de communiquer avec l'administrateur.|utilisateur identifié|
 |Supprimer une commande passée|En tant que utilisateur identifié je souhaite supprimer une commande déjà passée afin qu'elle ne soit plus prise en compte.|utilisateur identifié|
 |Conditions Générales de ventes|En tant que administrateur je souhaite avoir une page de conditions générale de vente afin d'être en ordre avec la loi.|administrateur|
-
+|choisir la date de réception de ma commande|En tant que utilisateur authentifié je souhaite pouvoir choisir la date de réception de ma commande dans les date proposée par la boulangerie afin de la prévoir à un moment qui m'arrange.|utilisateur authentifié|
+|être informé des meilleurs ventes|En tant que utilisateur authentifié je souhaite être informé des meilleurs ventes. afin d'être aidé dans mon choix.|utilisateur authentifié|
+|être informé des meilleurs ventes|En tant que utilisateur non authentifié je souhaite être informé des meilleurs ventes. afin d'être aidé dans mon choix.|utilisateur non authentifié|
+|informations générales de la boulangerie|En tant que utilisateur non authentifié je souhaite avoir les informations générales de la boulangerie ( horaire, adresse,...) afin d'être le plus renseigné sur la boulangerie.|utilisateur non authentifié|
 # Liste des utilisateurs
 
 * Administrateur : Il s'agit du boulanger. Il aura un accès à l'administrateur, à son site internet.
