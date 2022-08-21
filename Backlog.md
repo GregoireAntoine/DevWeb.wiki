@@ -82,8 +82,8 @@ US-01
 
 ### Description
 **En tant que** client, <br>
-**je souhaite** consulter mon comtpe <br>
-**afin de** pouvoir consulter son compte et ses commandes passées.
+**je souhaite** consulter mon compte <br>
+**afin de** pouvoir voir mes informations personnelles et mes commandes passées.
 
 #### Maquettes
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
