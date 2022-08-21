@@ -12,11 +12,13 @@ Django C'est plus léger, plus expliqué architecture de django.
 Réalisé en python 
 
 Python est un langage réputée pour être facile à apprendre et donc la courbe de progression est accessible. Il bénéficie d’une énorme communauté et d’un nombre croissant de développeurs suite à l’utilisation de Python pour le machine learning ou le data science. Sur stackeoverflow, cette année, on recense que le plus de questions posées concernaient des questions sur python
+
 Source: https://dev.to/theme_selection/the-best-python-web-frameworks-d2d
 
 Interface d'administration
 
 Django dispose d’une interface d’administration configurable qui permet de gérer l’ensemble des données du système afin de faire des opérations de création, de lecture, de modification ou de suppression (CRUD).
+
 Source: https://docs.djangoproject.com/fr/4.1/ref/contrib/admin/
 
 Piles incluses (« batteries-includes »)
@@ -28,13 +30,18 @@ Django a une philosophie « batteries-includes ». Il fournit aux développeur
 - Migration des données
 - Etc.
 
+Source : https://docs.djangoproject.com/en/4.1/ref/contrib/
+Source : https://www.editions-eni.fr/open/mediabook.aspx?idR=1b3260b808f45a58fbe42dade3ad24e7
+
 Richesse des packages disponibles
 
 Django dispose de nombreux packages qui permettent d’accélérer le développement, de ne pas réinventer la roue et d’utiliser des librairies déjà éprouvées par de nombreux autres développeurs. De plus, la maintenance est assuré par les développeurs de ces packages. A l’heure actuelle (21 août 2022), 3892 packages sont disponibles.
+
 Source: https://djangopackages.org/
 
 Richesse de sa documentation et de sa communauté
 Django dispose d’une documentation complète et détaillée de l’ensemble du fonctionnement du framework. 
+
 Source: https://docs.djangoproject.com/fr/4.1/
 
 Avec plus de 65 000 étoiles, Django est le framework python le plus apprécié sur GitHub. Il bénéficie également de nombreux forks (plus de 27 k), ce qui témoigne de sa popularité.
@@ -52,8 +59,7 @@ Il permet en effet d’éviter:
 
 Il est régulièrement mis à jour. Des releases de sécurité sont effectués très régulièrement.
 
-Source: 
-https://www.djangoproject.com/weblog/2022/jul/04/security-releases/
+Source: https://www.djangoproject.com/weblog/2022/jul/04/security-releases/
 
 ### 2. Organisation du code
 
