@@ -75,20 +75,4 @@ Avec notre client nous avons décider d'opté pour un design simple, clair et so
 
 Simple de par ça présentation qui ne présente pas de pages contenant des dizaines voir centaines d'éléments distincts. Clair de par sa mise page. Les informations importe se trouvent au début de la page directement sous les yeux du client. Ainsi il ne doit pas chercher après diverses informations qu'il souhaiterait. Un design sobre sans l'utilisation de couleurs flashy et de forme extravagante permet à un site de ne pas vieillir trop vite du point de vue du design.
 
-1. page reprenant les produits
-
-![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image1wiki.PNG)
-
-2. la page pour modifier la composition de son panier 
-
-![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image2wiki.PNG)
-
-3. la page de reprise de la date
-
-![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image3wiki.PNG)
-
-4. récapitulatif des informations de la commande
-
-![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image4wiki.PNG)
-
 
