@@ -88,28 +88,14 @@ View correspond au fonction utilisé. Utilise des fichier en python.
 
 Templates correspond au fichier html qui permettrons l'affichage des données à l'écran par le biais de fichiers html.
 
-1. Model
-
- Nous retrouvons le fichier models.py. Ce fichier va définir la structure de la base de donnée : table, key,etc.
-
-2. Views
-
-Nous allons retrouver le fichier views.py. Ce fichier de base doitcontenir les fonctions utiles ( API, fonction de traitement de données,...). Les fonctions sont écrites dans le fichier de base views.py ou dans un autre fichier qui est ensuite importé dans views.py.
-
-
-
-3. Route
-
-Nous allons retrouver le fichier urls.py. Ce fichier contient les routes du projet pour la partie back-end.
-
-4. Template
-
-Nous retrouvons tous les fichiers html que nous désirons utilisés. ( pas utilisé lors de ce projet)
-
-5. Configuration
-
-nous retrouvons settings.py.
-Ce fichier va contenir tout les paramètre de Django que ce soit les authentifications pour certaines choses mais aussi les différentes bibliothèque que l'on va utiliser pour ce projet
+– apps.py: déclare la classe boulangerie (sous-classe de django.apps.AppConfig) qui représente l'application Rest CRUD Apis et sa configuration.
+– settings.py: contient les paramètres de notre projet Django : moteur de base de données, liste INSTALLED_APPS avec le framework Django REST, application de didacticiels, CORS et MIDDLEWARE.
+– models.py: définit la classe de modèle de données boulangerie (sous-classe de django.db.models.Model).
+– migrations/0001_initial.py: est créé lorsque nous effectuons des migrations pour le modèle de données et sera utilisé pour générer une table/collection de base de données.
+– serializers.py: gère la sérialisation et la désérialisation avec la classe TutorialSerializer (sous-classe de rest_framework.serializers.ModelSerializer).
+– views.py: contains functions to process HTTP requests and produce HTTP responses (using TutorialSerializer).
+– urls.py: contient des fonctions pour traiter les requêtes HTTP et produire des réponses HTTP (à l'aide de TutorialSerializer).
+– urls.py: a également des modèles d'URL qui incluent tutorials.urls, ce sont les configurations d'URL racine.
 
 
 
@@ -123,7 +109,16 @@ Clé primaire souligné
 
 ### 4. Fonctionnement
 
-Lorsqu'une requête est envoyé en backend, elle est dirigé sur le chemin d'une api par exemple si l'on passe une commande, la "commande" est envoyé au backend, lui regarde dans le fichier url.py l'adresse du chemin indiqué qui est `api/order`. Celui-ci va indiqué au données d'aller se référer au fichier views.py et de regarder la class `OrderAPIView(APIView)`. Cette classe va utiliser les données stocké dans la request et utiliser la fonction post qui va faire appelle à `OrderSerializer(ModelSerializer)` situé dans le fichier Serializer.py. Celui-ci va permettre de savoir quelle donnée sont attendue sous quelle champs et si elles sont contenues dans la request. Ensuite on retourne dans le fichier views.py si les données sont valides elles sont envoyées en base de données et si non, il y a erreur.
+Lorsqu'une requête est envoyé en backend, 
+- elle est dirigé sur le chemin d'une api 
+- par exemple si l'on passe une commande, 
+- la "commande" est envoyé au backend, 
+- le backend regarde dans le fichier url.py l'adresse du chemin indiqué qui est `api/order`. 
+- Celui-ci va indiqué au données d'aller se référer au fichier views.py et de regarder la class `OrderAPIView(APIView)`. 
+- Cette classe va utiliser les données stocké dans la request 
+- ensuite va utiliser la fonction post qui va faire appelle à `OrderSerializer(ModelSerializer)` situé dans le fichier Serializer.py. 
+- Celui-ci va permettre de savoir quelles données sont attendue sous quels champs et si elles sont contenues dans la request. 
+- Ensuite on retourne dans le fichier views.py si les données sont valides elles sont envoyées en base de données et si non, il y a une erreur généré.
 
 
 # API
@@ -136,11 +131,16 @@ Lorsqu'une requête est envoyé en backend, elle est dirigé sur le chemin d'une
 # Base de données : Postegresql
 
 ### 1. Justification du choix 
-Nous avons choisi Postgresql. Postgres offre une plus grande variété de types de données que MySQL. PostgreSQL est une base de données relationnelle objet, tandis que MySQL est purement relationnelle. la plus documenté dans la doc de Django. aisé de trouver de l'aide et des exemples qui peuvent résoudre certains problèmes rencontré lors du développement du projet avec Django. Une différence essentielle entre PostgreSQL et les systèmes de bases de données relationnelles standard est que PostgreSQL stocke beaucoup plus d'informations dans ses catalogues : non seulement des informations sur les tables et les colonnes, mais également des informations sur les types de données, les fonctions, les méthodes d'accès, etc. Riche en fonctionnalités. Enfin voici quelques avantage d'utiliser postgresql avec django : 
-* Django fournit un certain nombre de types de données qui ne fonctionneront qu'avec PostgreSQL.
-* Django a django.contrib.postgres pour effectuer des opérations de base de données sur PostgreSQL. 
-* Si vous construisez une application avec des cartes ou si vous stockez des données géographiques, vous devez utiliser PostgreSQL, car GeoDjango n'est entièrement compatible qu'avec PostgreSQL.
-* PostgreSQL possède l'ensemble le plus riche de fonctionnalités prises en charge par Django.
+Nous avons choisi Postgresql. 
+- Postgres offre une plus grande variété de types de données que MySQL. 
+- PostgreSQL est une base de données relationnelle objet, tandis que MySQL est purement relationnelle. 
+- la plus documenté dans la doc de Django. il est aisé de trouver de l'aide et des exemples qui peuvent résoudre certains problèmes rencontré lors du développement du projet avec Django. 
+- Une différence essentielle entre PostgreSQL et les systèmes de bases de données relationnelles standard est que PostgreSQL stocke beaucoup plus d'informations dans ses catalogues : non seulement des informations sur les tables et les colonnes, mais également des informations sur les types de données, les fonctions, les méthodes d'accès, etc. Riche en fonctionnalités. 
+- Enfin voici quelques avantage d'utiliser postgresql avec django : 
+> * Django fournit un certain nombre de types de données qui ne fonctionneront qu'avec PostgreSQL.
+> * Django a django.contrib.postgres pour effectuer des opérations de base de données sur PostgreSQL. 
+> * Si vous construisez une application avec des cartes ou si vous stockez des données géographiques, vous devez utiliser PostgreSQL, car GeoDjango n'est entièrement compatible qu'avec PostgreSQL.
+> * PostgreSQL possède l'ensemble le plus riche de fonctionnalités prises en charge par Django.
 
 source : https://docs.djangoproject.com/en/4.1/ref/contrib/postgres/
 ### 2. Diagrammes
