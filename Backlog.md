@@ -788,7 +788,7 @@ US-20
 **afin** qu'elle ne soit plus prise en compte.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 : la commande existe
