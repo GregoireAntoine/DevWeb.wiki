@@ -559,7 +559,7 @@ US-13
 
 ## Valider une commande 
 ### Numéro de l'US
-US-15
+US-14
 
 ### Description
 **En tant que** utilisateur enregistré<br>
@@ -600,7 +600,7 @@ US-15
 
 ## Envoyer mail de confirmation de la commande
 ### Numéro de l'US
-US-16
+US-15
 
 ### Description
 **En tant que** utilisateur enregistré<br>
@@ -636,7 +636,7 @@ US-16
 ***
 ## Mail de notification
 ### Numéro de l'US
-US-17
+US-16
 
 ### Description
 **En tant que** administrateur  <br>
@@ -671,7 +671,7 @@ US-17
 
 ## Créer un compte utilisateur
 ### Numéro de l'US
-US-18
+US-17
 
 ### Description
 **En tant que** utilisateur non enregistré<br>
@@ -713,7 +713,7 @@ US-18
 
 ## Contacter la boulangerie pas le site web
 ### Numéro de l'US
-US-19
+US-18
 
 ### Description
 **En tant que** utilisateur enregistré <br>
@@ -752,7 +752,7 @@ US-19
 
 ## Supprimer une commande passée sur le site web
 ### Numéro de l'US
-US-20
+US-19
 
 ### Description
 **En tant que** utilisateur enregistré<br>
@@ -790,7 +790,7 @@ US-20
 
 ## Afficher les conditions générales de vente
 ### Numéro de l'US
-US-21
+US-20
 
 ### Description
 **En tant que** utilisateur non enregistré,<br>
@@ -827,7 +827,7 @@ US-21
 
 ## Informations générales boulangerie
 ### Numéro de l'US
-US-23
+US-21
 
 ### Description
 **En tant que** utilisateur non enregistré<br>
@@ -865,7 +865,7 @@ US-23
 
 ## Visualiser les meilleurs ventes
 ### Numéro de l'US
-US-24
+US-22
 
 ### Description
 **En tant que** utilisateur non enregistré <br>
