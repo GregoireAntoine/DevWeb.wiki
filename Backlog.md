@@ -669,12 +669,12 @@ US-17
 
 ***
 
-## Création d'un compte utilisateur
+## Créer un compte utilisateur
 ### Numéro de l'US
 US-18
 
 ### Description
-**En tant que** utilisateur non identifié  <br>
+**En tant que** utilisateur non enregistré<br>
 **je souhaite** créer un compte <br>
 **afin** de pouvoir commander.
 
@@ -682,15 +682,18 @@ US-18
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/register%20page.PNG)
 ### Critère d'acceptation : 
 
-#### Scénario 1 adresse mail déjà existante
-**Etant donné** mon adresse mail est déjà existante,   <br>
-**Quand** je clique sur le bouton valider <br>
-**Alors** Je reçois un message d'erreur.<br>
+#### Scénario 1 L'utilisateur non enregistré crée un compte avec une adresse e-mail qui n'existe pas.
+**Etant donné** l'utilisateur encode une adresse e-mail valide, un mot de passe et un nom d'utilisateur.   <br>
+**Quand** il clique sur le bouton valider <br>
+**Alors** son compte est créé<br>
+**et** il est redirigé vers la page de connexion.
 
-#### Scénario 2 adresse mail libre
-**Etant donné** mon adresse mail est libre,   <br>
-**Quand** je clique sur le bouton valider <br>
-**Alors** Je suis rediriger vers la page de connexion.<br>
+#### Scénario 2 L'utilisateur non enregistré crée un compte avec une adresse e-mail qui existe.
+**Etant donné** l'utilisateur encode une adresse e-mail non valide, un mot de passe et un nom d'utilisateur.   <br>
+**Quand** il clique sur le bouton valider <br>
+**Alors** son compte n'est pas créé<br>
+**et** il reçoit un message d'erreur.
+
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -703,33 +706,31 @@ US-18
 20 points
 
 ### Découpe en tâches
-* Mettre en place la page d'inscription.
-* Mettre en place la page de connexion.
+* Créer la page d'inscription.
+* Créer la page de connexion.
 
 ***
 
-## Envoi d'un message au boulanger
+## Contacter la boulangerie pas le site web
 ### Numéro de l'US
 US-19
 
 ### Description
-**En tant que** utilisateur identifié  <br>
+**En tant que** utilisateur enregistré <br>
 **je souhaite** envoyé un message à l'administrateur <br>
-**afin** de communiquer avec l'administrateur.
+**afin** de communiquer avec lui.
 
 #### Maquettes
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/message%20boulanger.PNG)
 ### Critère d'acceptation : 
 
-#### Scénario 1 le message contient un sujet et un message
-**Etant donné** le message contient un sujet et un message,   <br>
+#### Scénario 1 L'utilisateur enregistré envoi un message contenant un sujet et un message
+**Etant donné** que l'utilisateur est authentifié,   <br>
+**et** que le message est valide <br>
+**et** que le sujet est valide <br>
 **Quand** je clique sur le bouton envoyé <br>
 **Alors** Je reçois un message de succès.<br>
-
-#### Scénario 2 le message ne contient pas tout ce qu'il faut ( sujet et message)
-**Etant donné** le message ne contient pas tout ce qu'il faut,   <br>
-**Quand** je clique sur le bouton envoyé<br>
-**Alors** Je reçois un message d'erreur.<br>
+**et** le message est envoyé au boulanger
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -742,18 +743,19 @@ US-19
 10 points
 
 ### Découpe en tâches
-* Mettre en place la section de message
-
+* Créer la section de message
+* Rendre obligatoire la présence d'un sujet
+* Rendre obligatoire la présence d'un message 
 
 
 ***
 
-## Supprimer une commande passée
+## Supprimer une commande passée sur le site web
 ### Numéro de l'US
 US-20
 
 ### Description
-**En tant que** utilisateur identifié  <br>
+**En tant que** utilisateur enregistré<br>
 **je souhaite** supprimer une commande déjà passée <br>
 **afin** qu'elle ne soit plus prise en compte.
 
@@ -761,11 +763,12 @@ US-20
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
 ### Critère d'acceptation : 
 
-#### Scénario 1 : la commande existe
-**Etant donné** la commande existe,   <br>
+#### Scénario 1 : la commande existe et l'utilisateur est enregistré
+**Etant donné** que l'utilisateur est authentifié,   <br>
+**et** que la commande existe <br>
 **Quand** je clique sur le bouton supprimer<br>
 **Alors** la page des commandes est mis à jour .<br>
-**et** je ne vois plus cette commande.
+**et** je ne vois plus cette commande qui est supprimée.
 
 
 ### Definition of done
@@ -779,13 +782,13 @@ US-20
 10 points
 
 ### Découpe en tâches
-* Mettre en place la section de message
-
+* Mettre en place la page de compte US-
+* Avoir mit en place US-02
 
 
 ***
 
-## Conditions Générales de ventes
+## Afficher les conditions générales de vente
 ### Numéro de l'US
 US-21
 
