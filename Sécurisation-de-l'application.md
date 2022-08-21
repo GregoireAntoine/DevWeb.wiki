@@ -1,8 +1,6 @@
 # Analyse de la sécurité
 
-## Biens à protéger
-
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
+## Biens à protéger 
 - Le code : son transfert du vps au navigateur du client, l'intégrité des données rentré par l'utilisateur.
 - Pour la DB : son accès, les utilisateurs avec des droits élevé, Données sensibles. 
 - Pour le Serveur : port, connexion , utilisateurs. 
@@ -80,16 +78,18 @@ sudo ufw enable
 
 
 ## Suivi de la sécurisation
-Mettre à jour son vps. apt update et apt upgrade.
+Mettre à jour son vps. `apt update et apt upgrade`.
 Ne donnez à personne ses codes d'accès.
+Avoir des codes d'accès fort. 
+Changer ces codes d'accès toutes les 2 semaines.
 
-La surveillance et la maintenance serait dans un premier temps effectuer par un membre du groupe de façon menstruelle. Et ensuite serait voué à être automatisée.
+La surveillance et la maintenance serait dans un premier temps effectuer par un membre du groupe de façon menstruelle. Et ensuite serait vouée à être automatisée.
 
-allez voir les logs. Vérifier si les données en base de données sont correct. Mettre en place un système de monitoring.
+allez voir les logs de connexion `tail --lines 300 /var/log/auth.log | grep "ssh" `. Vérifier si les données en base de données sont corrects. Mettre en place un système de monitoring.
 
 # Validation de la sécurité
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+Nous avons fait tester la sécurité de notre site web à un outil en ligne le testant sous tout les angles. La note maximale est A+. Nous avons reçu un A ce qui est acceptable. [note reçue](https://www.ssllabs.com/ssltest/analyze.html?d=www.boulangerie.domaineprojetadmin.ovh&latest)
 
 # Cadre légal
 
@@ -100,9 +100,11 @@ Le site est apparenté à un site de vente. Il faut un cadre générale de vente
 
 ## Mise en oeuvre de ces contraintes
 
-Pour la RGPD un cookie demande à l'utilisateur d'accepter l'application de la RGPD européenne.
+Pour la RGPD un cookie doit demander à l'utilisateur d'accepter l'application de la RGPD européenne.
 Pour les conditions générales de ventes, une page est mise à disposition de l'utilisateur. Elle lui explique toutes les conditions appliquées au site web.
 
 # Bilan
-Nous pensons que la sécurisation est assez bien étant donné la [note reçue](https://www.ssllabs.com/ssltest/analyze.html?d=www.boulangerie.domaineprojetadmin.ovh&latest)
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+Nous pensons que la sécurisation est assez bien étant donné la [note reçue](https://www.ssllabs.com/ssltest/analyze.html?d=www.boulangerie.domaineprojetadmin.ovh&latest).
+Ce site ne sera que peux consulter et n'a pas de grand intérêt à être hacker. En effet les informations utilisateurs rentrés sont déjà très certainement pour la grande majorité dans des bases de données hacker. Ce qui ne les rends plus si sensible. Ensuite même si le pirate venait à supprimer des données, pour les produits de la boulangerie ils seraient vite remis en place. Pour ce qui est de la suppression des commandes, le boulanger reçoit un mail avec chaque commande ce qui rend l'utilisation de la table de commande en base de donnée optionnel. 
+
+Au vu de tout ces paramètres, nous pensons que la sécurisation est convenable pour un site de cette ampleur.
