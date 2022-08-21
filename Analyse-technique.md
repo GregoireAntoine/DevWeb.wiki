@@ -127,8 +127,9 @@ Lorsqu'une requête est envoyé en backend, elle est dirigé sur le chemin d'une
 
 
 # API
-
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
+- Les principes de nommages utilisés sont les suivants : Pas de verbes, utilisation du pluriel pour les collections. Tout les noms sont en Anglais. 
+- L'outil pour faire les APIs est DjangoRest api. 
+- L'outil pour tester les API est postman.
 
 [Lien vers la liste des endpoints documentés](https://github.com/GregoireAntoine/DevWeb/wiki/Documentation-de-l'API)
 
