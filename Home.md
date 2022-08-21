@@ -51,7 +51,11 @@ Une première réunion à été fixée le 1/07/2022 afin de:
 - Définir un rétro-planning
 - Définir un planning des réunions
 
-Ensuite nous nous tenions informer via Messenger de l'avancement de chacun.
+Une réunion tout les samedis
+- Faire un état des lieux de l'avancement de chacun
+- Résoudre les problèmes survenus 
+- Modifier l'état des US dans Github Project
+
 # Outils utilisés
 
 ## Git 
