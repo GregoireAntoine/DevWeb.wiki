@@ -9,7 +9,7 @@ Test d'intégration :
 ## Tests unitaires : Bilan
 
 [A indiquer : 
-- 8
+- 5
 - La méthodologie pour le choix des valeurs des inputs se base pour une partie des tests en django sur la récupération de donées directement depuis la base de données. Cela permet de conserver l'intégrité des tests tout au long de l'existence du projet. Ensuite certains tests ont des valeurs prédéfinies car nous vérifions le traitement spécifique lors d'un cas précis de données reçues.
 - 
 |Test|Input|Output|
