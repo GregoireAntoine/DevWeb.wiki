@@ -35,8 +35,8 @@ Test d'intégration :
 |test_getproduct_with_authentification|`s.get("http://127.0.0.1:8000/api/product?available_on_website=True" )`|200,"application/json"|
 |test_getproduct_without_authentification|`product_response = self.client.get("http://127.0.0.1:8000/api/product?available_on_website=True")`|403,"application/json"|
 |test_create_order|`order = s.post("http://127.0.0.1:8000/api/order", json=data)`|201|
-|test_message|`s.post("http://127.0.0.1:8000/api/message", json=data)`|200|
-|test_message_rate|`s.post("http://127.0.0.1:8000/api/message", json=data)`|500|
+|test_message|`data={'subject':"sujet","message":"le message"}`|200|
+|test_message_rate|`data={'subjeect':"sujet","message":"le message"}`|500|
 
 - le code coverage est très faible au vu du manque de temps pour tester tout les aspects du site web.  
 - [Lien code de test](https://github.com/GregoireAntoine/DevWeb/blob/main/boulangerie/boulangerie/tests/test_api.py)
