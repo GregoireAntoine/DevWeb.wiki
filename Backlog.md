@@ -9,6 +9,19 @@
 |Créer un utilisateur "administrateur"|En tant qu' administrateur je souhaite créer des utilisateurs avec des profils administrateurs afin de m'aider dans la gestion du site.|administrateur |
 |Supprimer un utilisateur|En tant qu' administrateur je souhaite supprimer un utilisateur afin d'enlever des utilisateurs inactifs et permettre à l'utilisateur d'exercer son droit à l'oubli (RGPD).|administrateur |
 |Visualiser les commandes|En tant qu' administrateur je souhaite voir les commandes afin prévoir au mieux leurs préparations.| administrateur |
+|Visualiser les produits dans le site web|En tant que utilisateur enregistré je souhaite voir l'entièreté des produits disponibles à la vente afin de les ajouter à mon panier.|utilisateur enregistré|
+|Visualiser les produits dans le site web|En tant que utilisateur non enregistré je souhaite voir l'entièreté des produits disponibles à la vente afin de me renseigner sur la gamme de produit proposé.|utilisateur non enregistré|
+|Ajouter un produit au panier|En tant que utilisateur enregistré je souhaite ajouter un produit dans mon panier afin de le commander|utilisateur enregistré|
+|Visualiser le panier|En tant que utilisateur enregistré je souhaite voir mon panier afin de faire des modifications préalables.|utilisateur enregistré|
+|Valider une commande|En tant que utilisateur enregistré je souhaite valider ma commande afin d'avoir les produits que je souhaite.|utilisateur enregistré|
+|Envoyer mail de confirmation de la commande|En tant que utilisateur enregistré je souhaite recevoir un mail de confirmation afin d'avoir une trace de ma commande.|utilisateur enregistré |
+|Mail de notification|En tant que administrateur je souhaite recevoir un mail afin d'être au courant des commandes reçues.|administrateur|
+|Créer un compte utilisateur|En tant que utilisateur non enregistré je souhaite créer un compte afin de pouvoir commander.|utilisateur non enregistré|
+|Contacter la boulangerie pas le site web|En tant que utilisateur enregistré je souhaite envoyé un message à l'administrateur afin de communiquer avec lui.|utilisateur enregistré|
+|Supprimer une commande passée sur le site web|En tant que utilisateur enregistré je souhaite supprimer une commande déjà passée afin qu'elle ne soit plus prise en compte.|utilisateur enregistré|
+|Afficher les conditions générales de vente|En tant que utilisateur non enregistré, je souhaite avoir une page de conditions générale de vente afin d'être informer des règles suivies par le site web.|utilisateur non enregistré|
+|Informations générales boulangerie|En tant que utilisateur non enregistré je souhaite avoir les informations générales de la boulangerie ( horaire, adresse,...) afin d'être le plus renseigné sur la boulangerie.|utilisateur non enregistré|
+|Visualiser les meilleurs ventes|En tant que utilisateur non enregistré je souhaite être informé des meilleurs ventes. afin d'être aidé dans mon choix.|utilisateur non enregistré|
 # Liste des utilisateurs
 
 * Administrateur : Il s'agit du boulanger. Il aura un accès à l'administrateur, à son site internet.
