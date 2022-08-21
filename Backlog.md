@@ -165,7 +165,7 @@ US-04
 **afin** de coir ce qui est disponible dans mon catalogue.
 
 #### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
+
 ### Critère d'acceptation : 
 
 #### Scénario 1 : J'ai des produits dans mon catalogue
@@ -393,7 +393,7 @@ US-10
 **afin** de les ajouter à mon panier.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 : il existe des produits  
@@ -432,7 +432,7 @@ US-11
 **afin** de me renseigner sur la gamme de produit proposé.
 
 #### Maquettes
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
 ### Critère d'acceptation : 
 
 #### Scénario 1 : il existe des produits  
