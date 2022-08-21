@@ -52,8 +52,8 @@ Lors de la réalisation du site web. Plusieurs difficultés ce sont présentées
 
 - L'affichage des produits qui ne voulait pas se faire
 - L'ajout de quantité qui à créé beaucoup d'erreur.
-
-Mais nous avons réussi à régler tout ces problèmes.
+- L'ajout d'un nouvel utilisateur
+Mais nous avons réussi à régler presque tout ces problèmes.
 
 
 
