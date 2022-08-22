@@ -68,7 +68,7 @@ A travers son interface graphique, nous pouvons effectuer toute une série d’a
 
 Avec l’équipe, nous avons défini le workflow suivant pour versionner notre code:
 - Chaque membre du groupe s'attribue une issue.
-- Quand une issue est finie, la personne prévient les autres membre de pull
+- Quand une issue est finie, la personne prévient les autres membres de pull
 - Quand tout le monde à pull, il commit et push.
 - Il modifie l'état de l'issue en done. 
 
