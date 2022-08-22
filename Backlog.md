@@ -32,7 +32,116 @@
 
 # User Stories
 
+## Ajouter un produit
+### Numéro de l'US
+US-03
 
+### Description
+**En tant qu'** administrateur<br>
+**je souhaite** ajouter un produit <br>
+**afin** qu'il soit disponible à la vente en ligne.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : L'administrateur encode un produit dont le nom du produit n'existe pas dans le système
+**Etant donné** L'administrateur est authentifié,<br>
+**et** qu'il est sur la page des produits dans l'interface d'administration,<br>
+**et** que le nom du produit n'existe pas dans le système<br>
+**Quand** je clique sur ajouter<br>
+**Alors** je vois apparaitre un message de succès <br>
+
+#### Scénario 2 : L'administrateur encode un produit dont le nom du produit existe dans le système
+**Etant donné** L'administrateur est authentifié,<br>
+**et** qu'il est sur la page des produits dans l'interface d'administration,<br>
+**et** que le nom du produit existe dans le système<br>
+**Quand** je clique sur ajouter<br>
+**Alors** je vois apparaitre un message d'erreur m'indiquant que le produit existe déjà. <br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+5 points
+
+### Découpe en tâches
+* Mettre en place le système d'administration de django.
+* Mettre en place une contrainte d'unicité sur le nom du produit.
+* Permettre l'ajout d'un produit dans la plateforme d'administration.
+* Avoir une page de produit.
+***
+## Visualiser l'ensemble des produits dans la plateforme d'administration
+### Numéro de l'US
+US-04
+
+### Description
+**En tant qu'**administrateur  <br>
+**je souhaite** voir l'ensemble de mes produits <br>
+**afin** de savoir ce qui est disponible dans mon catalogue.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : L'administrateur consulte les produits dans son catalogue
+**Etant donné** que l'administrateur est authentifié<br> 
+**Quand** il accède à la page listant les produits<br>
+**Alors** il voit apparaitre la liste des produits présent dans son catalogue en ligne. <br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+5 points
+
+### Découpe en tâches
+* Mettre en place le système d'administration de django.
+* Avoir une page de produit.
+
+***
+## Visualiser les commandes 
+### Numéro de l'US
+US-09
+
+### Description
+**En tant qu'** administrateur <br>
+**je souhaite** voir les commandes <br>
+**afin** prévoir au mieux leurs préparations.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : L'administrateur visualise les commandes  
+**Etant donné** que l'administrateur est authentifié,<br>
+**Quand** il accède à la page des commandes ,<br>
+**Alors** il voit apparaitre une liste avec toute les commandes,<br>
+
+
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+5 points
+### Découpe en tâches
+* Mettre en place le système d'administration de django.
+* Mettre en place la page de commande.
+***
 ## Authentifier l'utilisateur
 ### Numéro de l'US
 US-01
@@ -112,86 +221,6 @@ Prérequis : l'utilisateur doit être connecté au système voir US-01.
 
 ***
 
-## Ajouter un produit
-### Numéro de l'US
-US-03
-
-### Description
-**En tant qu'** administrateur<br>
-**je souhaite** ajouter un produit <br>
-**afin** qu'il soit disponible à la vente en ligne.
-
-#### Maquettes
-
-### Critère d'acceptation : 
-
-#### Scénario 1 : L'administrateur encode un produit dont le nom du produit n'existe pas dans le système
-**Etant donné** L'administrateur est authentifié,<br>
-**et** qu'il est sur la page des produits dans l'interface d'administration,<br>
-**et** que le nom du produit n'existe pas dans le système<br>
-**Quand** je clique sur ajouter<br>
-**Alors** je vois apparaitre un message de succès <br>
-
-#### Scénario 2 : L'administrateur encode un produit dont le nom du produit existe dans le système
-**Etant donné** L'administrateur est authentifié,<br>
-**et** qu'il est sur la page des produits dans l'interface d'administration,<br>
-**et** que le nom du produit existe dans le système<br>
-**Quand** je clique sur ajouter<br>
-**Alors** je vois apparaitre un message d'erreur m'indiquant que le produit existe déjà. <br>
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-5 points
-
-### Découpe en tâches
-* Mettre en place le système d'administration de django.
-* Mettre en place une contrainte d'unicité sur le nom du produit.
-* Permettre l'ajout d'un produit dans la plateforme d'administration.
-* Avoir une page de produit.
-
-***
-
-## Visualiser l'ensemble des produits dans la plateforme d'administration
-### Numéro de l'US
-US-04
-
-### Description
-**En tant qu'**administrateur  <br>
-**je souhaite** voir l'ensemble de mes produits <br>
-**afin** de savoir ce qui est disponible dans mon catalogue.
-
-#### Maquettes
-
-### Critère d'acceptation : 
-
-#### Scénario 1 : L'administrateur consulte les produits dans son catalogue
-**Etant donné** que l'administrateur est authentifié<br> 
-**Quand** il accède à la page listant les produits<br>
-**Alors** il voit apparaitre la liste des produits présent dans son catalogue en ligne. <br>
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-5 points
-
-### Découpe en tâches
-* Mettre en place le système d'administration de django.
-* Avoir une page de produit.
-
-
-
-***
 
 ## Mettre à jour un produit
 ### Numéro de l'US
@@ -376,40 +405,6 @@ US-08
 * Mettre en place la suppression d'un utilisateur
 ***
 
-## Visualiser les commandes 
-### Numéro de l'US
-US-09
-
-### Description
-**En tant qu'** administrateur <br>
-**je souhaite** voir les commandes <br>
-**afin** prévoir au mieux leurs préparations.
-
-#### Maquettes
-
-### Critère d'acceptation : 
-
-#### Scénario 1 : L'administrateur visualise les commandes  
-**Etant donné** que l'administrateur est authentifié,<br>
-**Quand** il accède à la page des commandes ,<br>
-**Alors** il voit apparaitre une liste avec toute les commandes,<br>
-
-
-
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-5 points
-### Découpe en tâches
-* Mettre en place le système d'administration de django.
-* Mettre en place la page de commande.
-***
 
 ## Visualiser les produits dans le site web 
 ### Numéro de l'US
