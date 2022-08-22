@@ -27,7 +27,7 @@ Test d'intégration :
 
 
 - nombre de tests : 7
-- La méthodologie pour le choix des valeurs des inputs se base pour une partie des tests en django sur la récupération de donées directement depuis la base de données. Cela permet de conserver l'intégrité des tests tout au long de l'existence du projet. Ensuite certains tests ont des valeurs prédéfinies car nous vérifions le traitement spécifique lors d'un cas précis de données reçues.
+- La méthodologie pour le choix des valeurs des inputs se base pour une partie des tests en django sur la récupération de données directement depuis la base de données. Cela permet de conserver l'intégrité des tests tout au long de l'existence du projet. Ensuite certains tests ont des valeurs prédéfinies car nous vérifions le traitement spécifique lors d'un cas précis de données reçues.
  
 |Test|Input|Output|
 |-----|-----|-----|
@@ -50,8 +50,13 @@ Test d'intégration :
 
 ## Tests end-to-end : Bilan 
 
-- 2 
--
+- Nombre de tests : 2 
+- Dans le cadre de tests end2end nous avons choisit de tester certaines partie du site web. Ces parties nous paraissaient intéressantes à être testées. Nous avons donc prix comme valeurs d'input l'identifiant des différents éléments qui devaient faire partie des tests end2end. 
+ 
+|Test|Input|Output|
+|-----|-----|-----|
+|Send message|Url, l'input du sujet du message, l'input du sujet du texte, le bouton d'envoie du message |ok|
+|Add Cart non visible for non authenticate|Url, L'id du bouton d'ajout d'un produit au panier|ok|
 
 ## Bilan général des tests
 
