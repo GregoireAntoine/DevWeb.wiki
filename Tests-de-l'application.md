@@ -20,6 +20,7 @@ Nous utilisons l'outil nightwatch.js de selenium qui est un framework de tests e
 - il utilise des sélecteurs CSS ou de Xpath pour trouver et vérifier la présence d'éléments dans la page.
 - il est simple d'ajouter nos propres commandes spécifiques à notre application.
 
+Ces tests vont simuler un utilisateur sur le site web et simuler ces actions que nous définissons dans un fichier js étape par étape. Ce type de test va permettre de vérifier si les boutons et champs input sont au bon endroit, vérifier que les boutons font bien l'action attendue.
 Test d'intégration :
 
 ## Tests unitaires : Bilan
