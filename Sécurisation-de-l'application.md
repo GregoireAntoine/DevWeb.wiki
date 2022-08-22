@@ -6,7 +6,7 @@
 -  Seules les personnes autorisées doivent y avoir accès
 
 **Confidentialité**
-- Le code est réservé au développeurs et Authentification JWT
+- Le code est réservé aux développeurs et Authentification JWT
 - Les ressources ne sont pas modifiées de manière frauduleuse.
 
 **Intégrité :** 
@@ -14,20 +14,20 @@
 
  ### Pour la DB  
 **Disponibilité**
-- Seules les personnes authentifié et qui sont autorisées doivent y avoir accès.
+- Seules les personnes authentifiées et qui sont autorisées doivent y avoir accès.
 
 **Confidentialité**
 - Les ressources ne sont pas modifiées de manière frauduleuse.
 
 **Intégrité**  
-- La fiabilité et à la crédibilité des données de la base de donnée.
+- La fiabilité et la crédibilité des données de la base de données.
 
  ### Pour le serveur  
 
 Il faut vérifier que le serveur soit toujours 
 - Disponible
 - Accessible uniquement sous authentification
-- Communication entre les applications ne puissent être lues
+- et que la communication entre les applications ne puisse être lue
 
 ## Risques
 ### Serveur
@@ -69,7 +69,7 @@ Il faut vérifier que le serveur soit toujours
      >- l’authentification du serveur
      >- L’intégrité des échanges
 
-### donnée
+### données
 - Accès sécurisé à la db
 - Collecte minimale de données
 - Backup
@@ -83,22 +83,22 @@ Il faut vérifier que le serveur soit toujours
 
 # Validation de la sécurité
 
-Afin de tester notre site, nous avons demandé à des amis à nous d'essayer de s'introduire dans notre base de donnée. 
+Afin de tester notre site, nous avons demandé à des amis d'essayer de s'introduire dans notre base de données. 
 
 # Cadre légal
 
 ## Contraintes légales
 
-Le site web nécessite un compte utilisateur. Django de par son architecture gère cela. Il nous faut donc appliqué un RGPD à notre site. 
+Le site web nécessite un compte utilisateur. Django de par son architecture gère cela. Il nous faut donc appliquer un RGPD à notre site. 
 Le site est apparenté à un site de vente. Il faut un cadre générale de vente. 
 
 ## Mise en oeuvre de ces contraintes
 
-Pour la RGPD un cookie doit demander à l'utilisateur d'accepter l'application de la RGPD européenne.
-Pour les conditions générales de ventes, une page est mise à disposition de l'utilisateur. Elle lui explique toutes les conditions appliquées au site web.
+Pour la RGPD, un cookie doit demander à l'utilisateur d'accepter l'application de la RGPD européenne.
+Pour les conditions générales de vente, une page est mise à disposition de l'utilisateur. Elle lui explique toutes les conditions appliquées au site web.
 
 # Bilan
-Nous pensons que la confidentialité des données est assez bien étant donné la [note reçue](https://www.ssllabs.com/ssltest/analyze.html?d=www.boulangerie.domaineprojetadmin.ovh&latest).
-Ce site ne sera que peux consulter et n'a pas de grand intérêt à être hacker. En effet les informations utilisateurs rentrés sont déjà très certainement pour la grande majorité dans des bases de données hacker. Ce qui ne les rends plus si sensible. Ensuite même si le pirate venait à supprimer des données, pour les produits de la boulangerie ils seraient vite remis en place. Pour ce qui est de la suppression des commandes, le boulanger reçoit un mail avec chaque commande ce qui rend l'utilisation de la table de commande en base de donnée optionnel. 
+Nous pensons que la confidentialité des données est correcte étant donné la [note reçue](https://www.ssllabs.com/ssltest/analyze.html?d=www.boulangerie.domaineprojetadmin.ovh&latest).
+Ce site ne sera que peu consulté et n'a pas de grand intérêt à être hacké. En effet, les informations utilisateurs rentrées sont déjà très certainement pour la grande majorité dans des bases de données hacker, ce qui ne les rend plus si sensibles. Ensuite, même si le pirate venait à supprimer des données, les produits de la boulangerie seraient vite remis en place. Pour ce qui est de la suppression des commandes, le boulanger reçoit un mail avec chaque commande ce qui rend l'utilisation de la table de commandes en base de données optionnelles. 
 
-Au vu de tout ces paramètres, nous pensons que la sécurisation est convenable pour un site de cette ampleur.
+Au vu de tous ces paramètres, nous pensons que la sécurisation est convenable pour un site de cette ampleur.
