@@ -38,7 +38,6 @@ Le gestionnaire de tâches a été difficile à prendre en main au début mais u
 | Wiki          |      32h   |     
 | **Total**     |   **239h** |   
 
-[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
 Ce projet a demandé énormément de temps pour sa réalisation. Au départ, nous avions tablé sur 60h de travail par personne mais ce travail a demandé au moins 222h. Nous sommes satisfaits du résultat obtenu même s'il reste encore des points à parfaire. Malheureusement, le temps n'étant pas infini, nous pouvons quand même être fiers du résultat obtenu. 
 
@@ -47,6 +46,7 @@ Tous les membres du groupe n'ont pas eu la même quantité d'heures de travail c
 
 # Bilans individuels
 
-Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours. 
+ 
+Grégoire Antoine
 
 Je suis très satisfait du travail réalisé. Même si la réalisation de ce projet n'a pas été de tout repos, je suis fier de ce que j'ai appris et accompli durant ces deux derniers mois.
