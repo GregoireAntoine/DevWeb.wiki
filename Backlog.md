@@ -1,27 +1,27 @@
-|Titre|Product Backlog Item|Utilisateur|
-|-----|-----|-----|
-|Authentifier l'utilisateur|En tant qu'utilisateur enregistré, je souhaite me connecter à mon compte afin de pouvoir commander des produits et consulter les informations de mon compte.|utilisateur enregistré|
-|Consulter son compte|En tant qu'utilisateur enregistré, je souhaite consulter mon compte afin de pouvoir voir mes informations personnelles et mes commandes passées.| utilisateur enregistré|
-|Ajouter un produit|En tant qu'administrateur, je souhaite ajouter un produit afin qu'il soit disponible à la vente en ligne.|administrateur|
-|Visualiser l'ensemble des produits dans la plateforme d'administration|En tant qu'administrateur, je souhaite voir l'ensemble de mes produits afin de savoir ce qui est disponible dans mon catalogue.|administrateur|
-|Mettre à jour un produit|En tant qu'administrateur, je souhaite mettre à jour un produit afin de maintenir mon catalogue à jour (modification de prix, modification d'images, accessibilité sur le site, etc.)|administrateur|
-|Rechercher un produit|En tant qu'administrateur, je souhaite rechercher un produit par son nom dans la plateforme d'administration afin de gagner du temps dans mes recherches.|administrateur|
-|Créer un utilisateur "administrateur"|En tant qu'administrateur, je souhaite créer des utilisateurs avec des profils administrateurs afin de m'aider dans la gestion du site.|administrateur |
-|Supprimer un utilisateur|En tant qu'administrateur, je souhaite supprimer un utilisateur afin d'enlever des utilisateurs inactifs et permettre à l'utilisateur d'exercer son droit à l'oubli (RGPD).|administrateur |
+|Titre|Product Backlog Item|Utilisateur|Auteur|
+|-----|-----|-----|-----|
+|Authentifier l'utilisateur|En tant qu'utilisateur enregistré, je souhaite me connecter à mon compte afin de pouvoir commander des produits et consulter les informations de mon compte.|utilisateur enregistré|Grégoire Antoine|
+|Consulter son compte|En tant qu'utilisateur enregistré, je souhaite consulter mon compte afin de pouvoir voir mes informations personnelles et mes commandes passées.| utilisateur enregistré|Grégoire Antoine|
+|Ajouter un produit|En tant qu'administrateur, je souhaite ajouter un produit afin qu'il soit disponible à la vente en ligne.|administrateur|Grégoire Antoine|
+|Visualiser l'ensemble des produits dans la plateforme d'administration|En tant qu'administrateur, je souhaite voir l'ensemble de mes produits afin de savoir ce qui est disponible dans mon catalogue.|administrateur|Grégoire Antoine|
+|Mettre à jour un produit|En tant qu'administrateur, je souhaite mettre à jour un produit afin de maintenir mon catalogue à jour (modification de prix, modification d'images, accessibilité sur le site, etc.)|administrateur|Grégoire Antoine|
+|Rechercher un produit|En tant qu'administrateur, je souhaite rechercher un produit par son nom dans la plateforme d'administration afin de gagner du temps dans mes recherches.|administrateur|Grégoire Antoine|
+|Créer un utilisateur "administrateur"|En tant qu'administrateur, je souhaite créer des utilisateurs avec des profils administrateurs afin de m'aider dans la gestion du site.|administrateur |Grégoire Antoine|
+|Supprimer un utilisateur|En tant qu'administrateur, je souhaite supprimer un utilisateur afin d'enlever des utilisateurs inactifs et permettre à l'utilisateur d'exercer son droit à l'oubli (RGPD).|administrateur |Grégoire Antoine|
 |Visualiser les commandes|En tant qu'administrateur, je souhaite voir les commandes afin de prévoir au mieux leur préparation.| administrateur |
-|Visualiser les produits dans le site web|En tant qu'utilisateur enregistré, je souhaite voir l'entièreté des produits disponibles à la vente afin de les ajouter à mon panier.|utilisateur enregistré|
-|Visualiser les produits dans le site web|En tant qu'utilisateur non enregistré, je souhaite voir l'entièreté des produits disponibles à la vente afin de me renseigner sur la gamme de produits proposés.|utilisateur non enregistré|
-|Ajouter un produit au panier|En tant qu'utilisateur enregistré, je souhaite ajouter un produit dans mon panier afin de le commander|utilisateur enregistré|
-|Visualiser le panier|En tant qu'utilisateur enregistré, je souhaite voir mon panier afin de faire des modifications préalables.|utilisateur enregistré|
-|Valider une commande|En tant qu'utilisateur enregistré, je souhaite valider ma commande afin d'avoir les produits que je souhaite.|utilisateur enregistré|
-|Envoyer mail de confirmation de la commande|En tant qu'utilisateur enregistré, je souhaite recevoir un mail de confirmation afin d'avoir une trace de ma commande.|utilisateur enregistré |
-|Mail de notification|En tant qu'administrateur, je souhaite recevoir un mail afin d'être au courant des commandes reçues.|administrateur|
-|Créer un compte utilisateur|En tant qu'utilisateur non enregistré, je souhaite créer un compte afin de pouvoir commander.|utilisateur non enregistré|
-|Contacter la boulangerie par le site web|En tant qu'utilisateur non enregistré, je souhaite envoyer un message à l'administrateur afin de communiquer avec lui.|utilisateur enregistré|
-|Supprimer une commande passée sur le site web|En tant qu'utilisateur enregistré, je souhaite supprimer une commande déjà passée afin qu'elle ne soit plus prise en compte.|utilisateur enregistré|
-|Afficher les conditions générales de vente|En tant qu'utilisateur non enregistré, je souhaite avoir une page de conditions générales de vente afin d'être informer des règles suivies par le site web.|utilisateur non enregistré|
-|Informations générales boulangerie|En tant qu'utilisateur non enregistré, je souhaite avoir les informations générales de la boulangerie ( horaire, adresse,...) afin d'être renseigné au mieux sur la boulangerie.|utilisateur non enregistré|
-|Visualiser les meilleurs ventes|En tant qu'utilisateur non enregistré, je souhaite être informé des meilleures ventes afin d'être aidé dans mon choix.|utilisateur non enregistré|
+|Visualiser les produits dans le site web|En tant qu'utilisateur enregistré, je souhaite voir l'entièreté des produits disponibles à la vente afin de les ajouter à mon panier.|utilisateur enregistré|Grégoire Antoine|
+|Visualiser les produits dans le site web|En tant qu'utilisateur non enregistré, je souhaite voir l'entièreté des produits disponibles à la vente afin de me renseigner sur la gamme de produits proposés.|utilisateur non enregistré|Grégoire Antoine|
+|Ajouter un produit au panier|En tant qu'utilisateur enregistré, je souhaite ajouter un produit dans mon panier afin de le commander|utilisateur enregistré|Grégoire Antoine|
+|Visualiser le panier|En tant qu'utilisateur enregistré, je souhaite voir mon panier afin de faire des modifications préalables.|utilisateur enregistré|Grégoire Antoine|
+|Valider une commande|En tant qu'utilisateur enregistré, je souhaite valider ma commande afin d'avoir les produits que je souhaite.|utilisateur enregistré|Grégoire Antoine|
+|Envoyer mail de confirmation de la commande|En tant qu'utilisateur enregistré, je souhaite recevoir un mail de confirmation afin d'avoir une trace de ma commande.|utilisateur enregistré |Grégoire Antoine|
+|Mail de notification|En tant qu'administrateur, je souhaite recevoir un mail afin d'être au courant des commandes reçues.|administrateur|Grégoire Antoine|
+|Créer un compte utilisateur|En tant qu'utilisateur non enregistré, je souhaite créer un compte afin de pouvoir commander.|utilisateur non enregistré|Grégoire Antoine|
+|Contacter la boulangerie par le site web|En tant qu'utilisateur non enregistré, je souhaite envoyer un message à l'administrateur afin de communiquer avec lui.|utilisateur enregistré|Grégoire Antoine|
+|Supprimer une commande passée sur le site web|En tant qu'utilisateur enregistré, je souhaite supprimer une commande déjà passée afin qu'elle ne soit plus prise en compte.|utilisateur enregistré|Grégoire Antoine|
+|Afficher les conditions générales de vente|En tant qu'utilisateur non enregistré, je souhaite avoir une page de conditions générales de vente afin d'être informer des règles suivies par le site web.|utilisateur non enregistré|Grégoire Antoine|
+|Informations générales boulangerie|En tant qu'utilisateur non enregistré, je souhaite avoir les informations générales de la boulangerie ( horaire, adresse,...) afin d'être renseigné au mieux sur la boulangerie.|utilisateur non enregistré|Grégoire Antoine|
+|Visualiser les meilleurs ventes|En tant qu'utilisateur non enregistré, je souhaite être informé des meilleures ventes afin d'être aidé dans mon choix.|utilisateur non enregistré|Grégoire Antoine|
 # Liste des utilisateurs
 
 * Administrateur : Il s'agit du boulanger. Il aura un accès à l'administrateur, à son site internet.
