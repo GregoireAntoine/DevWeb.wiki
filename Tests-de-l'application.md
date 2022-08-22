@@ -69,7 +69,11 @@ Test d'intégration :
 # Tests individuels
 
 ## Grégoire Antoine
-- Mon US 18 est testée avec des tests unitaires et est sujet à un test end-to-end. Malgré l'absence de test pour l'entièreté du projet, mon US ainsi que 2 autres sont testées à travers les tests unitaires mis en place. Les tests end-to-ends tests deux fonctionnalités du site web bien distinctes.  
+- Mon US 18 est testée avec des tests unitaires et est sujet à un test end-to-end. Malgré l'absence de test pour l'entièreté du projet, mon US ainsi que 2 autres sont testées à travers les tests unitaires mis en place. Les tests end-to-ends tests deux fonctionnalités du site web bien distinctes.
+
+Au vu de la quantité de travail nécessaire à al réalisation de ce projet je pense que le nombre de tests fournit est correct.
+
+  
 - [Lien code Add Cart non visible for non authenticate](https://github.com/GregoireAntoine/DevWeb/blob/main/test_boulangerie/tests/e2e_add_cart_non_visible.js)
 - [Lien code test_message](https://github.com/GregoireAntoine/DevWeb/blob/main/test_boulangerie/tests/e2e_send_message.js)
 - [Lien code de test python](https://github.com/GregoireAntoine/DevWeb/blob/main/boulangerie/boulangerie/tests)
