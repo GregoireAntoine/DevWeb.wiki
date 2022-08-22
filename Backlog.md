@@ -8,7 +8,7 @@
 |Rechercher un produit|En tant qu'administrateur, je souhaite rechercher un produit par son nom dans la plateforme d'administration afin de gagner du temps dans mes recherches.|administrateur|
 |Créer un utilisateur "administrateur"|En tant qu'administrateur, je souhaite créer des utilisateurs avec des profils administrateurs afin de m'aider dans la gestion du site.|administrateur |
 |Supprimer un utilisateur|En tant qu'administrateur, je souhaite supprimer un utilisateur afin d'enlever des utilisateurs inactifs et permettre à l'utilisateur d'exercer son droit à l'oubli (RGPD).|administrateur |
-|Visualiser les commandes|En tant qu'administrateur, je souhaite voir les commandes afin prévoir au mieux leur préparation.| administrateur |
+|Visualiser les commandes|En tant qu'administrateur, je souhaite voir les commandes afin de prévoir au mieux leur préparation.| administrateur |
 |Visualiser les produits dans le site web|En tant qu'utilisateur enregistré, je souhaite voir l'entièreté des produits disponibles à la vente afin de les ajouter à mon panier.|utilisateur enregistré|
 |Visualiser les produits dans le site web|En tant qu'utilisateur non enregistré, je souhaite voir l'entièreté des produits disponibles à la vente afin de me renseigner sur la gamme de produits proposés.|utilisateur non enregistré|
 |Ajouter un produit au panier|En tant qu'utilisateur enregistré, je souhaite ajouter un produit dans mon panier afin de le commander|utilisateur enregistré|
