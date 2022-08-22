@@ -68,7 +68,7 @@ Test d'intégration :
 
 # Tests individuels
 
-## Etudiant 1
+## Grégoire Antoine
 - Mon US 18 est testée avec des test unitaire et est sujet à un test end-2-end.
 - [Lien code Add Cart non visible for non authenticate](https://github.com/GregoireAntoine/DevWeb/blob/main/test_boulangerie/tests/e2e_add_cart_non_visible.js)
 - [Lien code test_message](https://github.com/GregoireAntoine/DevWeb/blob/main/test_boulangerie/tests/e2e_send_message.js)
