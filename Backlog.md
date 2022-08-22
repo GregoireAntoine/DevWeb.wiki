@@ -184,7 +184,41 @@ US-10
 ### Découpe en tâches
 * Mettre en place la page affichant les produits
 * Mettre en place une api permettant de récupérer les produits disponible.
+***
 
+## Ajouter un produit au panier
+### Numéro de l'US
+US-12
+
+### Description
+**En tant que** utilisateur enregistré<br>
+**je souhaite** ajouter un produit dans mon panier <br>
+**afin** de le commander
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : l'utilisateur est authentifier 
+**Etant donné** l'utilisateur est authentifié   <br>
+**Quand** il clique sur le bouton "ajouter au panier" d'un produit,<br>
+**Alors** le produit est rajouter à son panier<br>
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+### Découpe en tâches
+* Mettre en place le panier.
+* Créer une page produit
+* Créer un bouton d'ajout au panier
+* Créer une liste permettant de sélectionner la quantité.
 ***
 ## Visualiser les commandes 
 ### Numéro de l'US
@@ -477,41 +511,7 @@ US-11
 * Mettre en place une api permettant de récupérer les produits disponible.
 
 
-***
 
-## Ajouter un produit au panier
-### Numéro de l'US
-US-12
-
-### Description
-**En tant que** utilisateur enregistré<br>
-**je souhaite** ajouter un produit dans mon panier <br>
-**afin** de le commander
-
-#### Maquettes
-
-### Critère d'acceptation : 
-
-#### Scénario 1 : l'utilisateur est authentifier 
-**Etant donné** l'utilisateur est authentifié   <br>
-**Quand** il clique sur le bouton "ajouter au panier" d'un produit,<br>
-**Alors** le produit est rajouter à son panier<br>
-
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-15 points
-### Découpe en tâches
-* Mettre en place le panier.
-* Créer une page produit
-* Créer un bouton d'ajout au panier
-* Créer une liste permettant de sélectionner la quantité.
 
 ***
 ## Visualiser le panier
