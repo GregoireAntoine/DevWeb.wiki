@@ -22,6 +22,7 @@
 |Afficher les conditions générales de vente|En tant qu'utilisateur non enregistré, je souhaite avoir une page de conditions générales de vente afin d'être informer des règles suivies par le site web.|utilisateur non enregistré|Grégoire Antoine|
 |Informations générales boulangerie|En tant qu'utilisateur non enregistré, je souhaite avoir les informations générales de la boulangerie ( horaire, adresse,...) afin d'être renseigné au mieux sur la boulangerie.|utilisateur non enregistré|Grégoire Antoine|
 |Visualiser les meilleurs ventes|En tant qu'utilisateur non enregistré, je souhaite être informé des meilleures ventes afin d'être aidé dans mon choix.|utilisateur non enregistré|Grégoire Antoine|
+|Modifier une commande passée|En tant qu'utilisateur, je souhaite pouvoir modifier les quantités de ma commande après avoir effectuer celle ci|utilisateur enregistré|Francois Temmerman|
 # Liste des utilisateurs
 
 * Administrateur : Il s'agit du boulanger. Il aura un accès à l'administrateur, à son site internet.
@@ -876,6 +877,16 @@ US-22
 **Alors** il voit les produits les plus vendus. <br>
 
 
+## Modifier une commandeeffectuer
+### Numéro de l'US
+US-23
+
+### Description
+**En tant que** utilisateur enregistré <br>
+**je souhaite** pouvoir modifier ma commande après avoir valider celle-ci <br>
+**afin** de pouvoir modifier une éventuelle erreur.
+
+#### Scénario 1 : l'utilisateur  enregistré voit dans son profil les commandes passée et dispose d'un bouton qui affiche un champ texte pour y indiquer la quantité à modifier.
 
 
 ### Definition of done
