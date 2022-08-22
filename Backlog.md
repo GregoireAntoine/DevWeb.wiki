@@ -91,7 +91,7 @@ US-04
 #### Scénario 1 : L'administrateur consulte les produits dans son catalogue
 **Etant donné** que l'administrateur est authentifié<br> 
 **Quand** il accède à la page listant les produits<br>
-**Alors** il voit apparaitre la liste des produits présent dans son catalogue en ligne. <br>
+**Alors** il voit apparaitre la liste des produits présents dans son catalogue en ligne. <br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -122,16 +122,16 @@ US-07
 ### Critère d'acceptation : 
 
 
-#### Scénario 1 : L'administrateur créé un utilisateur et il n'existe pas dans le système
+#### Scénario 1 : L'administrateur crée un utilisateur et il n'existe pas dans le système
 **Etant donné** que l'administrateur est authentifié,<br>
 **et** qu'il accède à la page des utilisateurs,<br>
-**Quand** il rempli les informations nécessaire à la création d'un utilisateur et qu'il clique sur créer <br>
+**Quand** il remplit les informations nécessaires à la création d'un utilisateur et qu'il clique sur créer <br>
 **Alors** il voit apparaitre un message de succès lui indiquant que l'utilisateur est bien créé.<br>
 
-#### Scénario 2: L'administrateur créé un utilisateur et il existe déjà dans le système
+#### Scénario 2: L'administrateur crée un utilisateur et il existe déjà dans le système
 **Etant donné** que l'administrateur est authentifié,<br>
 **et** qu'il accède à la page des utilisateurs,<br>
-**Quand** il rempli les informations nécessaire à la création d'un utilisateur et qu'il clique sur créer <br>
+**Quand** il remplit les informations nécessaires à la création d'un utilisateur et qu'il clique sur créer <br>
 **Alors** il voit apparaitre un message d'erreur lui indiquant que l'utilisateur existe déjà.<br>
 
 ### Definition of done
@@ -146,7 +146,7 @@ US-07
 ### Découpe en tâches
 * Mettre en place le système d'administration de django.
 * Mettre en place la page d'utilisateur
-* Permettre l'ajout d'utilisateur.
+* Permettre l'ajout d'utilisateurs.
 * Mettre contrainte d'unicité sur le nom d'utilisateur.
 ***
 ## Visualiser les commandes 
@@ -165,7 +165,7 @@ US-09
 #### Scénario 1 : L'administrateur visualise les commandes  
 **Etant donné** que l'administrateur est authentifié,<br>
 **Quand** il accède à la page des commandes ,<br>
-**Alors** il voit apparaitre une liste avec toute les commandes,<br>
+**Alors** il voit apparaitre une liste avec toutes les commandes,<br>
 
 
 
@@ -201,7 +201,7 @@ US-10
 #### Scénario 1 : L'utilisateur enregistré visualise les différents produits à la vente  
 **Etant donné** que l'utilisateur est authentifié,   <br>
 **Quand** il clique dans la barre de navigation sur les produits<br>
-**Alors**il redirigé vers la page des produits qui sont en vente,<br>
+**Alors**il est redirigé vers la page des produits qui sont en vente,<br>
 **et** peut ajouter les produits à son panier avec la quantité souhaitée <br>
 
 
@@ -217,7 +217,7 @@ US-10
 15 points
 ### Découpe en tâches
 * Mettre en place la page affichant les produits
-* Mettre en place une api permettant de récupérer les produits disponible.
+* Mettre en place une api permettant de récupérer les produits disponibles.
 ***
 ## Visualiser les produits dans le site web 
 ### Numéro de l'US
@@ -235,7 +235,7 @@ US-11
 #### Scénario 1 : L'utilisateur visualise les différents produits à la vente  
 **Etant donné** que l'utilisateur n'est pas authentifié,   <br>
 **Quand** il clique dans la barre de navigation sur les produits<br>
-**Alors**il redirigé vers la page des produits qui sont en vente.<br>
+**Alors**il est redirigé vers la page des produits qui sont en vente.<br>
 
 
 ### Definition of done
@@ -249,7 +249,7 @@ US-11
 15 points
 ### Découpe en tâches
 * Mettre en place la page affichant les produits
-* Mettre en place une api permettant de récupérer les produits disponible.
+* Mettre en place une api permettant de récupérer les produits disponibles.
 
 
 
@@ -269,10 +269,10 @@ US-12
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : l'utilisateur est authentifier 
+#### Scénario 1 : l'utilisateur est authentifié 
 **Etant donné** l'utilisateur est authentifié   <br>
 **Quand** il clique sur le bouton "ajouter au panier" d'un produit,<br>
-**Alors** le produit est rajouter à son panier<br>
+**Alors** le produit est rajouté à son panier<br>
 
 
 ### Definition of done
@@ -308,7 +308,7 @@ US-13
 **Etant donné** que l'utilisateur est authentifié,   <br>
 **Quand** je clique dans la barre de navigation sur l'icône du panier <br>
 **Alors** il est redirigé vers la page panier,<br>
-**et** voit les produits qu'il à ajouter à son panier ( Nom, prix, quantité ). <br>
+**et** voit les produits qu'il a ajouté à son panier ( Nom, prix, quantité ). <br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -360,7 +360,7 @@ US-14
 * Créer la page de `checkout` 
 * Créer la page de récupération de date 
 * Créer l'api de mise en db de la commande
-* Créer l'api d'envoie de message de confirmation
+* Créer l'api d'envoi de message de confirmation
 * Créer le page de confirmation de commande
 * Créer le message d'erreur
 
@@ -381,7 +381,7 @@ US-16
 #### Scénario 1 : Une commande est passée
 **Etant donné** une commande est passée,   <br>
 **Quand** je regarde mes mails <br>
-**Alors** j'ai reçu un mail contenant une commande et toutes ces informations.<br>
+**Alors** j'ai reçu un mail contenant une commande et toutes ses informations.<br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -394,7 +394,7 @@ US-16
 15 points
 
 ### Découpe en tâches
-* Mettre en place l'envoie de mail
+* Mettre en place l'envoi de mails
 
 
 ***
@@ -513,7 +513,7 @@ US-19
 
 ### Découpe en tâches
 * Mettre en place la page de compte US-
-* Avoir mit en place US-02
+* Avoir mis en place US-02
 
 
 ***
@@ -619,18 +619,18 @@ US-08
 ### Critère d'acceptation : 
 
 #### Scénario 1 : L'administrateur reçoit une demande de suppression de compte et l'utilisateur existe dans le système.
-**Etant donné** que l'administrateur à reçu une demande de suppression de compte avec le nom de l'utilisateur à supprimer, <br>
+**Etant donné** que l'administrateur a reçu une demande de suppression de compte avec le nom de l'utilisateur à supprimer, <br>
 **et** que l'administrateur est authentifié,<br>
 **et** qu'il accède à la page des utilisateurs,
 **Quand** il recherche l'utilisateur par son nom,<br>
 **et** qu'il clique sur rechercher, <br>
 **et** qu'il obtient un utilisateur<br>
-**et** qu'il cliquer sur le bouton supprimer<br>
+**et** qu'il clique sur le bouton supprimer<br>
 **Alors** l'utilisateur est supprimé,<br>
 
 
 #### Scénario 2 : L'administrateur reçoit une demande de suppression de compte et l'utilisateur n'existe pas dans le système.
-**Etant donné** que l'administrateur à reçu une demande de suppression de compte avec le nom de l'utilisateur à supprimer, <br>
+**Etant donné** que l'administrateur a reçu une demande de suppression de compte avec le nom de l'utilisateur à supprimer, <br>
 **et** que l'administrateur est authentifié,<br>
 **et** qu'il accède à la page des utilisateurs,<br>
 **Quand** il recherche l'utilisateur par son nom,<br>
@@ -641,10 +641,10 @@ US-08
 #### Scénario 3 : L'administrateur supprime les utilisateurs inactifs
 **Etant donné** que l'administrateur est authentifié<br>
 **et** qu'il accède à la page des utilisateurs<br>
-**Quand** il recherche les utilisateurs s'étant connecté depuis plus d'un 1 an. <br>
-**et** qu'il les sélectionnes <br>
+**Quand** il recherche les utilisateurs s'étant connectés depuis plus d'un 1 an. <br>
+**et** qu'il les sélectionne <br>
 **et** qu'il clique sur le bouton supprimer
-**Alors** L'utilisateurs ne sont plus présent sur le système. <br>
+**Alors** Les utilisateurs ne sont plus présents sur le système. <br>
 
 ### Definition of done
 * Product owner accepte l'US.
@@ -677,7 +677,7 @@ US-15
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : L'utilisateur enregistré à valider sa commande et reçoit un mail de confirmation
+#### Scénario 1 : L'utilisateur enregistré a validé sa commande et reçoit un mail de confirmation
 **Etant donné** que l'utilisateur est authentifié,   <br>
 **et** que sa commande est valide <br>
 **Quand** sa commande est enregistée <br>
@@ -694,8 +694,8 @@ US-15
 10 points
 
 ### Découpe en tâches
-* Mettre en place l'envoie de mail
-* Mettre en place l'enregistrement de commande 
+* Mettre en place l'envoi de mails
+* Mettre en place l'enregistrement de commandes 
 
 
 
@@ -788,15 +788,15 @@ US-20
 
 ### Description
 **En tant que** utilisateur non enregistré,<br>
-**je souhaite** avoir une page de conditions générale de vente <br>
-**afin** d'être informer des règles suivies par le site web.
+**je souhaite** avoir une page de conditions générales de vente <br>
+**afin** d'être informé des règles suivies par le site web.
 
 #### Maquettes
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/cdv.PNG)
 ### Critère d'acceptation : 
 
-#### Scénario 1 : l'utilisateur non enregistré se rend sur la page des conditions générales de ventes
-**Etant donné** que l'utilisateur est non authentifier   <br>
+#### Scénario 1 : l'utilisateur non enregistré se rend sur la page des conditions générales de vente
+**Etant donné** que l'utilisateur est non authentifié   <br>
 **Quand** il clique sur le bouton CDV<br>
 **Alors** il est redirigé vers la page de conditions générales de vente .<br>
 
@@ -813,7 +813,7 @@ US-20
 5 points
 
 ### Découpe en tâches
-* Mettre en place la page de conditions générale de vente
+* Mettre en place la page des conditions générales de vente
 
 
 ***
@@ -832,11 +832,11 @@ US-21
 
 ### Critère d'acceptation : 
 
-#### Scénario 1 : l'utilisateur non enregistré se rend sur la page d'acceuil
+#### Scénario 1 : l'utilisateur non enregistré se rend sur la page d'accueil
 **Etant donné** que l'utilisateur n'est pas authentifié,   <br>
 **Quand** il clique sur le bouton doratiotto<br>
-**Alors** il arrive sur la page d'acceuil<br>
-**et** y trouve toutes les infromations à propos de la boulangerie.
+**Alors** il arrive sur la page d'accueil<br>
+**et** y trouve toutes les informations à propos de la boulangerie.
 
 
 
@@ -852,18 +852,18 @@ US-21
 10 points
 
 ### Découpe en tâches
-* Mettre en place la page d'acceuil
+* Mettre en place la page d'accueil
 * Mettre en place la section d'informations générales.
 
 
 
-## Visualiser les meilleurs ventes
+## Visualiser les meilleures ventes
 ### Numéro de l'US
 US-22
 
 ### Description
 **En tant que** utilisateur non enregistré <br>
-**je souhaite** être informé des meilleurs ventes. <br>
+**je souhaite** être informé des meilleures ventes. <br>
 **afin** d'être aidé dans mon choix.
 
 #### Maquettes
@@ -871,8 +871,8 @@ US-22
 ### Critère d'acceptation : 
 
 #### Scénario 1 : l'utilisateur non enregistré voit les meilleures ventes
-**Etant donné** l'utilisateur n'est pas authentifier,   <br>
-**Quand** il se trouve sur la page d'acceuil<br>
+**Etant donné** l'utilisateur n'est pas authentifié,   <br>
+**Quand** il se trouve sur la page d'accueil<br>
 **Alors** il voit les produits les plus vendus. <br>
 
 
@@ -889,5 +889,5 @@ US-22
 10 points
 
 ### Découpe en tâches
-* Créer la page d'acceuil
+* Créer la page d'accueil
 * Mettre la section des meilleures ventes
