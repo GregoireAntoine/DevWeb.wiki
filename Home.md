@@ -44,7 +44,7 @@ La boulangerie Dorattio a exprimé le besoin d’avoir un site web de réservati
 
 # Organisation du groupe
 
-Une première réunion à été fixée le 1/07/2022 afin de:
+Une première réunion a été fixée le 1/07/2022 afin de:
 - Discuter du sujet du projet
 - Définir un canal de communication
 - Se répartir les différentes tâches
