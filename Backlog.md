@@ -149,7 +149,41 @@ US-07
 * Permettre l'ajout d'utilisateur.
 * Mettre contrainte d'unicité sur le nom d'utilisateur.
 ***
+## Visualiser les commandes 
+### Numéro de l'US
+US-09
 
+### Description
+**En tant qu'** administrateur <br>
+**je souhaite** voir les commandes <br>
+**afin** prévoir au mieux leurs préparations.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : L'administrateur visualise les commandes  
+**Etant donné** que l'administrateur est authentifié,<br>
+**Quand** il accède à la page des commandes ,<br>
+**Alors** il voit apparaitre une liste avec toute les commandes,<br>
+
+
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+5 points
+### Découpe en tâches
+* Mettre en place le système d'administration de django.
+* Mettre en place la page de commande.
+
+***
 
 ## Visualiser les produits dans le site web 
 ### Numéro de l'US
@@ -404,40 +438,7 @@ Prérequis : l'utilisateur doit être connecté au système voir US-01.
 
 
 ***
-## Visualiser les commandes 
-### Numéro de l'US
-US-09
 
-### Description
-**En tant qu'** administrateur <br>
-**je souhaite** voir les commandes <br>
-**afin** prévoir au mieux leurs préparations.
-
-#### Maquettes
-
-### Critère d'acceptation : 
-
-#### Scénario 1 : L'administrateur visualise les commandes  
-**Etant donné** que l'administrateur est authentifié,<br>
-**Quand** il accède à la page des commandes ,<br>
-**Alors** il voit apparaitre une liste avec toute les commandes,<br>
-
-
-
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-5 points
-### Découpe en tâches
-* Mettre en place le système d'administration de django.
-* Mettre en place la page de commande.
-***
 ## Authentifier l'utilisateur
 ### Numéro de l'US
 US-01
