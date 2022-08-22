@@ -108,6 +108,47 @@ US-04
 * Avoir une page de produit.
 
 ***
+## Créer un utilisateur "administrateur"
+### Numéro de l'US
+US-07
+
+### Description
+**En tant qu'** administrateur <br>
+**je souhaite** créer des utilisateurs avec des profils administrateurs <br>
+**afin** de m'aider dans la gestion du site.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+
+#### Scénario 1 : L'administrateur créé un utilisateur et il n'existe pas dans le système
+**Etant donné** que l'administrateur est authentifié,<br>
+**et** qu'il accède à la page des utilisateurs,<br>
+**Quand** il rempli les informations nécessaire à la création d'un utilisateur et qu'il clique sur créer <br>
+**Alors** il voit apparaitre un message de succès lui indiquant que l'utilisateur est bien créé.<br>
+
+#### Scénario 2: L'administrateur créé un utilisateur et il existe déjà dans le système
+**Etant donné** que l'administrateur est authentifié,<br>
+**et** qu'il accède à la page des utilisateurs,<br>
+**Quand** il rempli les informations nécessaire à la création d'un utilisateur et qu'il clique sur créer <br>
+**Alors** il voit apparaitre un message d'erreur lui indiquant que l'utilisateur existe déjà.<br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+10 points
+### Découpe en tâches
+* Mettre en place le système d'administration de django.
+* Mettre en place la page d'utilisateur
+* Permettre l'ajout d'utilisateur.
+* Mettre contrainte d'unicité sur le nom d'utilisateur.
+***
 ## Visualiser les commandes 
 ### Numéro de l'US
 US-09
@@ -306,47 +347,7 @@ US -06
 
 ***
 
-## Créer un utilisateur "administrateur"
-### Numéro de l'US
-US-07
 
-### Description
-**En tant qu'** administrateur <br>
-**je souhaite** créer des utilisateurs avec des profils administrateurs <br>
-**afin** de m'aider dans la gestion du site.
-
-#### Maquettes
-
-### Critère d'acceptation : 
-
-
-#### Scénario 1 : L'administrateur créé un utilisateur et il n'existe pas dans le système
-**Etant donné** que l'administrateur est authentifié,<br>
-**et** qu'il accède à la page des utilisateurs,<br>
-**Quand** il rempli les informations nécessaire à la création d'un utilisateur et qu'il clique sur créer <br>
-**Alors** il voit apparaitre un message de succès lui indiquant que l'utilisateur est bien créé.<br>
-
-#### Scénario 2: L'administrateur créé un utilisateur et il existe déjà dans le système
-**Etant donné** que l'administrateur est authentifié,<br>
-**et** qu'il accède à la page des utilisateurs,<br>
-**Quand** il rempli les informations nécessaire à la création d'un utilisateur et qu'il clique sur créer <br>
-**Alors** il voit apparaitre un message d'erreur lui indiquant que l'utilisateur existe déjà.<br>
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-10 points
-### Découpe en tâches
-* Mettre en place le système d'administration de django.
-* Mettre en place la page d'utilisateur
-* Permettre l'ajout d'utilisateur.
-* Mettre contrainte d'unicité sur le nom d'utilisateur.
-***
 
 ## Supprimer un utilisateur 
 ### Numéro de l'US
