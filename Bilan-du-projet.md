@@ -2,7 +2,7 @@
 
 Nous sommes arrivés au bout du projet d'un point de vu technique. Cependant, nous pensons que d'un point de vue artistique, visuel, il est possible de rendre ce projet encore plus beau mais ceci demanderait le travail d'un web designer. 
 
-Le client est très content du résultat définitif du site web et nous aussi, sommes très fiers du travail réalisé et du résultat obtenu.
+Le client est très content du résultat définitif du site web et nous aussi, nous sommes très fiers du travail réalisé et du résultat obtenu.
 ## Points forts du projet
 
 
