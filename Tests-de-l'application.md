@@ -43,6 +43,7 @@ Test d'intégration :
 - [Lien code de test](https://github.com/GregoireAntoine/DevWeb/blob/main/boulangerie/boulangerie/tests/test_api.py)
 
 
+
 ## Tests d'intégration : Bilan 
 
 [Idem]
@@ -59,16 +60,20 @@ Test d'intégration :
 |Add Cart non visible for non authenticate|Url, L'id du bouton d'ajout d'un produit au panier|ok|
 - le code coverage est très faible au vu du manque de temps pour tester tout les aspects du site web.  
 - [Lien code Add Cart non visible for non authenticate](https://github.com/GregoireAntoine/DevWeb/blob/main/test_boulangerie/tests/e2e_add_cart_non_visible.js)
-
+- [Lien code test_message](https://github.com/GregoireAntoine/DevWeb/blob/main/test_boulangerie/tests/e2e_send_message.js)
 ## Bilan général des tests
 
-[Analyse de la qualité de la validation du projet]
+- Les tests sont portés sur des points précis du projet. 
+- Malgré le nombre des tests minimums ont été effectués
 
 # Tests individuels
 
 ## Etudiant 1
+- Mon US 18 est testée avec des test unitaire et est sujet à un test end-2-end.
+- [Lien code Add Cart non visible for non authenticate](https://github.com/GregoireAntoine/DevWeb/blob/main/test_boulangerie/tests/e2e_add_cart_non_visible.js)
+- [Lien code test_message](https://github.com/GregoireAntoine/DevWeb/blob/main/test_boulangerie/tests/e2e_send_message.js)
+- [Lien code de test](https://github.com/GregoireAntoine/DevWeb/blob/main/boulangerie/boulangerie/tests/test_api.py)
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
-[Tableau de valeurs input/output utilisés pour chaque test]
+
+Lez tableaux des valeurs input et ouput se trouve dans les chapitres " Tests end-to-end : Bilan" et " Tests unitaires : Bilan " ci-dessus
 
