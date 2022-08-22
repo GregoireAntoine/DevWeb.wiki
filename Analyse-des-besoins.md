@@ -70,11 +70,11 @@ Le projet est estimé à 60 jours de travail par personne.
 Le projet est défini par différentes fonctionnalités telles que celles reprises dans les besoins fonctionnels et non fonctionnels
 
 # Contacts avec le client
-## 1.Organisation des interactions
+## 1. Organisation des interactions
 Nous avons proposé au client d’adopter une méthodologie de projet AGILE. De cette manière, nous pouvons voir le client plus souvent et vérifier avec lui que cela correspond à ses attentes. 
 De plus, le client était rassuré de savoir que son projet avançait et ravi de voir l’évolution et la valeur ajoutée à chaque fin de sprint.
 
-## 2.Compte-rendu des contacts avec le client
+## 2. Compte-rendu des contacts avec le client
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
