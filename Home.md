@@ -6,7 +6,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 --- | ------------- | ---------- | -------------- 
 Grégoire Antoine | GregoireAntoine | US-01 | US-18
 Biermez Nicolas | Karitchi | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
+Temmerman Francois] | FrancoisT97 | [Lien US] | [Lien US] 
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
 
 
