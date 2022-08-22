@@ -82,8 +82,14 @@ Source: https://betterprogramming.pub/what-will-be-the-best-backend-development-
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/organisation%20django.PNG)
 
 
-
-
+– apps.py : déclare la classe BoulagnerieConfig (sous-classe de django.apps.AppConfig) qui représente l'application Rest CRUD Apis et sa configuration.
+– settings.py : contient les paramètres de notre projet Django : Moteur de base de données, liste INSTALLED_APPS avec le framework Django REST, Tutoriels Application, CORS et MIDDLEWARE.
+– models.py : définit la classe de modèle de données Tutorial (sous-classe de django.db.models.Model).
+– serializers.py : gère la sérialisation et la désérialisation avec les classe propre à chaque table de la base de donnée.
+– views.py : contient des fonctions pour traiter les requêtes HTTP et produire des réponses HTTP (à l'aide des Serializers).
+– urls.py : définit les modèles d'URL ainsi que les fonctions de requête dans les vues.
+- le dossier test contient tous les tests effectués en django.
+- Le dossier API contient tout les fichiers traitant une API.
 
 ### 3. Diagramme de classes UML
 
@@ -221,6 +227,14 @@ Nous avons décidé d'utiliser bootstrap afin de pouvoir utiliser les templates 
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/organisation%20angular.PNG)
 
+- Le dossier app/component contient tout les dossier des différentes pages web. Un dossier équivaut à une page web. Ces dossier sont constitués de 3 fichier page.component.ts, page.component.scss et page.component.html
+> - page.component.ts contient les fonction js et rend la page dynamique
+> - page.component.scss contient le style de la page.component.html
+> - page.component.html contient les éléments à afficher sur le navigateur
+- Le fichier app.module.ts contient tout les modules installés
+- le fichier app-routing.module.ts permet le routage entre les différentes pages web.
+- Le dossier service contient des classes utilisées par diverses page web.
+- 
 ### 4. Apparence
 
 1. page reprenant les produits
