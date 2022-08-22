@@ -1,20 +1,21 @@
 # Bilan de la web app réalisée
 
-Nous sommes arrivés au bout du projet d'un point de vu technique. Cependant nous pensons que d'un point de vue artistique, visuel il est possible de rendre se projet encore plus beau mais ceci n'est pas spécialement évalué dans le cadre de se projet et demanderais le travail d'un web designer. 
+Nous sommes arrivés au bout du projet d'un point de vu technique. Cependant, nous pensons que d'un point de vue artistique, visuel, il est possible de rendre ce projet encore plus beau mais ceci demanderait le travail d'un web designer. 
 
-Ceci dit le client est très content du résultat définitif du site web. Et nous aussi en sommes très fier. 
-## Points fort du projet
+Le client est très content du résultat définitif du site web et nous aussi, sommes très fiers du travail réalisé et du résultat obtenu.
+## Points forts du projet
 
 
 
 
 # Collaboration
 
-La collaboration a été très compliqué étant donné le peu de réaction de certaines personnes quant à la réalisation du projet. La solution si je devais faire un nouveau projet serait composé de deux point, choisir un groupe de travail en fonction des centres d'intérêt de chacun ce qui demande de mieux connaitre les potentiels membre avant de se mettre en groupe. Le deuxième point serait de s'assurer de l'intérêt porté par chacun des membres du groupe à propos du sujet traité pour le projet 
+La collaboration a été très compliquée étant donné le peu de réactions de certaines personnes quant à la réalisation du projet. 
+Pour des projets futurs, cette collaboration pourrait etre améliorée en constituant le groupe de travail en fonction des centres d'intérêt de chacun ce qui demande de mieux connaitre les potentiels de chaque membre avant de se mettre en groupe et en s'assurant de l'intérêt porté par chacun des membres du groupe à propos du sujet traité.
 
 ## Bilan de l'organisation du groupe
 
-L'organisation du groupe à été très mal répartie étant donné le manque d'implication de certaines personnes pour ce projet.
+L'organisation du groupe a été très mal répartie étant donné le manque d'implication de certaines personnes pour ce projet.
 
 ## Bilan de l'utilisation de Git
 
@@ -22,7 +23,7 @@ Git a été utilisé à bon escient. Les commmits étaient complets, détaillés
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
-Le gestionnaire de tâches a été difficile à prendre en main au début mais une fois que l'on a compris comment il fonctionne et sa puissance, il devient un outil très pratique et redoutable dans le déroulement d'un projet collaboratif 
+Le gestionnaire de tâches a été difficile à prendre en main au début mais une fois que l'on a compris comment il fonctionne et sa puissance, il devient un outil très pratique et redoutable dans le déroulement d'un projet collaboratif. 
 
 # Temps consacré au projet 
 
@@ -39,9 +40,9 @@ Le gestionnaire de tâches a été difficile à prendre en main au début mais u
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
-Ce projet à demandé énormément de temps pour sa réalisation. Avec les 222h, au départ nous avions tablé sur 60h de travail par personne, qu'il a demandé nous sommes satisfait du résultat obtenu même si il reste encore des points à parfaire. Malheureusement le temps n'étant pas infini, nous pouvons quand même être fier du résultat obtenu. 
+Ce projet a demandé énormément de temps pour sa réalisation. Au départ, nous avions tablé sur 60h de travail par personne mais ce travail a demandé au moins 222h. Nous sommes satisfaits du résultat obtenu même s'il reste encore des points à parfaire. Malheureusement, le temps n'étant pas infini, nous pouvons quand même être fiers du résultat obtenu. 
 
-Tout le monde n'a pas eu la même quantité d'heure de travail comme peut en attester le tableau reprenant les heures de chaque membres ci-dessus.
+Tous les membres du groupe n'ont pas eu la même quantité d'heures de travail comme peut en attester le tableau reprenant les heures de chacun ci-dessus.
 
 
 # Bilans individuels
