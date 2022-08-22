@@ -50,3 +50,6 @@ Tous les membres du groupe n'ont pas eu la même quantité d'heures de travail c
 Grégoire Antoine
 
 Je suis très satisfait du travail réalisé. Même si la réalisation de ce projet n'a pas été de tout repos, je suis fier de ce que j'ai appris et accompli durant ces deux derniers mois.
+
+Francois Temmerman
+Implication tardive dans le projet, prendre le projet en main n'était de ce fait pas aiser au vu du travail déjà réaliser. Néanmoins j'ai pu apporter des modifications structurelle au code et le rendre plus performant et professionnel. Et y implémenter ma User Story.
