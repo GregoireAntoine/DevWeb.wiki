@@ -15,7 +15,7 @@ Pour des projets futurs, cette collaboration pourrait etre améliorée en consti
 
 ## Bilan de l'organisation du groupe
 
-L'organisation du groupe a été très mal répartie étant donné le manque d'implication de certaines personnes pour ce projet.
+L'organisation du groupe a été difficile à mettre en place étant donné le manque d'implication de certaines personnes pour ce projet.
 
 ## Bilan de l'utilisation de Git
 
