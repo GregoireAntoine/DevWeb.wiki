@@ -40,7 +40,7 @@ Test d'intégration :
 |test_message_rate|`data={'subjeect':"sujet","message":"le message"}`|500|
 
 - le code coverage est très faible au vu du manque de temps pour tester tous les aspects du site web.  
-- [Lien code de test](https://github.com/GregoireAntoine/DevWeb/blob/main/boulangerie/boulangerie/tests/test_api.py)
+- [Lien code de test python](https://github.com/GregoireAntoine/DevWeb/blob/main/boulangerie/boulangerie/tests)
 
 
 
@@ -72,7 +72,7 @@ Test d'intégration :
 - Mon US 18 est testée avec des test unitaire et est sujet à un test end-2-end.
 - [Lien code Add Cart non visible for non authenticate](https://github.com/GregoireAntoine/DevWeb/blob/main/test_boulangerie/tests/e2e_add_cart_non_visible.js)
 - [Lien code test_message](https://github.com/GregoireAntoine/DevWeb/blob/main/test_boulangerie/tests/e2e_send_message.js)
-- [Lien code de test](https://github.com/GregoireAntoine/DevWeb/blob/main/boulangerie/boulangerie/tests/test_api.py)
+- [Lien code de test python](https://github.com/GregoireAntoine/DevWeb/blob/main/boulangerie/boulangerie/tests)
 
 
 Lez tableaux des valeurs input et ouput se trouve dans les chapitres " Tests end-to-end : Bilan" et " Tests unitaires : Bilan " ci-dessus
