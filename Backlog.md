@@ -749,7 +749,7 @@ US-17
 US-18
 
 ### Description
-**En tant que** utilisateur enregistré <br>
+**En tant que** utilisateur non enregistré <br>
 **je souhaite** envoyé un message à l'administrateur <br>
 **afin** de communiquer avec lui.
 
@@ -757,7 +757,7 @@ US-18
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/message%20boulanger.PNG)
 ### Critère d'acceptation : 
 
-#### Scénario 1 L'utilisateur enregistré envoi un message contenant un sujet et un message
+#### Scénario 1 L'utilisateur envoi un message contenant un sujet et un message
 **Etant donné** que l'utilisateur est authentifié,   <br>
 **et** que le message est valide <br>
 **et** que le sujet est valide <br>
