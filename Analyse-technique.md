@@ -7,6 +7,8 @@ Lorsqu'un utilisateur utilise le site, une requête est envoyée depuis angular 
 # Backend
 
 ## 1. Justification du choix 
+Au niveau des framework de développements web, nous avons également analysé Laravel (en php) et des framework avec node js (comme meteor ou express). Notre choix s’est porté sur Django car nous avions besoin de pouvoir effectuer un développement dans des délais courts, sécurisé et dans un langage facile à apprendre.
+
 ### **Réalisé en python** 
 
 Python est un langage réputé pour être facile à apprendre et donc la courbe de progression est accessible. Il bénéficie d’une énorme communauté et d’un nombre croissant de développeurs suite à l’utilisation de Python pour le machine learning ou le data science. Sur stackeoverflow, cette année, on recense que le plus de questions posées concernaient des questions sur python
@@ -58,8 +60,6 @@ Il permet en effet d’éviter:
 Il est régulièrement mis à jour. Des releases de sécurité sont effectués très régulièrement.
 
 Source: https://www.djangoproject.com/weblog/2022/jul/04/security-releases/
-
-Au niveau des framework de développements web, nous avons également analysé Laravel (en php) et des framework avec node js (comme meteor ou express). Notre choix s’est porté sur Django car nous avions besoin de pouvoir effectuer un développement dans des délais courts, sécurisé et dans un langage facile à apprendre.
 
 Au niveau des framework de développements web, nous avons également analysé d’autres framework disponibles dans d’autres technologies, Laravel (en PHP) et des framework avec Node js (comme Meteor ou Express). 
 
