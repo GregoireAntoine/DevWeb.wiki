@@ -48,3 +48,5 @@ Tous les membres du groupe n'ont pas eu la même quantité d'heures de travail c
 # Bilans individuels
 
 Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours. 
+
+Je suis très satisfait du travail réalisé. Même si la réalisation de ce projet n'a pas été de tout repos, je suis fier de ce que j'ai appris et accompli durant ces deux derniers mois.
