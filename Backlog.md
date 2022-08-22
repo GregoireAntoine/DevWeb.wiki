@@ -149,6 +149,43 @@ US-07
 * Permettre l'ajout d'utilisateur.
 * Mettre contrainte d'unicité sur le nom d'utilisateur.
 ***
+
+
+## Visualiser les produits dans le site web 
+### Numéro de l'US
+US-10
+
+### Description
+**En tant que** utilisateur enregistré <br>
+**je souhaite** voir l'entièreté des produits disponibles à la vente <br>
+**afin** de les ajouter à mon panier.
+
+#### Maquettes
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
+### Critère d'acceptation : 
+
+#### Scénario 1 : L'utilisateur enregistré visualise les différents produits à la vente  
+**Etant donné** que l'utilisateur est authentifié,   <br>
+**Quand** il clique dans la barre de navigation sur les produits<br>
+**Alors**il redirigé vers la page des produits qui sont en vente,<br>
+**et** peut ajouter les produits à son panier avec la quantité souhaitée <br>
+
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+### Découpe en tâches
+* Mettre en place la page affichant les produits
+* Mettre en place une api permettant de récupérer les produits disponible.
+
+***
 ## Visualiser les commandes 
 ### Numéro de l'US
 US-09
@@ -406,42 +443,6 @@ US-08
 * Mettre en place la suppression d'un utilisateur
 ***
 
-
-## Visualiser les produits dans le site web 
-### Numéro de l'US
-US-10
-
-### Description
-**En tant que** utilisateur enregistré <br>
-**je souhaite** voir l'entièreté des produits disponibles à la vente <br>
-**afin** de les ajouter à mon panier.
-
-#### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
-### Critère d'acceptation : 
-
-#### Scénario 1 : L'utilisateur enregistré visualise les différents produits à la vente  
-**Etant donné** que l'utilisateur est authentifié,   <br>
-**Quand** il clique dans la barre de navigation sur les produits<br>
-**Alors**il redirigé vers la page des produits qui sont en vente,<br>
-**et** peut ajouter les produits à son panier avec la quantité souhaitée <br>
-
-
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-15 points
-### Découpe en tâches
-* Mettre en place la page affichant les produits
-* Mettre en place une api permettant de récupérer les produits disponible.
-
-***
 
 ## Visualiser les produits dans le site web 
 ### Numéro de l'US
