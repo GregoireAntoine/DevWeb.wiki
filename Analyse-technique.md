@@ -77,7 +77,6 @@ Voici ci-dessous les raisons plus détaillées de notre choix.
 
 Source: https://betterprogramming.pub/what-will-be-the-best-backend-development-framework-for-2021-489652dee555
 
-Source: https://betterprogramming.pub/what-will-be-the-best-backend-development-framework-for-2021-489652dee555
 ### 2. Organisation du code
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/organisation%20django.PNG)
