@@ -220,6 +220,41 @@ US-12
 * Créer un bouton d'ajout au panier
 * Créer une liste permettant de sélectionner la quantité.
 ***
+
+## Visualiser le panier
+### Numéro de l'US
+US-13
+
+### Description
+**En tant que** utilisateur enregistré  <br>
+**je souhaite** voir mon panier <br>
+**afin** de faire des modifications préalables.
+
+#### Maquettes
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/panier.PNG)
+### Critère d'acceptation : 
+
+#### Scénario 1 : L'utilisateur enregistré visualise son panier 
+**Etant donné** que l'utilisateur est authentifié,   <br>
+**Quand** je clique dans la barre de navigation sur l'icône du panier <br>
+**Alors** il est redirigé vers la page panier,<br>
+**et** voit les produits qu'il à ajouter à son panier ( Nom, prix, quantité ). <br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+
+### Découpe en tâches
+* Créer la page affichant le panier 
+* Créer des conditions particulières d'affichage en cas de panier vide.
+* Créer le panier
+***
 ## Visualiser les commandes 
 ### Numéro de l'US
 US-09
@@ -513,40 +548,6 @@ US-11
 
 
 
-***
-## Visualiser le panier
-### Numéro de l'US
-US-13
-
-### Description
-**En tant que** utilisateur enregistré  <br>
-**je souhaite** voir mon panier <br>
-**afin** de faire des modifications préalables.
-
-#### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/panier.PNG)
-### Critère d'acceptation : 
-
-#### Scénario 1 : L'utilisateur enregistré visualise son panier 
-**Etant donné** que l'utilisateur est authentifié,   <br>
-**Quand** je clique dans la barre de navigation sur l'icône du panier <br>
-**Alors** il est redirigé vers la page panier,<br>
-**et** voit les produits qu'il à ajouter à son panier ( Nom, prix, quantité ). <br>
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-15 points
-
-### Découpe en tâches
-* Créer la page affichant le panier 
-* Créer des conditions particulières d'affichage en cas de panier vide.
-* Créer le panier
 
 ***
 
