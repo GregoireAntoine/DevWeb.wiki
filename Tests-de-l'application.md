@@ -57,7 +57,8 @@ Test d'intégration :
 |-----|-----|-----|
 |Send message|Url, l'input du sujet du message, l'input du sujet du texte, le bouton d'envoie du message |ok|
 |Add Cart non visible for non authenticate|Url, L'id du bouton d'ajout d'un produit au panier|ok|
-
+- le code coverage est très faible au vu du manque de temps pour tester tout les aspects du site web.  
+- [Lien code Add Cart non visible for non authenticate](https://github.com/GregoireAntoine/DevWeb/blob/main/test_boulangerie/tests/e2e_add_cart_non_visible.js)
 ## Bilan général des tests
 
 [Analyse de la qualité de la validation du projet]
