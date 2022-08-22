@@ -149,22 +149,31 @@ Pour le processus de commande, j'ai implémenté un fil d'Ariane permettant à l
 **Page de connexion**
 ![page de connexion](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/298965872_433035848789762_4963138027736890583_n.png)
 
+Page simple avec une image à gauche et 2 valeurs à rentré sur la droite dans un format form.
+
 **Page d'enregistrement**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/register%20page.PNG)
+
+Page simple avec une image à gauche et 3 valeurs à rentré sur la droite dans un format form.
 
 **Page de vérification de commande**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/Checkout.PNG)
 
+Un tableau contenant une ligne par produit et listant pour chaque ligne le nom du produit une image correspondante, la quantité du produit avec son prix.
+
 **Page d'entrée de la date de récupération**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/dateorder.PNG)
 
+Page avec une image à gauche et un datepicker sur la droite et deux bouton, suivant ou précédent. 
 **Page affichant les produits à l'utilisateur**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
 
+Les produits sont affichés par ligne de 3 sur un écran d'ordinateur et par ligne de 1 sur les plus petits écran style gsm.
+La barre de navigation se transformera en barre de navigation burger afin de faciliter son utilisation sur petit écran.
 **Page permettant l'envoi d'un message au boulanger**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/message%20boulanger.PNG)
