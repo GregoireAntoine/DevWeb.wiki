@@ -10,7 +10,7 @@ Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à
 
 ## 3. Description du besoin
 
-#### Besoin fonctionnelles
+#### Besoins fonctionnels
 
 **Processus**
 - La validation de la commande doit envoyer une notification au boulanger
@@ -19,7 +19,7 @@ Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à
 
 **Actions de saisie, de modification ou de suppression:**
 - Le client peut ajouter un article à son panier
-- Le client peut modifier la quantité d’article dans son panier
+- Le client peut modifier la quantité d’articles dans son panier
 - Le client peut supprimer un produit dans son panier
 - Le client peut supprimer tout son panier
 - Le client peut encoder une date de réception de la commande
@@ -36,7 +36,7 @@ Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à
 - L’utilisateur est informé sur la nature des données collectées et sa finalité
 - L’utilisateur peut demander la suppression de son compte
 
-#### Besoin non-fonctionnelles
+#### Besoins non-fonctionnels
 
 **Facilité d’utilisation**
 
@@ -54,7 +54,7 @@ Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à
 
 ## 4. Objectif / valeur ajoutée du projet pour le client
 
-Grâce au site web développé, le boulanger pourra se consacrer à son coeur de métier, la cuisine et la préparation de ses produits. Les notifications reçues directement sur son téléphone lui permettant de continuellement travailler à flux tendu. Cela lui donnera donc un gain de temps important.
+Grâce au site web développé, le boulanger pourra se consacrer à son corps de métier, la cuisine et la préparation de ses produits. Les notifications reçues directement sur son téléphone lui permettant de continuellement travailler à flux tendu. Cela lui donnera donc un gain de temps important.
 
 ## 5. Contraintes
 
@@ -64,14 +64,14 @@ Le projet doit être disponible pour la rentrée académique 2022.
 
 **Contrainte de coût**
 
-Le projet est estimé à 60 jours de travaille par personne.
+Le projet est estimé à 60 jours de travail par personne.
 
 **Contrainte de portée**
-Le projet est définit par différentes fonctionnalités tels que celle reprises dans les besoins fonctionnelles et non fonctionnelles
+Le projet est défini par différentes fonctionnalités telles que celles reprises dans les besoins fonctionnels et non fonctionnels
 
 # Contacts avec le client
 ## 1.Organisation des interactions
-Nous avons proposé au client d’adapter une méthodologie de projet AGILE. De cette manière, nous pouvons voir le client plus souvent et vérifier avec lui que cela correspond à ses attentes. 
+Nous avons proposé au client d’adopter une méthodologie de projet AGILE. De cette manière, nous pouvons voir le client plus souvent et vérifier avec lui que cela correspond à ses attentes. 
 De plus, le client était rassuré de savoir que son projet avançait et ravi de voir l’évolution et la valeur ajoutée à chaque fin de sprint.
 
 ## 2.Compte-rendu des contacts avec le client
@@ -80,11 +80,11 @@ De plus, le client était rassuré de savoir que son projet avançait et ravi de
 |--------------|-----------------------|--------------------|
 |01/07/2022|Fonctionnalité du site |Décision des tâches que le site devra pouvoir effectuer|
 | 03/07/2022 | Réflexion sur le design| Choix des couleurs et des templates|
-|10/07/2022|Discussion ajout d'autres fonctionnalités et Récupération de tout les produits que le boulanger veut mettre sur le site | Validation du client pour autres fonctionnalités|
-|17/07/2022|Démo de la page qui affiche les produits | Client demande page plus aéré|
+|10/07/2022|Discussion ajout d'autres fonctionnalités et Récupération de tous les produits que le boulanger veut mettre sur le site | Validation du client pour autres fonctionnalités|
+|17/07/2022|Démo de la page qui affiche les produits | Client demande page plus aérée|
 | 24/07/2022   |Démo de la page qui affiche les produits, le tri des produits par catégorie       | Validation de la satisfaction des attentes du client|
-|07/08/2022|Démo du panier et page d'acceuil |Validation de la satisfaction des attentes du client|
-|14/08/2022|Démo de l'envoie de la commande et de django admin lui permettant de voir toutes ces commandes|Validation de la satisfaction des attentes du client|
+|07/08/2022|Démo du panier et page d'accueil |Validation de la satisfaction des attentes du client|
+|14/08/2022|Démo de l'envoi de la commande et de django admin lui permettant de voir toutes ses commandes |Validation de la satisfaction des attentes du client|
 |21/08/2022|Présentation du site en ligne et explication de son utilisation | Client satisfait |
 
 
@@ -94,36 +94,36 @@ De plus, le client était rassuré de savoir que son projet avançait et ravi de
 
 ## 1. Présentation des principes de conception UI/UX 
 
-Afin de créer une expérience utilisateur qui répond aux besoins des utilisateurs, nous avons créer le site web en vérifiant/validant 6 étapes clés. Le but étant d'avoir une conception orienté utilisateur.
+Afin de créer une expérience utilisateur qui répond aux besoins des utilisateurs, nous avons créé le site web en vérifiant/validant 6 étapes clés. Le but étant d'avoir une conception orientée utilisateur.
 
 * **Facilité d'accès**
-> * Appellation : Chaque bouton et chaque page ont étés appelés de façon claire et précise par rapport à ce qu'ils font ou traitent
-> * Taille des éléments : Chaque éléments à une taille suffisante pour que l'utilisateur n'est pas besoin de s'y reprendre à 5 fois pour cliquer dessus.
-> * Le site est facilement lisible : La taille de police utilisée n'est pas trop petite afin de permettre aux personne âgées de pouvoir consulter le site dans problème.
+> * Appellation : Chaque bouton et chaque page ont été appelés de façon claire et précise par rapport à ce qu'ils font ou traitent
+> * Taille des éléments : Chaque élément a une taille suffisante pour que l'utilisateur n'ait pas besoin de s'y reprendre à 5 fois pour cliquer dessus.
+> * Le site est facilement lisible : La taille de police utilisée n'est pas trop petite afin de permettre aux personnes âgées de pouvoir consulter le site sans problème.
 * **Accessibilité**
-> * Compatibilité avec tous les navigateurs : nous sommes assuré d'utiliser des technologies qui supporter par les navigateurs principaux tels que ( Google chrome, Safari, Mozilla Firefox, Opéra, Microsoft Edge )
-> * Temps de réponse :  nous avons fait en sorte que le temps de réponse des différents éléments du site web soit le plus petit possible.
+> * Compatibilité avec tous les navigateurs : nous nous sommes assurés d'utiliser des technologies qui supportent les navigateurs principaux tels que ( Google chrome, Safari, Mozilla Firefox, Opéra, Microsoft Edge )
+> * Temps de réponse :  nous avons fait en sorte que le temps de réponse des différents éléments du site web soit le plus court possible.
 > * Facilité à comprendre le contenu et à se l’approprier : cela permet aux utilisateurs de ne pas être perdu sur le site et de toujours savoir où trouver l'information recherchée. 
 
 * **Attractivité**
-> * Palette de couleur et contraste : Nous avons utilisé la couleur de la boulangerie ( bleu clair ) en contraste avec beaucoup de blanc. Afin de faire ressortir les éléments importants de chaque pages du reste des éléments moins importants.
-> * Elements graphiques : nous avons utilisez des éléments comme fontawesome ce qui nous permet d'intégrer des icônes qui sont très répendue et connue de beaucoup de gens. Cela nous permet d'être sur que les gens comprennent l'utilité des éléments présentant ces icônes au premier coup d'oeil.
-> * Typographie :  Nous avons utiliser une typographie simple et que tout les navigateurs savent affiché.
+> * Palette de couleur et contraste : Nous avons utilisé la couleur de la boulangerie ( bleu clair ) en contraste avec beaucoup de blanc. Afin de faire ressortir les éléments importants de chaque page du reste des éléments moins importants.
+> * Eléments graphiques : nous avons utilisé des éléments comme fontawesome ce qui nous permet d'intégrer des icônes qui sont très répandus et connus de beaucoup de gens. Cela nous permet d'être certains que les gens comprennent au premier coup d'oeil l'utilité des éléments présentant ces icônes.
+> * Typographie :  Nous avons utilisé une typographie simple et que tous les navigateurs savent afficher.
 
 * **Ergonomie**
 > * Navigation : La navigation se fait via la barre de navigation qui est présente sur chaque page du site web. 
-> * Structure : La structure à été pensé comme les grand sites de vente en ligne tels que amazon, rakuten,etc. Repsecter la structure identique à chacun d'eux permet de ne pas perdre l'utilisateur dans l'utilisation du site web.
-> * Cohérence : je me suis basé sur un framework bootstrap et donc ce framework apporte de l'homogényté et de la cohérence de part le faite qu'il nous permet d'utiliser les mêmes composants à différents endroits du site.
+> * Structure : La structure a été pensée comme les grands sites de vente en ligne tels que amazon, rakuten,etc. Respecter la structure identique à chacun d'eux permet de ne pas perdre l'utilisateur dans l'utilisation du site web.
+> * Cohérence : je me suis basé sur un framework bootstrap et donc ce framework apporte de l'homogénéité et de la cohérence de par le fait qu'il nous permet d'utiliser les mêmes composants à différents endroits du site.
 
 * **Crédibilité**
 > * Conformité : Le site présente une page de condition de vente obligatoire pour cette catégorie de site.
-> * Contenu vérifiable : Les différentes informations sur la boulangerie que contient la page home sont vérifiable sur internet que ce soit l'horaire ou l'adresse.
-> * Choix approprier pour atteindre les objectifs : Chaque éléments dont l'utilisateur aura besoin pour réaliser une action sera au format le plus adapté afin que celui-ci sache tout de suite comment s'y prendre.
+> * Contenu vérifiable : Les différentes informations sur la boulangerie que contient la page home sont vérifiables sur internet que ce soit l'horaire ou l'adresse.
+> * Choix approprié pour atteindre les objectifs : Chaque élément dont l'utilisateur aura besoin pour réaliser une action sera au format le plus adapté afin que celui-ci sache tout de suite comment s'y prendre.
 
 * **Pertinence**
-> * Fonctionnalité attendue : Les fonctionnalités de base de tout site de e-commerce tels que le compte utilisateur, voir les produits, commander, consulter ces commandes.  
-> * Tests d’utilisation : J'ai laissé les membres de ma familles naviguer sur le site afin d'avoir un retour sur ce qui était bien et ce qui était à changé pour une utilisation plus simple.
-> * Originalité : Afin que le site présente un intérêt au yeux du client et ne soit pas exactement comme tous les autres sites de e-commerce, j'ai fait en sorte de personnalisé ce qui pouvait l'être afin de différentier mon site de celui des concurrents.
+> * Fonctionnalité attendue : Les fonctionnalités de base de tout site de e-commerce tels que le compte utilisateur, voir les produits, commander, consulter ses commandes.  
+> * Tests d’utilisation : J'ai laissé les membres de ma familles naviguer sur le site afin d'avoir un retour sur ce qui était bien et ce qui était à changer pour une utilisation plus simple.
+> * Originalité : Afin que le site présente un intérêt aux yeux du client et ne soit pas exactement comme tous les autres sites de e-commerce, j'ai fait en sorte de personnaliser ce qui pouvait l'être afin de différencier mon site de celui des concurrents.
 
 ## 2. Design 
 
@@ -133,15 +133,15 @@ Barre de menu traditionnel horizontal. Celle-ci doit avoir un menu burger lorsqu
  
 2. **Le contenu**
 
-Contenu éditorial se veut conçu sur les mêmes bases que le restes des autres sites d'e-commerces
+Contenu éditorial qui se veut conçu sur les mêmes bases que le reste des autres sites d'e-commerce
 
 3. **formulaire**
 
- Les formulaires sont toujours de la même structure si ce n'est le nombre d'entrée qui diffèrent et leurs type.
+ Les formulaires sont toujours de la même structure si ce n'est le nombre d'entrées qui diffère et leur type.
 
 4. **Processus de commande**
 
-Pour le processus de commande j'ai implémenté un fil d'ariane permettant à l'utilisateur de voir toutes les étapes de commandes et où il en est dans ces étapes. 
+Pour le processus de commande, j'ai implémenté un fil d'Ariane permettant à l'utilisateur de voir toutes les étapes de commandes et de savoir où il en est dans ces étapes. 
 
 
 ***
@@ -157,7 +157,7 @@ Pour le processus de commande j'ai implémenté un fil d'ariane permettant à l'
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/Checkout.PNG)
 
-**Page d'entré de la date de récupération**
+**Page d'entrée de la date de récupération**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/dateorder.PNG)
 
@@ -165,7 +165,7 @@ Pour le processus de commande j'ai implémenté un fil d'ariane permettant à l'
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
 
-**Page permettant l'envoie d'un message au boulanger**
+**Page permettant l'envoi d'un message au boulanger**
 
 ![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/message%20boulanger.PNG)
 
