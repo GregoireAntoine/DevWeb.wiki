@@ -116,7 +116,7 @@ Afin de créer une expérience utilisateur qui répond aux besoins des utilisate
 > * Cohérence : je me suis basé sur un framework bootstrap et donc ce framework apporte de l'homogénéité et de la cohérence de par le fait qu'il nous permet d'utiliser les mêmes composants à différents endroits du site.
 
 * **Crédibilité**
-> * Conformité : Le site présente une page de condition de vente obligatoire pour cette catégorie de site.
+> * Conformité : Le site présente une page de conditions de vente obligatoire pour cette catégorie de site.
 > * Contenu vérifiable : Les différentes informations sur la boulangerie que contient la page home sont vérifiables sur internet que ce soit l'horaire ou l'adresse.
 > * Choix approprié pour atteindre les objectifs : Chaque élément dont l'utilisateur aura besoin pour réaliser une action sera au format le plus adapté afin que celui-ci sache tout de suite comment s'y prendre.
 
