@@ -103,7 +103,7 @@ Afin de créer une expérience utilisateur qui répond aux besoins des utilisate
 * **Accessibilité**
 > * Compatibilité avec tous les navigateurs : nous nous sommes assurés d'utiliser des technologies qui supportent les navigateurs principaux tels que ( Google chrome, Safari, Mozilla Firefox, Opéra, Microsoft Edge )
 > * Temps de réponse :  nous avons fait en sorte que le temps de réponse des différents éléments du site web soit le plus court possible.
-> * Facilité à comprendre le contenu et à se l’approprier : cela permet aux utilisateurs de ne pas être perdu sur le site et de toujours savoir où trouver l'information recherchée. 
+> * Facilité à comprendre le contenu et à se l’approprier : cela permet aux utilisateurs de ne pas être perdus sur le site et de toujours savoir où trouver l'information recherchée. 
 
 * **Attractivité**
 > * Palette de couleur et contraste : Nous avons utilisé la couleur de la boulangerie ( bleu clair ) en contraste avec beaucoup de blanc. Afin de faire ressortir les éléments importants de chaque page du reste des éléments moins importants.
