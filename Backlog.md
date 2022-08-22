@@ -185,7 +185,43 @@ US-10
 * Mettre en place la page affichant les produits
 * Mettre en place une api permettant de récupérer les produits disponible.
 ***
+## Visualiser les produits dans le site web 
+### Numéro de l'US
+US-11
 
+### Description
+**En tant que** utilisateur  <br>
+**je souhaite** voir l'entièreté des produits disponibles à la vente  <br>
+**afin** de me renseigner sur la gamme de produit proposé.
+
+#### Maquettes
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
+### Critère d'acceptation : 
+
+#### Scénario 1 : L'utilisateur visualise les différents produits à la vente  
+**Etant donné** que l'utilisateur n'est pas authentifié,   <br>
+**Quand** il clique dans la barre de navigation sur les produits<br>
+**Alors**il redirigé vers la page des produits qui sont en vente.<br>
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+### Découpe en tâches
+* Mettre en place la page affichant les produits
+* Mettre en place une api permettant de récupérer les produits disponible.
+
+
+
+
+
+***
 ## Ajouter un produit au panier
 ### Numéro de l'US
 US-12
@@ -254,6 +290,80 @@ US-13
 * Créer la page affichant le panier 
 * Créer des conditions particulières d'affichage en cas de panier vide.
 * Créer le panier
+***
+## Valider une commande 
+### Numéro de l'US
+US-14
+
+### Description
+**En tant que** utilisateur enregistré<br>
+**je souhaite** valider ma commande <br>
+**afin** d'avoir les produits que je souhaite.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : L'utilisateur enregistré valide sa commande
+**Etant donné** l'utilisateur est enregistré,   <br>
+**et** que son panier contient au moins un article.
+**et** qu'il a encodé la date de réception
+**Quand** il clique sur le bouton valider commande <br>
+**Alors**la commande est enregistrée <br>
+**et** il est redirigé vers une page de confirmation  <br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+
+### Découpe en tâches
+* Créer la page de `checkout` 
+* Créer la page de récupération de date 
+* Créer l'api de mise en db de la commande
+* Créer l'api d'envoie de message de confirmation
+* Créer le page de confirmation de commande
+* Créer le message d'erreur
+
+***
+## Mail de notification
+### Numéro de l'US
+US-16
+
+### Description
+**En tant que** administrateur  <br>
+**je souhaite** recevoir un mail <br>
+**afin** d'être au courant des commandes reçues.
+
+#### Maquettes
+
+### Critère d'acceptation : 
+
+#### Scénario 1 : Une commande est passée
+**Etant donné** une commande est passée,   <br>
+**Quand** je regarde mes mails <br>
+**Alors** j'ai reçu un mail contenant une commande et toutes ces informations.<br>
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+15 points
+
+### Découpe en tâches
+* Mettre en place l'envoie de mail
+
+
+
 ***
 ## Visualiser les commandes 
 ### Numéro de l'US
@@ -364,6 +474,45 @@ Prérequis : l'utilisateur doit être connecté au système voir US-01.
 * Création d'une page de connexion.
 
 
+
+
+***
+***
+
+## Supprimer une commande passée sur le site web
+### Numéro de l'US
+US-19
+
+### Description
+**En tant que** utilisateur enregistré<br>
+**je souhaite** supprimer une commande déjà passée <br>
+**afin** qu'elle ne soit plus prise en compte.
+
+#### Maquettes
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
+### Critère d'acceptation : 
+
+#### Scénario 1 : la commande existe et l'utilisateur est enregistré
+**Etant donné** que l'utilisateur est authentifié,   <br>
+**et** que la commande existe <br>
+**Quand** je clique sur le bouton supprimer<br>
+**Alors** la page des commandes est mis à jour .<br>
+**et** je ne vois plus cette commande qui est supprimée.
+
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+
+### Estimation du temps 
+10 points
+
+### Découpe en tâches
+* Mettre en place la page de compte US-
+* Avoir mit en place US-02
 
 
 ***
@@ -513,84 +662,6 @@ US-08
 ***
 
 
-## Visualiser les produits dans le site web 
-### Numéro de l'US
-US-11
-
-### Description
-**En tant que** utilisateur  <br>
-**je souhaite** voir l'entièreté des produits disponibles à la vente  <br>
-**afin** de me renseigner sur la gamme de produit proposé.
-
-#### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/ecran%20de%20produit.PNG)
-### Critère d'acceptation : 
-
-#### Scénario 1 : L'utilisateur visualise les différents produits à la vente  
-**Etant donné** que l'utilisateur n'est pas authentifié,   <br>
-**Quand** il clique dans la barre de navigation sur les produits<br>
-**Alors**il redirigé vers la page des produits qui sont en vente.<br>
-
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-15 points
-### Découpe en tâches
-* Mettre en place la page affichant les produits
-* Mettre en place une api permettant de récupérer les produits disponible.
-
-
-
-
-
-***
-
-## Valider une commande 
-### Numéro de l'US
-US-14
-
-### Description
-**En tant que** utilisateur enregistré<br>
-**je souhaite** valider ma commande <br>
-**afin** d'avoir les produits que je souhaite.
-
-#### Maquettes
-
-### Critère d'acceptation : 
-
-#### Scénario 1 : L'utilisateur enregistré valide sa commande
-**Etant donné** l'utilisateur est enregistré,   <br>
-**et** que son panier contient au moins un article.
-**et** qu'il a encodé la date de réception
-**Quand** il clique sur le bouton valider commande <br>
-**Alors**la commande est enregistrée <br>
-**et** il est redirigé vers une page de confirmation  <br>
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-15 points
-
-### Découpe en tâches
-* Créer la page de `checkout` 
-* Créer la page de récupération de date 
-* Créer l'api de mise en db de la commande
-* Créer l'api d'envoie de message de confirmation
-* Créer le page de confirmation de commande
-* Créer le message d'erreur
-
-***
 
 ## Envoyer mail de confirmation de la commande
 ### Numéro de l'US
@@ -628,40 +699,7 @@ US-15
 
 
 ***
-## Mail de notification
-### Numéro de l'US
-US-16
 
-### Description
-**En tant que** administrateur  <br>
-**je souhaite** recevoir un mail <br>
-**afin** d'être au courant des commandes reçues.
-
-#### Maquettes
-
-### Critère d'acceptation : 
-
-#### Scénario 1 : Une commande est passée
-**Etant donné** une commande est passée,   <br>
-**Quand** je regarde mes mails <br>
-**Alors** j'ai reçu un mail contenant une commande et toutes ces informations.<br>
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-15 points
-
-### Découpe en tâches
-* Mettre en place l'envoie de mail
-
-
-
-***
 
 ## Créer un compte utilisateur
 ### Numéro de l'US
@@ -742,45 +780,6 @@ US-18
 * Rendre obligatoire la présence d'un message 
 
 
-***
-
-## Supprimer une commande passée sur le site web
-### Numéro de l'US
-US-19
-
-### Description
-**En tant que** utilisateur enregistré<br>
-**je souhaite** supprimer une commande déjà passée <br>
-**afin** qu'elle ne soit plus prise en compte.
-
-#### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
-### Critère d'acceptation : 
-
-#### Scénario 1 : la commande existe et l'utilisateur est enregistré
-**Etant donné** que l'utilisateur est authentifié,   <br>
-**et** que la commande existe <br>
-**Quand** je clique sur le bouton supprimer<br>
-**Alors** la page des commandes est mis à jour .<br>
-**et** je ne vois plus cette commande qui est supprimée.
-
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-
-### Estimation du temps 
-10 points
-
-### Découpe en tâches
-* Mettre en place la page de compte US-
-* Avoir mit en place US-02
-
-
-***
 
 ## Afficher les conditions générales de vente
 ### Numéro de l'US
