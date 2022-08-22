@@ -363,6 +363,45 @@ US-16
 * Mettre en place l'envoie de mail
 
 
+***
+
+## Consulter son compte
+
+### Numéro de l'US
+ US-02
+
+### Description
+**En tant que** utilisateur enregistré, <br>
+**je souhaite** consulter mon compte <br>
+**afin de** pouvoir voir mes informations personnelles et mes commandes passées.
+
+#### Maquettes
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
+
+### Critère d'acceptation : 
+#### Scénario 1 : L'utilisateur enregistré veut accéder à son compte
+**Etant donné** que je suis authentifié<br>
+**Quand** je clique sur le bouton "Mon Compte"<br>
+**Alors** je suis redirigé vers la page avec mon compte <br>
+**et** je peux consulter les détails de mon compte et mes commandes.<br>
+ 
+Prérequis : l'utilisateur doit être connecté au système voir US-01.
+
+### Definition of done
+* Product owner accepte l'US.
+* Les critères d'acceptances sont respectés.
+* Test unitaire réussi.
+* Test fonctionnel réussi
+* Revue de code
+* Avoir réalisé US-01 
+
+### Estimation du temps 
+10 Points
+
+### Découpe en tâches
+* Création d'une page de connexion.
+
+
 
 ***
 ## Visualiser les commandes 
@@ -435,48 +474,9 @@ US-01
 ### Découpe en tâches
 * Mettre en place une page avec un formulaire de connexion
 
-***
-
-## Consulter son compte
-
-### Numéro de l'US
- US-02
-
-### Description
-**En tant que** utilisateur enregistré, <br>
-**je souhaite** consulter mon compte <br>
-**afin de** pouvoir voir mes informations personnelles et mes commandes passées.
-
-#### Maquettes
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/mon%20compte.PNG)
-
-### Critère d'acceptation : 
-#### Scénario 1 : L'utilisateur enregistré veut accéder à son compte
-**Etant donné** que je suis authentifié<br>
-**Quand** je clique sur le bouton "Mon Compte"<br>
-**Alors** je suis redirigé vers la page avec mon compte <br>
-**et** je peux consulter les détails de mon compte et mes commandes.<br>
- 
-Prérequis : l'utilisateur doit être connecté au système voir US-01.
-
-### Definition of done
-* Product owner accepte l'US.
-* Les critères d'acceptances sont respectés.
-* Test unitaire réussi.
-* Test fonctionnel réussi
-* Revue de code
-* Avoir réalisé US-01 
-
-### Estimation du temps 
-10 Points
-
-### Découpe en tâches
-* Création d'une page de connexion.
 
 
 
-
-***
 ***
 
 ## Supprimer une commande passée sur le site web
