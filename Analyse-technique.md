@@ -120,6 +120,7 @@ Nous avons décidé d'utiliser Django Rest Api pour diverses raisons dont voici 
 - Personnalisable tout au long du processus.
 - Une documentation étendue et un excellent support communautaire.
 - Utilisé et approuvé par des sociétés internationalement reconnues, dont Mozilla, Red Hat, Heroku et Eventbrite.
+
 source : https://www.emencia.com/fr/technologies/django-rest-framework/#:~:text=Quelques%20bonnes%20raisons%20d%27utiliser,tout%20au%20long%20du%20processus.
 [Lien vers la liste des endpoints documentés](https://github.com/GregoireAntoine/DevWeb/wiki/Documentation-de-l'API)
 
