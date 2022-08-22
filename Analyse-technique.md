@@ -139,8 +139,11 @@ source : https://www.enterprisedb.com/postgres-tutorials/why-django-so-impressiv
 ### 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
-![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/table%20db.PNG)
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/model%20EA.PNG)
+- Un utilisateur peut avoir passé une ou plusieurs commandes
+- Une commande peut avoir une ou plusieurs orderline(découpe d'une commande par produit).
+- Une orderline contient 1 produit
+- Un produit appartient à une seule catégorie de produit
 
 
 # Frontend 
