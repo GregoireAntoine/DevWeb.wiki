@@ -87,10 +87,14 @@ Source: https://betterprogramming.pub/what-will-be-the-best-backend-development-
 
 
 ### 3. Diagramme de classes UML
-Clé primaire souligné[Diagramme de classes] 
 
-[Explication textuelle du diagramme de classes]
-
+![](https://github.com/GregoireAntoine/DevWeb/blob/main/image%20wiki/dia%20classe.PNG)
+ - Un produit peut être ajouter, supprimer ou récupérer afin de le mettre dans son panier.
+- Un utilisateur peut être créer ou modifié
+- une commande peut être créée ou modifiée ou récupérée
+- une orderline peut être créée ou supprimer
+- Le panier peut vider son contenu, ou ajouter des produits ou supprimer des produits
+-une catégorie de produit peut être créée, ou supprimée.
 ### 4. Fonctionnement
 
 Lorsqu'une requête est envoyé en backend, 
